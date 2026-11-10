@@ -1,0 +1,10 @@
+{
+  "method": "Python bitwise vs C# bitmap/table port of can-utils (original C not executed)",
+  "cases": 13651,
+  "synthetic": 590,
+  "actual_asc": 13061,
+  "mismatches": 0,
+  "input_sha256": "4be20bff9d126d8c695ad4e3526cd493d87987d7a834fbd75d33b6f6f5cf2240",
+  "oracle_sha256": "2a6f17eb95b2a93ae1ff8aada3d2f32d1de319f0a8d8c219c100bae321715ece",
+  "physical_validation": false
+}

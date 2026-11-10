@@ -1,0 +1,81 @@
+[
+  {
+    "name": "python-can",
+    "version": "4.6.1",
+    "license_expression": "LGPL-3.0-only",
+    "license": null,
+    "license_files": [
+      {
+        "path": "docs/third_party/r1/python-can_LICENSE.txt",
+        "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+      }
+    ]
+  },
+  {
+    "name": "cantools",
+    "version": "45.1.2",
+    "license_expression": null,
+    "license": "MIT",
+    "license_files": [
+      {
+        "path": "docs/third_party/r1/cantools_LICENSE",
+        "sha256": "ed3d93b4e2ffa21ef96f74325a3789bbeeaa30e4292579885b485d7712752fe9"
+      }
+    ]
+  },
+  {
+    "name": "streamlit",
+    "version": "1.66.1",
+    "license_expression": "Apache-2.0",
+    "license": null,
+    "license_files": []
+  },
+  {
+    "name": "plotly",
+    "version": "6.9.0",
+    "license_expression": "MIT",
+    "license": null,
+    "license_files": [
+      {
+        "path": "docs/third_party/r1/plotly_LICENSE.txt",
+        "sha256": "8c45d9eaf50c2f72dd9c7ab9ef440788ba58a3538484b5c51c1f17d5128752e7"
+      }
+    ]
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.2",
+    "license_expression": "MIT",
+    "license": null,
+    "license_files": [
+      {
+        "path": "docs/third_party/r1/pydantic_LICENSE",
+        "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+      }
+    ]
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "license_expression": null,
+    "license": "MIT",
+    "license_files": [
+      {
+        "path": "docs/third_party/r1/PyYAML_LICENSE",
+        "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+      }
+    ]
+  },
+  {
+    "name": "simpy",
+    "version": "4.1.2",
+    "license_expression": null,
+    "license": "MIT",
+    "license_files": [
+      {
+        "path": "docs/third_party/r1/simpy_LICENSE.rst",
+        "sha256": "5f09a7bdf08f239271b15df1cbe2ba7f62649f8b497988274626f48638b84802"
+      }
+    ]
+  }
+]

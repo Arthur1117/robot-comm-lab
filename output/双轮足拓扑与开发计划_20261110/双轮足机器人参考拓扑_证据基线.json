@@ -1,0 +1,301 @@
+{
+  "reference_format": "topology_evidence_v1",
+  "runtime_loadable": false,
+  "date": "2026-11-10",
+  "title": "公司双轮足机器人三CAN参考拓扑",
+  "purpose": "下一阶段开发和离线验收的证据基线；不是已实现工作区、实物冻结规格或控制配置。",
+  "sources": [
+    {
+      "key": "company_topology_ppt",
+      "path": "D:\\wechat\\xwechat_files\\wxid_nnnxegmst2eo12_8d1e\\msg\\file\\2026-10\\【重要】硬件架构介绍.pptx",
+      "sha256": "426c51ced76afd30b919cf1ca16f40f228f74dea504204f5c56c6434dc10ce90",
+      "status": "user_supplied_document"
+    },
+    {
+      "key": "input_1",
+      "path": "D:\\wechat\\xwechat_files\\wxid_nnnxegmst2eo12_8d1e\\msg\\file\\2026-11\\can_20261022030614(1).asc",
+      "sha256": "380f1d00ca149111305f890b8e6a68273efa2891c87884f59934ed619e34dded",
+      "status": "observed_capture"
+    },
+    {
+      "key": "input_2",
+      "path": "D:\\wechat\\xwechat_files\\wxid_nnnxegmst2eo12_8d1e\\msg\\file\\2026-11\\can_20261022030319.asc",
+      "sha256": "8132df6f91adf9f9ca27d0cf7c8e437f5456b277d88d60a75d5ae05f6d08a18e",
+      "status": "observed_capture"
+    },
+    {
+      "key": "input_3",
+      "path": "D:\\wechat\\xwechat_files\\wxid_nnnxegmst2eo12_8d1e\\msg\\file\\2026-11\\can_20261010165603.asc",
+      "sha256": "6cf5bd7489b0a623dc7dc3d9dc6a66396ed0eae59a41dbbb95d1725353db8d54",
+      "status": "observed_capture"
+    },
+    {
+      "key": "input_4",
+      "path": "D:\\wechat\\xwechat_files\\wxid_nnnxegmst2eo12_8d1e\\msg\\attach\\8d086deba4d404829857b5cea227950c\\2026-11\\Rec\\030ac605332ac057\\F\\0\\md3568_01_device_all_20261106T013258Z_20261106T034058Z_9ec01.csv",
+      "sha256": "426e5961435b745037d497b898839f3b7d4cd0747c2d02a58609153bd5ae15ab",
+      "status": "observed_capture"
+    },
+    {
+      "key": "input_5",
+      "path": "D:\\wechat\\xwechat_files\\wxid_nnnxegmst2eo12_8d1e\\msg\\attach\\8d086deba4d404829857b5cea227950c\\2026-11\\Rec\\030ac605332ac057\\F\\1\\md3568_01_device_all_20261106T013258Z_20261106T034058Z_9ec01.csv",
+      "sha256": "d711bf123c213381925fce68a7b261836c690bce8040a0b3de9f1c28257670dc",
+      "status": "observed_capture"
+    }
+  ],
+  "computers": [
+    {
+      "key": "upper",
+      "document_name": "MD3568Li4 / MD-3568LI4",
+      "processor_document_name": "RK3568J",
+      "document_pages": [
+        1,
+        3,
+        4
+      ],
+      "document_ethernet_ports": [
+        "100M",
+        "1000M"
+      ],
+      "ethernet_active_control_link": null
+    },
+    {
+      "key": "lower",
+      "document_name": "S32K312 / S32K312HMS",
+      "conflicting_document_name": "S32K314 EVB",
+      "document_pages": [
+        1,
+        5,
+        6
+      ],
+      "actual_complete_part_number": null,
+      "firmware_revision": null,
+      "ethernet_populated_and_in_use": null,
+      "status": "part_number_and_board_revision_need_confirmation"
+    }
+  ],
+  "buses": [
+    {
+      "key": "uplink_can",
+      "document_label": "CAN1",
+      "endpoints": [
+        "upper",
+        "lower"
+      ],
+      "nominal_bitrate_bps": null,
+      "status": "documented_reference"
+    },
+    {
+      "key": "joint_imu_can",
+      "document_label": "CAN2",
+      "endpoints": [
+        "lower",
+        "joint_left",
+        "joint_right",
+        "imu"
+      ],
+      "nominal_bitrate_bps": null,
+      "status": "documented_reference"
+    },
+    {
+      "key": "wheel_can",
+      "document_label": "CAN3",
+      "endpoints": [
+        "lower",
+        "wheel_left",
+        "wheel_right"
+      ],
+      "nominal_bitrate_bps": null,
+      "status": "documented_reference"
+    }
+  ],
+  "document_bitrate_note": {
+    "text": "CAN信号（100k波特率）",
+    "value_bps": 100000,
+    "scope": "legend, scope/current applicability unconfirmed",
+    "not_applied_to_all_capture_channels": true
+  },
+  "can_actuators": [
+    {
+      "key": "joint_left",
+      "label": "左关节电机",
+      "bus": "joint_imu_can",
+      "document_id_text": "3",
+      "document_id_base": null,
+      "motor_model": null,
+      "driver_firmware": null
+    },
+    {
+      "key": "joint_right",
+      "label": "右关节电机",
+      "bus": "joint_imu_can",
+      "document_id_text": "2",
+      "document_id_base": null,
+      "motor_model": null,
+      "driver_firmware": null
+    },
+    {
+      "key": "wheel_left",
+      "label": "左轮毂电机",
+      "bus": "wheel_can",
+      "document_id_text": "97",
+      "document_id_base": null,
+      "motor_model": null,
+      "driver_firmware": null
+    },
+    {
+      "key": "wheel_right",
+      "label": "右轮毂电机",
+      "bus": "wheel_can",
+      "document_id_text": "98",
+      "document_id_base": null,
+      "motor_model": null,
+      "driver_firmware": null
+    }
+  ],
+  "other_documented_devices": [
+    {
+      "key": "imu",
+      "link": "joint_imu_can",
+      "type": "sensor",
+      "model": null
+    },
+    {
+      "key": "servo_left",
+      "link": "PWM from upper",
+      "type": "self_locking_actuator"
+    },
+    {
+      "key": "servo_right",
+      "link": "PWM from upper",
+      "type": "self_locking_actuator"
+    },
+    {
+      "key": "worm_motor",
+      "link": "GPIO and relay from upper",
+      "type": "actuator"
+    },
+    {
+      "key": "remote_receiver",
+      "link": "document labels SUBS; signal inversion; CH340 TTL/USB; UART indication",
+      "protocol_spelling_confirmed": false
+    }
+  ],
+  "power_reference": {
+    "battery_document": "48V14Ah",
+    "source_page": 2,
+    "purpose": "解释状态采集和后续台架边界，不据此推断任意电机允许供电范围",
+    "gpio_or_power_control_implemented": false
+  },
+  "telemetry_semantics": [
+    {
+      "can_id": "0x203",
+      "meaning": "机器人姿态",
+      "status": "user_confirmed",
+      "dataset_rows": 41755
+    },
+    {
+      "can_id": "0x204",
+      "meaning": "底盘状态",
+      "status": "user_confirmed",
+      "dataset_rows": 39929
+    },
+    {
+      "can_id": "0x206",
+      "meaning": "高度与轮速",
+      "status": "user_confirmed",
+      "dataset_rows": 39771
+    },
+    {
+      "can_id": "0x207",
+      "meaning": "电池",
+      "status": "user_confirmed",
+      "dataset_rows": 21903
+    }
+  ],
+  "capture_mappings": [
+    {
+      "source": "input_3",
+      "capture_channel": 1,
+      "ids": [
+        "0x32",
+        "0x97",
+        "0x98"
+      ],
+      "logical_bus": null,
+      "candidate_logical_bus": "wheel_can",
+      "status": "hypothesis_only",
+      "reason": "载荷和ID分组提供线索，不能证明同一版本/数制或实物接线"
+    },
+    {
+      "source": "input_3",
+      "capture_channel": 2,
+      "ids": [
+        "0x0",
+        "0x1",
+        "0x3"
+      ],
+      "logical_bus": null,
+      "candidate_logical_bus": "joint_imu_can",
+      "status": "hypothesis_only",
+      "reason": "通道分组线索，ID 0x1与图中右关节ID 2不直接对应"
+    },
+    {
+      "source": "input_1,input_2",
+      "capture_channel": 1,
+      "ids": [
+        "0x200"
+      ],
+      "logical_bus": null,
+      "status": "unknown"
+    },
+    {
+      "source": "input_4,input_5",
+      "linux_interface": "can1",
+      "ids": [
+        "0x203",
+        "0x204",
+        "0x206",
+        "0x207"
+      ],
+      "logical_bus": null,
+      "candidate_logical_bus": "uplink_can",
+      "status": "hypothesis_only",
+      "reason": "机器人汇总状态和MD3568提供线索，Linux接口名不是图中CAN1的接线证明"
+    }
+  ],
+  "dataset_constraints": {
+    "csv_sampling_max_hz_per_id": 10,
+    "csv_gateway_seq_first": 0,
+    "csv_gateway_seq_last": 143357,
+    "csv_total_rows": 143358,
+    "csv_same_boot_monotonic_span_s": 4380.621646065,
+    "csv_wall_clock_discontinuities": true,
+    "asc_observed_timestamp_grid_us": 100,
+    "all_records_in_one_experiment": false,
+    "csv_full_bus_traffic": false
+  },
+  "verification_scope": {
+    "sufficient_now": [
+      "offline_log_import",
+      "observed_telemetry_decode_consistency",
+      "read_only_replay",
+      "sampling_aware_period_statistics",
+      "topology_reference_ui"
+    ],
+    "pending_evidence": [
+      "actual_per_bus_bitrate",
+      "capture_channel_binding",
+      "firmware_protocol",
+      "motor_part_numbers",
+      "full_bus_reference_load",
+      "same_experiment_end_to_end_timestamps"
+    ],
+    "physical_hardware_access": false,
+    "physical_tx_count": 0
+  },
+  "external_cross_check": {
+    "source": "NXP S32K3xx Data Sheet Rev14, 2026-04-10",
+    "url": "https://www.nxp.com/docs/en/data-sheet/S32K3xx.pdf",
+    "note": "S32K312与S32K314资源不同，且完整订货号和板上PHY/收发器仍需确认；不能用系列能力推定实装以太网。"
+  }
+}

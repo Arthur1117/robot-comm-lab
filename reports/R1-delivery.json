@@ -1,0 +1,30 @@
+{
+  "version": "1.1.0",
+  "stage": "R1_REAL_CAPTURE_OFFLINE",
+  "physical_tx_count": 0,
+  "source_integrity": [
+    {
+      "key": "input_1",
+      "unchanged": true
+    },
+    {
+      "key": "input_2",
+      "unchanged": true
+    },
+    {
+      "key": "input_3",
+      "unchanged": true
+    },
+    {
+      "key": "input_4",
+      "unchanged": true
+    },
+    {
+      "key": "input_5",
+      "unchanged": true
+    }
+  ],
+  "acceptance": "reports/R1-real-data.json",
+  "tests": "reports/R1-tests.xml",
+  "ui_screenshot": "reports/R1-ui-replay.png"
+}

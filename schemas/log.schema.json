@@ -1,0 +1,86 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "index": {
+      "minimum": 0,
+      "title": "Index",
+      "type": "integer"
+    },
+    "source": {
+      "const": "MOCK_ONLY",
+      "title": "Source",
+      "type": "string"
+    },
+    "bus": {
+      "title": "Bus",
+      "type": "string"
+    },
+    "direction": {
+      "enum": [
+        "command",
+        "feedback"
+      ],
+      "title": "Direction",
+      "type": "string"
+    },
+    "arbitration_id": {
+      "maximum": 536870911,
+      "minimum": 0,
+      "title": "Arbitration Id",
+      "type": "integer"
+    },
+    "extended": {
+      "title": "Extended",
+      "type": "boolean"
+    },
+    "is_fd": {
+      "title": "Is Fd",
+      "type": "boolean"
+    },
+    "data_hex": {
+      "pattern": "^(?:[0-9a-fA-F]{2}){8}$",
+      "title": "Data Hex",
+      "type": "string"
+    },
+    "host_monotonic_ns": {
+      "minimum": 0,
+      "title": "Host Monotonic Ns",
+      "type": "integer"
+    },
+    "timestamp_domain": {
+      "const": "host_monotonic",
+      "title": "Timestamp Domain",
+      "type": "string"
+    },
+    "timestamp_point": {
+      "const": "application",
+      "title": "Timestamp Point",
+      "type": "string"
+    },
+    "device_timestamp": {
+      "default": null,
+      "title": "Device Timestamp",
+      "type": "null"
+    },
+    "device_timestamp_reason": {
+      "title": "Device Timestamp Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "index",
+    "source",
+    "bus",
+    "direction",
+    "arbitration_id",
+    "extended",
+    "is_fd",
+    "data_hex",
+    "host_monotonic_ns",
+    "timestamp_domain",
+    "timestamp_point",
+    "device_timestamp_reason"
+  ],
+  "title": "LogFrame",
+  "type": "object"
+}

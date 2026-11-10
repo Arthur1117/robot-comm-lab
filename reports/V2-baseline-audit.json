@@ -1,0 +1,1657 @@
+{
+  "version": "V2-baseline-audit-1",
+  "same_windows_as_v2": true,
+  "physical_hardware_tests": "NOT_RUN",
+  "mean_baseline_definition": "Per-ID training mean interval, periodic releases, random initial phase from fixed seed; no test-data fitting; no payload draws",
+  "caveats": [
+    "Exploratory extra baseline; same held-out windows, not independent validation",
+    "Initial-phase RNG consumption differs between generation methods; comparisons include that variation",
+    "Neither count error nor time-bin MAE establishes hardware latency accuracy"
+  ],
+  "empirical_vs_median": {
+    "count_absolute_error": {
+      "improved": 45,
+      "tied": 0,
+      "degraded": 0
+    },
+    "histogram_mae_frames": {
+      "improved": 37,
+      "tied": 1,
+      "degraded": 7
+    }
+  },
+  "empirical_vs_mean": {
+    "count_absolute_error": {
+      "improved": 9,
+      "tied": 5,
+      "degraded": 31
+    },
+    "histogram_mae_frames": {
+      "improved": 3,
+      "tied": 2,
+      "degraded": 40
+    }
+  },
+  "checks": [
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.5,
+      "seed": 1,
+      "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 2190.310823033,
+        "end_s": 2200.310823033,
+        "start_ns": 2218054585335,
+        "end_ns": 2228054585335,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 326,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 328,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 1.4
+      },
+      "median_periodic": {
+        "count_absolute_error": 20,
+        "histogram_mae_frames": 1.1
+      },
+      "empirical": {
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 1.4
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.5,
+      "seed": 17,
+      "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 2190.310823033,
+        "end_s": 2200.310823033,
+        "start_ns": 2218054585335,
+        "end_ns": 2228054585335,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 326,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 327,
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 1.15
+      },
+      "median_periodic": {
+        "count_absolute_error": 20,
+        "histogram_mae_frames": 1.5
+      },
+      "empirical": {
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 0.85
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.5,
+      "seed": 20261110,
+      "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 2190.310823033,
+        "end_s": 2200.310823033,
+        "start_ns": 2218054585335,
+        "end_ns": 2228054585335,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 326,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 329,
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 0.85
+      },
+      "median_periodic": {
+        "count_absolute_error": 20,
+        "histogram_mae_frames": 1.4
+      },
+      "empirical": {
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 1.6
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.6,
+      "seed": 1,
+      "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 2628.37298764,
+        "end_s": 2638.37298764,
+        "start_ns": 2656116749942,
+        "end_ns": 2666116749942,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 325,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 328,
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 0.85
+      },
+      "median_periodic": {
+        "count_absolute_error": 19,
+        "histogram_mae_frames": 1.25
+      },
+      "empirical": {
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 1.35
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.6,
+      "seed": 17,
+      "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 2628.37298764,
+        "end_s": 2638.37298764,
+        "start_ns": 2656116749942,
+        "end_ns": 2666116749942,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 325,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 326,
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 0.85
+      },
+      "median_periodic": {
+        "count_absolute_error": 19,
+        "histogram_mae_frames": 1.05
+      },
+      "empirical": {
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 0.85
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.6,
+      "seed": 20261110,
+      "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 2628.37298764,
+        "end_s": 2638.37298764,
+        "start_ns": 2656116749942,
+        "end_ns": 2666116749942,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 325,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 329,
+        "count_absolute_error": 4,
+        "histogram_mae_frames": 0.6
+      },
+      "median_periodic": {
+        "count_absolute_error": 20,
+        "histogram_mae_frames": 1.1
+      },
+      "empirical": {
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 1.05
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.7,
+      "seed": 1,
+      "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 3066.435152246,
+        "end_s": 3076.435152246,
+        "start_ns": 3094178914548,
+        "end_ns": 3104178914548,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 327,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 328,
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 1.15
+      },
+      "median_periodic": {
+        "count_absolute_error": 16,
+        "histogram_mae_frames": 1.1
+      },
+      "empirical": {
+        "count_absolute_error": 4,
+        "histogram_mae_frames": 1.1
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.7,
+      "seed": 17,
+      "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 3066.435152246,
+        "end_s": 3076.435152246,
+        "start_ns": 3094178914548,
+        "end_ns": 3104178914548,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 327,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 326,
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 1.25
+      },
+      "median_periodic": {
+        "count_absolute_error": 16,
+        "histogram_mae_frames": 1.1
+      },
+      "empirical": {
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 1.35
+      }
+    },
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "fraction": 0.7,
+      "seed": 20261110,
+      "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+      "test_window": {
+        "dataset_id": "12c9370e17371e0bc02e902b",
+        "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+        "channel": "can1",
+        "start_s": 3066.435152246,
+        "end_s": 3076.435152246,
+        "start_ns": 3094178914548,
+        "end_ns": 3104178914548,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 327,
+        "unsupported_source_events": 0,
+        "coverage": "SAMPLED_RECORDS_ONLY"
+      },
+      "mean_periodic": {
+        "records": 329,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 1.5
+      },
+      "median_periodic": {
+        "count_absolute_error": 14,
+        "histogram_mae_frames": 1.2
+      },
+      "empirical": {
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.6
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.5,
+      "seed": 1,
+      "training_hash": "5d29494b751961a33dd2574d4e6faea6ded98c374e21065dc897d612f24b6b3e",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 75.90875,
+        "end_s": 85.90875,
+        "start_ns": 75908750000,
+        "end_ns": 85908750000,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 76,
+        "count_absolute_error": 4,
+        "histogram_mae_frames": 0.6
+      },
+      "median_periodic": {
+        "count_absolute_error": 383,
+        "histogram_mae_frames": 19.15
+      },
+      "empirical": {
+        "count_absolute_error": 13,
+        "histogram_mae_frames": 2.65
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.5,
+      "seed": 17,
+      "training_hash": "5d29494b751961a33dd2574d4e6faea6ded98c374e21065dc897d612f24b6b3e",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 75.90875,
+        "end_s": 85.90875,
+        "start_ns": 75908750000,
+        "end_ns": 85908750000,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 76,
+        "count_absolute_error": 4,
+        "histogram_mae_frames": 0.4
+      },
+      "median_periodic": {
+        "count_absolute_error": 383,
+        "histogram_mae_frames": 19.15
+      },
+      "empirical": {
+        "count_absolute_error": 19,
+        "histogram_mae_frames": 2.95
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.5,
+      "seed": 20261110,
+      "training_hash": "5d29494b751961a33dd2574d4e6faea6ded98c374e21065dc897d612f24b6b3e",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 75.90875,
+        "end_s": 85.90875,
+        "start_ns": 75908750000,
+        "end_ns": 85908750000,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 76,
+        "count_absolute_error": 4,
+        "histogram_mae_frames": 0.6
+      },
+      "median_periodic": {
+        "count_absolute_error": 383,
+        "histogram_mae_frames": 19.15
+      },
+      "empirical": {
+        "count_absolute_error": 15,
+        "histogram_mae_frames": 1.95
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.6,
+      "seed": 1,
+      "training_hash": "1a85d473474395b740e96ae136edcec3a10caecbf9c5213fb508065ebd6e52ab",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 91.090500001,
+        "end_s": 101.090500001,
+        "start_ns": 91090500001,
+        "end_ns": 101090500001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 79,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 77,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.4
+      },
+      "median_periodic": {
+        "count_absolute_error": 251,
+        "histogram_mae_frames": 12.55
+      },
+      "empirical": {
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 2.55
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.6,
+      "seed": 17,
+      "training_hash": "1a85d473474395b740e96ae136edcec3a10caecbf9c5213fb508065ebd6e52ab",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 91.090500001,
+        "end_s": 101.090500001,
+        "start_ns": 91090500001,
+        "end_ns": 101090500001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 79,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 77,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.7
+      },
+      "median_periodic": {
+        "count_absolute_error": 251,
+        "histogram_mae_frames": 12.55
+      },
+      "empirical": {
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 2.45
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.6,
+      "seed": 20261110,
+      "training_hash": "1a85d473474395b740e96ae136edcec3a10caecbf9c5213fb508065ebd6e52ab",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 91.090500001,
+        "end_s": 101.090500001,
+        "start_ns": 91090500001,
+        "end_ns": 101090500001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 79,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 77,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.7
+      },
+      "median_periodic": {
+        "count_absolute_error": 251,
+        "histogram_mae_frames": 12.55
+      },
+      "empirical": {
+        "count_absolute_error": 16,
+        "histogram_mae_frames": 2.0
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.7,
+      "seed": 1,
+      "training_hash": "7dc25abae2c8d714448600083b9dffce01b6752b667652d32e52b6c8c88509bb",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 106.272250001,
+        "end_s": 116.272250001,
+        "start_ns": 106272250001,
+        "end_ns": 116272250001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 77,
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 0.15
+      },
+      "median_periodic": {
+        "count_absolute_error": 223,
+        "histogram_mae_frames": 11.15
+      },
+      "empirical": {
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 2.15
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.7,
+      "seed": 17,
+      "training_hash": "7dc25abae2c8d714448600083b9dffce01b6752b667652d32e52b6c8c88509bb",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 106.272250001,
+        "end_s": 116.272250001,
+        "start_ns": 106272250001,
+        "end_ns": 116272250001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 77,
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 0.15
+      },
+      "median_periodic": {
+        "count_absolute_error": 223,
+        "histogram_mae_frames": 11.15
+      },
+      "empirical": {
+        "count_absolute_error": 14,
+        "histogram_mae_frames": 1.8
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "fraction": 0.7,
+      "seed": 20261110,
+      "training_hash": "7dc25abae2c8d714448600083b9dffce01b6752b667652d32e52b6c8c88509bb",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:380f1d00ca149111305f890b:block0",
+        "channel": "ASC:1",
+        "start_s": 106.272250001,
+        "end_s": 116.272250001,
+        "start_ns": 106272250001,
+        "end_ns": 116272250001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 77,
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 0.15
+      },
+      "median_periodic": {
+        "count_absolute_error": 223,
+        "histogram_mae_frames": 11.15
+      },
+      "empirical": {
+        "count_absolute_error": 10,
+        "histogram_mae_frames": 2.2
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.5,
+      "seed": 1,
+      "training_hash": "899e73ba341f0583a466cd9668debf705ab60dbaf94e884578fcd3dd70cd9508",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 1.9598,
+        "end_s": 3.919600001,
+        "start_ns": 1960400000,
+        "end_ns": 3920200001,
+        "duration_s": 1.959800001,
+        "interval": "[start,end)",
+        "records": 3654,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 3681,
+        "count_absolute_error": 27,
+        "histogram_mae_frames": 5.85
+      },
+      "median_periodic": {
+        "count_absolute_error": 610,
+        "histogram_mae_frames": 30.5
+      },
+      "empirical": {
+        "count_absolute_error": 16,
+        "histogram_mae_frames": 6.7
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.5,
+      "seed": 17,
+      "training_hash": "899e73ba341f0583a466cd9668debf705ab60dbaf94e884578fcd3dd70cd9508",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 1.9598,
+        "end_s": 3.919600001,
+        "start_ns": 1960400000,
+        "end_ns": 3920200001,
+        "duration_s": 1.959800001,
+        "interval": "[start,end)",
+        "records": 3654,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 3679,
+        "count_absolute_error": 25,
+        "histogram_mae_frames": 5.65
+      },
+      "median_periodic": {
+        "count_absolute_error": 608,
+        "histogram_mae_frames": 30.4
+      },
+      "empirical": {
+        "count_absolute_error": 5,
+        "histogram_mae_frames": 7.15
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.5,
+      "seed": 20261110,
+      "training_hash": "899e73ba341f0583a466cd9668debf705ab60dbaf94e884578fcd3dd70cd9508",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 1.9598,
+        "end_s": 3.919600001,
+        "start_ns": 1960400000,
+        "end_ns": 3920200001,
+        "duration_s": 1.959800001,
+        "interval": "[start,end)",
+        "records": 3654,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 3680,
+        "count_absolute_error": 26,
+        "histogram_mae_frames": 5.8
+      },
+      "median_periodic": {
+        "count_absolute_error": 610,
+        "histogram_mae_frames": 30.5
+      },
+      "empirical": {
+        "count_absolute_error": 30,
+        "histogram_mae_frames": 7.3
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.6,
+      "seed": 1,
+      "training_hash": "3cd8a61a0afbbefbd469897d927608411064201bdc4c7e598a7ec98d39dc743a",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 2.351760001,
+        "end_s": 3.919600001,
+        "start_ns": 2352360001,
+        "end_ns": 3920200001,
+        "duration_s": 1.56784,
+        "interval": "[start,end)",
+        "records": 2920,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 2944,
+        "count_absolute_error": 24,
+        "histogram_mae_frames": 4.8
+      },
+      "median_periodic": {
+        "count_absolute_error": 493,
+        "histogram_mae_frames": 24.65
+      },
+      "empirical": {
+        "count_absolute_error": 42,
+        "histogram_mae_frames": 6.8
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.6,
+      "seed": 17,
+      "training_hash": "3cd8a61a0afbbefbd469897d927608411064201bdc4c7e598a7ec98d39dc743a",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 2.351760001,
+        "end_s": 3.919600001,
+        "start_ns": 2352360001,
+        "end_ns": 3920200001,
+        "duration_s": 1.56784,
+        "interval": "[start,end)",
+        "records": 2920,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 2942,
+        "count_absolute_error": 22,
+        "histogram_mae_frames": 4.6
+      },
+      "median_periodic": {
+        "count_absolute_error": 493,
+        "histogram_mae_frames": 24.65
+      },
+      "empirical": {
+        "count_absolute_error": 26,
+        "histogram_mae_frames": 6.1
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.6,
+      "seed": 20261110,
+      "training_hash": "3cd8a61a0afbbefbd469897d927608411064201bdc4c7e598a7ec98d39dc743a",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 2.351760001,
+        "end_s": 3.919600001,
+        "start_ns": 2352360001,
+        "end_ns": 3920200001,
+        "duration_s": 1.56784,
+        "interval": "[start,end)",
+        "records": 2920,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 2943,
+        "count_absolute_error": 23,
+        "histogram_mae_frames": 4.45
+      },
+      "median_periodic": {
+        "count_absolute_error": 493,
+        "histogram_mae_frames": 24.65
+      },
+      "empirical": {
+        "count_absolute_error": 15,
+        "histogram_mae_frames": 5.45
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.7,
+      "seed": 1,
+      "training_hash": "9962f3c0b104d05ad17c94b8ea0199fbdc5b3128879d7f7caca087c5f545838a",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 2.743720001,
+        "end_s": 3.919600001,
+        "start_ns": 2744320001,
+        "end_ns": 3920200001,
+        "duration_s": 1.17588,
+        "interval": "[start,end)",
+        "records": 2213,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 2194,
+        "count_absolute_error": 19,
+        "histogram_mae_frames": 4.75
+      },
+      "median_periodic": {
+        "count_absolute_error": 346,
+        "histogram_mae_frames": 17.3
+      },
+      "empirical": {
+        "count_absolute_error": 32,
+        "histogram_mae_frames": 5.1
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.7,
+      "seed": 17,
+      "training_hash": "9962f3c0b104d05ad17c94b8ea0199fbdc5b3128879d7f7caca087c5f545838a",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 2.743720001,
+        "end_s": 3.919600001,
+        "start_ns": 2744320001,
+        "end_ns": 3920200001,
+        "duration_s": 1.17588,
+        "interval": "[start,end)",
+        "records": 2213,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 2193,
+        "count_absolute_error": 20,
+        "histogram_mae_frames": 4.6
+      },
+      "median_periodic": {
+        "count_absolute_error": 345,
+        "histogram_mae_frames": 17.25
+      },
+      "empirical": {
+        "count_absolute_error": 19,
+        "histogram_mae_frames": 6.25
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "fraction": 0.7,
+      "seed": 20261110,
+      "training_hash": "9962f3c0b104d05ad17c94b8ea0199fbdc5b3128879d7f7caca087c5f545838a",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:1",
+        "start_s": 2.743720001,
+        "end_s": 3.919600001,
+        "start_ns": 2744320001,
+        "end_ns": 3920200001,
+        "duration_s": 1.17588,
+        "interval": "[start,end)",
+        "records": 2213,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 2195,
+        "count_absolute_error": 18,
+        "histogram_mae_frames": 4.6
+      },
+      "median_periodic": {
+        "count_absolute_error": 345,
+        "histogram_mae_frames": 17.25
+      },
+      "empirical": {
+        "count_absolute_error": 26,
+        "histogram_mae_frames": 4.9
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.5,
+      "seed": 1,
+      "training_hash": "4c6bdd5bb424b939f6a682af3e1707f6a96b49a5cd11af0ef50f9d05082043ac",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 1.9592,
+        "end_s": 3.918400001,
+        "start_ns": 1959200000,
+        "end_ns": 3918400001,
+        "duration_s": 1.959200001,
+        "interval": "[start,end)",
+        "records": 1328,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 1337,
+        "count_absolute_error": 9,
+        "histogram_mae_frames": 2.35
+      },
+      "median_periodic": {
+        "count_absolute_error": 163,
+        "histogram_mae_frames": 4.55
+      },
+      "empirical": {
+        "count_absolute_error": 14,
+        "histogram_mae_frames": 5.8
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.5,
+      "seed": 17,
+      "training_hash": "4c6bdd5bb424b939f6a682af3e1707f6a96b49a5cd11af0ef50f9d05082043ac",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 1.9592,
+        "end_s": 3.918400001,
+        "start_ns": 1959200000,
+        "end_ns": 3918400001,
+        "duration_s": 1.959200001,
+        "interval": "[start,end)",
+        "records": 1328,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 1336,
+        "count_absolute_error": 8,
+        "histogram_mae_frames": 2.6
+      },
+      "median_periodic": {
+        "count_absolute_error": 163,
+        "histogram_mae_frames": 4.75
+      },
+      "empirical": {
+        "count_absolute_error": 44,
+        "histogram_mae_frames": 5.8
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.5,
+      "seed": 20261110,
+      "training_hash": "4c6bdd5bb424b939f6a682af3e1707f6a96b49a5cd11af0ef50f9d05082043ac",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 1.9592,
+        "end_s": 3.918400001,
+        "start_ns": 1959200000,
+        "end_ns": 3918400001,
+        "duration_s": 1.959200001,
+        "interval": "[start,end)",
+        "records": 1328,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 1337,
+        "count_absolute_error": 9,
+        "histogram_mae_frames": 2.85
+      },
+      "median_periodic": {
+        "count_absolute_error": 162,
+        "histogram_mae_frames": 4.7
+      },
+      "empirical": {
+        "count_absolute_error": 75,
+        "histogram_mae_frames": 4.75
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.6,
+      "seed": 1,
+      "training_hash": "ba10a5e202df0a439e7fd656e0dbf888f839c4c85d65d7b294f218b774ad8ca4",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 2.351040001,
+        "end_s": 3.918400001,
+        "start_ns": 2351040001,
+        "end_ns": 3918400001,
+        "duration_s": 1.56736,
+        "interval": "[start,end)",
+        "records": 1064,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 1069,
+        "count_absolute_error": 5,
+        "histogram_mae_frames": 2.45
+      },
+      "median_periodic": {
+        "count_absolute_error": 203,
+        "histogram_mae_frames": 7.35
+      },
+      "empirical": {
+        "count_absolute_error": 12,
+        "histogram_mae_frames": 5.4
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.6,
+      "seed": 17,
+      "training_hash": "ba10a5e202df0a439e7fd656e0dbf888f839c4c85d65d7b294f218b774ad8ca4",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 2.351040001,
+        "end_s": 3.918400001,
+        "start_ns": 2351040001,
+        "end_ns": 3918400001,
+        "duration_s": 1.56736,
+        "interval": "[start,end)",
+        "records": 1064,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 1068,
+        "count_absolute_error": 4,
+        "histogram_mae_frames": 2.3
+      },
+      "median_periodic": {
+        "count_absolute_error": 204,
+        "histogram_mae_frames": 7.4
+      },
+      "empirical": {
+        "count_absolute_error": 7,
+        "histogram_mae_frames": 4.55
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.6,
+      "seed": 20261110,
+      "training_hash": "ba10a5e202df0a439e7fd656e0dbf888f839c4c85d65d7b294f218b774ad8ca4",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 2.351040001,
+        "end_s": 3.918400001,
+        "start_ns": 2351040001,
+        "end_ns": 3918400001,
+        "duration_s": 1.56736,
+        "interval": "[start,end)",
+        "records": 1064,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 1069,
+        "count_absolute_error": 5,
+        "histogram_mae_frames": 2.45
+      },
+      "median_periodic": {
+        "count_absolute_error": 204,
+        "histogram_mae_frames": 7.4
+      },
+      "empirical": {
+        "count_absolute_error": 52,
+        "histogram_mae_frames": 6.4
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.7,
+      "seed": 1,
+      "training_hash": "014866b94117a1bbf643a740c49fbfd0031296ad82e140cd6d81eb029972893d",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 2.742880001,
+        "end_s": 3.918400001,
+        "start_ns": 2742880001,
+        "end_ns": 3918400001,
+        "duration_s": 1.17552,
+        "interval": "[start,end)",
+        "records": 804,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 797,
+        "count_absolute_error": 7,
+        "histogram_mae_frames": 2.65
+      },
+      "median_periodic": {
+        "count_absolute_error": 152,
+        "histogram_mae_frames": 5.8
+      },
+      "empirical": {
+        "count_absolute_error": 19,
+        "histogram_mae_frames": 4.25
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.7,
+      "seed": 17,
+      "training_hash": "014866b94117a1bbf643a740c49fbfd0031296ad82e140cd6d81eb029972893d",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 2.742880001,
+        "end_s": 3.918400001,
+        "start_ns": 2742880001,
+        "end_ns": 3918400001,
+        "duration_s": 1.17552,
+        "interval": "[start,end)",
+        "records": 804,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 797,
+        "count_absolute_error": 7,
+        "histogram_mae_frames": 2.65
+      },
+      "median_periodic": {
+        "count_absolute_error": 152,
+        "histogram_mae_frames": 5.9
+      },
+      "empirical": {
+        "count_absolute_error": 38,
+        "histogram_mae_frames": 5.2
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "fraction": 0.7,
+      "seed": 20261110,
+      "training_hash": "014866b94117a1bbf643a740c49fbfd0031296ad82e140cd6d81eb029972893d",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+        "channel": "ASC:2",
+        "start_s": 2.742880001,
+        "end_s": 3.918400001,
+        "start_ns": 2742880001,
+        "end_ns": 3918400001,
+        "duration_s": 1.17552,
+        "interval": "[start,end)",
+        "records": 804,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 798,
+        "count_absolute_error": 6,
+        "histogram_mae_frames": 2.5
+      },
+      "median_periodic": {
+        "count_absolute_error": 153,
+        "histogram_mae_frames": 5.85
+      },
+      "empirical": {
+        "count_absolute_error": 20,
+        "histogram_mae_frames": 3.9
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.5,
+      "seed": 1,
+      "training_hash": "87e23e89af626709bf7f903235ad03917f831da9af22520d1b24de21c5712983",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 119.3608,
+        "end_s": 129.3608,
+        "start_ns": 119360800000,
+        "end_ns": 129360800000,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.3
+      },
+      "median_periodic": {
+        "count_absolute_error": 133,
+        "histogram_mae_frames": 6.65
+      },
+      "empirical": {
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 1.95
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.5,
+      "seed": 17,
+      "training_hash": "87e23e89af626709bf7f903235ad03917f831da9af22520d1b24de21c5712983",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 119.3608,
+        "end_s": 129.3608,
+        "start_ns": 119360800000,
+        "end_ns": 129360800000,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.3
+      },
+      "median_periodic": {
+        "count_absolute_error": 133,
+        "histogram_mae_frames": 6.65
+      },
+      "empirical": {
+        "count_absolute_error": 10,
+        "histogram_mae_frames": 2.1
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.5,
+      "seed": 20261110,
+      "training_hash": "87e23e89af626709bf7f903235ad03917f831da9af22520d1b24de21c5712983",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 119.3608,
+        "end_s": 129.3608,
+        "start_ns": 119360800000,
+        "end_ns": 129360800000,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.2
+      },
+      "median_periodic": {
+        "count_absolute_error": 133,
+        "histogram_mae_frames": 6.65
+      },
+      "empirical": {
+        "count_absolute_error": 7,
+        "histogram_mae_frames": 2.25
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.6,
+      "seed": 1,
+      "training_hash": "09eb643cbbff642a3559d7f6bfbae05b5c23fcdbcd4243f8f339f3726de25f55",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 143.232960001,
+        "end_s": 153.232960001,
+        "start_ns": 143232960001,
+        "end_ns": 153232960001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.1
+      },
+      "median_periodic": {
+        "count_absolute_error": 276,
+        "histogram_mae_frames": 13.8
+      },
+      "empirical": {
+        "count_absolute_error": 5,
+        "histogram_mae_frames": 1.85
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.6,
+      "seed": 17,
+      "training_hash": "09eb643cbbff642a3559d7f6bfbae05b5c23fcdbcd4243f8f339f3726de25f55",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 143.232960001,
+        "end_s": 153.232960001,
+        "start_ns": 143232960001,
+        "end_ns": 153232960001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.1
+      },
+      "median_periodic": {
+        "count_absolute_error": 276,
+        "histogram_mae_frames": 13.8
+      },
+      "empirical": {
+        "count_absolute_error": 3,
+        "histogram_mae_frames": 1.85
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.6,
+      "seed": 20261110,
+      "training_hash": "09eb643cbbff642a3559d7f6bfbae05b5c23fcdbcd4243f8f339f3726de25f55",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 143.232960001,
+        "end_s": 153.232960001,
+        "start_ns": 143232960001,
+        "end_ns": 153232960001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.1
+      },
+      "median_periodic": {
+        "count_absolute_error": 276,
+        "histogram_mae_frames": 13.8
+      },
+      "empirical": {
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 2.45
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.7,
+      "seed": 1,
+      "training_hash": "1e20b79c3ad1295d5e557570da0a23c2e01ca2a89290a4618579632e7fe786fe",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 167.105120001,
+        "end_s": 177.105120001,
+        "start_ns": 167105120001,
+        "end_ns": 177105120001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.1
+      },
+      "median_periodic": {
+        "count_absolute_error": 371,
+        "histogram_mae_frames": 18.55
+      },
+      "empirical": {
+        "count_absolute_error": 18,
+        "histogram_mae_frames": 2.5
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.7,
+      "seed": 17,
+      "training_hash": "1e20b79c3ad1295d5e557570da0a23c2e01ca2a89290a4618579632e7fe786fe",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 167.105120001,
+        "end_s": 177.105120001,
+        "start_ns": 167105120001,
+        "end_ns": 177105120001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.1
+      },
+      "median_periodic": {
+        "count_absolute_error": 370,
+        "histogram_mae_frames": 18.5
+      },
+      "empirical": {
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 1.5
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "fraction": 0.7,
+      "seed": 20261110,
+      "training_hash": "1e20b79c3ad1295d5e557570da0a23c2e01ca2a89290a4618579632e7fe786fe",
+      "test_window": {
+        "dataset_id": "653c23317e5fdf712edc9288",
+        "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+        "channel": "ASC:1",
+        "start_s": 167.105120001,
+        "end_s": 177.105120001,
+        "start_ns": 167105120001,
+        "end_ns": 177105120001,
+        "duration_s": 10.0,
+        "interval": "[start,end)",
+        "records": 80,
+        "unsupported_source_events": 0,
+        "coverage": "RECORDED_FRAMES_ONLY"
+      },
+      "mean_periodic": {
+        "records": 78,
+        "count_absolute_error": 2,
+        "histogram_mae_frames": 0.1
+      },
+      "median_periodic": {
+        "count_absolute_error": 371,
+        "histogram_mae_frames": 18.55
+      },
+      "empirical": {
+        "count_absolute_error": 11,
+        "histogram_mae_frames": 1.85
+      }
+    }
+  ]
+}

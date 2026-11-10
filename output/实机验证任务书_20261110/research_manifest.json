@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-10",
+  "software_version": "1.0.0",
+  "scope": "document research only; no hardware executed",
+  "evidence": [
+    {
+      "path": "C:\\Users\\Xu\\.codex\\.chatgpt-projects\\g-p-6ac799bae44481918a534c630b30a886\\work_company_20261022\\report.md",
+      "sha256": "5f513438251e656794b33a162f5d0cf4929467a61641a1c1a3b22619435cc5e0"
+    },
+    {
+      "path": "C:\\Users\\Xu\\.codex\\.chatgpt-projects\\g-p-6ac799bae44481918a534c630b30a886\\output\\公司硬件复用与全身SDK方案_20261022\\tables\\采购清单逐项提取.csv",
+      "sha256": "ffc9f79524af6d653137c4e9cc5b2f0b5352affbcc2616be26a18d21075e43bc"
+    },
+    {
+      "path": "C:\\Users\\Xu\\.codex\\.chatgpt-projects\\g-p-6ac799bae44481918a534c630b30a886\\output\\定制RK3588多路CAN通信方案_20261028\\26轴逐电机配置与缺口.csv",
+      "sha256": "f9f9060ae7d433fd639a13dc592f628389d0ef65c9f21cc4635d2dd3d7a4ea45"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\src\\robot_comm_lab\\config.py",
+      "sha256": "e16f977e8ad822a670b0e15a1f0c68ee66996fdd61ecf2507a5270ecb7802fef"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\src\\robot_comm_lab\\planning.py",
+      "sha256": "deb64be3ce753bf7f35facb95094fe4778a3fbb1ac574d17cbcba43b575c19d5"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\src\\robot_comm_lab\\simulation.py",
+      "sha256": "2a602adc1aa4ee72c6c3e155e665711e776abe69fb18f4586a916f52b940358e"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\src\\robot_comm_lab\\network.py",
+      "sha256": "dfd8398075973424d4921afd88d8b56dd8c217e417145afc5d710873ad649e8f"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\src\\robot_comm_lab\\mock_sdk.py",
+      "sha256": "c5822905ab6626af6a48bf13a5856364b805879c87c79bdf24c65714ba3cd955"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\src\\robot_comm_lab\\replay.py",
+      "sha256": "ac500be43a2ef1ad19269378a7550b13c843f567efa5df38e5b03308c181c3a3"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\reports\\V1.md",
+      "sha256": "39a82cfc44cabb5fe4c1486044346803daa6f3305bd4e0390347f36a54725c61"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\docs\\calculations.md",
+      "sha256": "b30ab8e12f076a74ffaf09c2959e80c5a2a6740e23104399b059d88dda4958ac"
+    },
+    {
+      "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\docs\\实机验证任务书_20261110.md",
+      "sha256": "4f925f18b7edd9b73169569b4391cba85ed265d418d4f15f6ee5e48f33ea4810"
+    }
+  ],
+  "sources": [
+    "https://www.peak-system.com/produktcd/Pdf/English/PCAN-USB-FD_UserMan_eng.pdf",
+    "https://www.ni.com/en/support/documentation/supplemental/09/can-physical-layer-and-termination-guide.html",
+    "https://docs.kernel.org/networking/can.html",
+    "https://github.com/linux-can/can-utils/blob/master/candump.c",
+    "https://www.zlg.cn/can/can/product/id/42.html",
+    "https://www.zlg.cn/data/upload/software/Can/CAN_test_um.pdf",
+    "https://www.vector.com/en/product/canalyzer/",
+    "https://support.vector.com/kb/sys_attachment.do?sys_id=3aada43b1b6a58548e9a535c2e4bcbed",
+    "https://www.cubemars.com/images/file/20250522/1747899365958473.pdf",
+    "https://www.wireshark.org/docs/wsug_html_chunked/ChStatIOGraphs.html",
+    "https://python-can.readthedocs.io/en/stable/interfaces/pcan.html"
+  ]
+}

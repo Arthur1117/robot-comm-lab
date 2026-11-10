@@ -1,0 +1,14 @@
+{
+  "browser": "Actual in-app browser",
+  "version": "1.2.0",
+  "checks": [
+    "company dataset open",
+    "held-out models built",
+    "nine sensitivity checks displayed",
+    "queue scenario comparison displayed",
+    "downloaded JSON parsed and verified"
+  ],
+  "snapshot": "reports/V2-ui-validation.png",
+  "download": "reports/V2-ui-export.json",
+  "physical_tx_count": 0
+}

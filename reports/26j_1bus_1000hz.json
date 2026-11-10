@@ -1,0 +1,29 @@
+{
+  "status": "VALID_CONFIG",
+  "stage": "M0",
+  "config_hash": "a3877607dd5f61772e1819dcc06b5491ebbb00ccd1ae6aef7f856efeff5c87ae",
+  "model_revision": "schema-1.0/m0-1",
+  "software_version": "1.0.0",
+  "dependencies": {
+    "pydantic": "2.14.2",
+    "PyYAML": "6.0.3"
+  },
+  "summary": {
+    "project": "MOCK_teaching_26j_1b_1000us",
+    "buses": 1,
+    "nodes": 27,
+    "streams": 52,
+    "joints": 26
+  },
+  "hardware_access": "NOT_IMPLEMENTED",
+  "physical_tx_count": 0,
+  "timing_status": "NOT_IMPLEMENTED",
+  "fd_status": "NOT_REQUESTED",
+  "assumptions": [
+    "仅校验配置结构和跨字段语义；不加载协议资产或后端"
+  ],
+  "limitations": [
+    "配置通过不表示带宽、可调度性、协议、标定或硬件安全通过",
+    "virtual/replay 仅为配置值，本阶段没有运行传输"
+  ]
+}

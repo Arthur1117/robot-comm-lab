@@ -1,0 +1,29 @@
+{
+  "status": "VALID_CONFIG",
+  "stage": "M0",
+  "config_hash": "dfdb402a51565a427f1afb6b0376b718a91ef2334d0f91db33c41653d8444e8a",
+  "model_revision": "schema-1.0/m0-1",
+  "software_version": "1.0.0",
+  "dependencies": {
+    "pydantic": "2.14.2",
+    "PyYAML": "6.0.3"
+  },
+  "summary": {
+    "project": "mock_fd_unverified",
+    "buses": 1,
+    "nodes": 2,
+    "streams": 2,
+    "joints": 1
+  },
+  "hardware_access": "NOT_IMPLEMENTED",
+  "physical_tx_count": 0,
+  "timing_status": "NOT_IMPLEMENTED",
+  "fd_status": "UNVERIFIED_MODEL",
+  "assumptions": [
+    "仅校验配置结构和跨字段语义；不加载协议资产或后端"
+  ],
+  "limitations": [
+    "配置通过不表示带宽、可调度性、协议、标定或硬件安全通过",
+    "virtual/replay 仅为配置值，本阶段没有运行传输"
+  ]
+}

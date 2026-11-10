@@ -1,0 +1,7 @@
+{
+  "source": "actual browser JSON download",
+  "sha256": "7bc1d081bbabe5fdcf8eb884e31d54005879ca0b388e8727040b95ae0ec0b3c7",
+  "core_report_equal": true,
+  "busiest_utilization_upper": 0.378,
+  "software_version": "0.2.0"
+}

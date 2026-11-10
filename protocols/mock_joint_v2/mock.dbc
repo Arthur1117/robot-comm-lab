@@ -1,0 +1,14 @@
+VERSION "MOCK_ONLY v2 - big endian - not a vendor protocol"
+NS_ :
+BS_:
+BU_: Host Motor
+BO_ 257 MockCommand: 8 Host
+ SG_ sequence : 7|16@0+ (1,0) [0|65535] "" Motor
+ SG_ position : 23|16@0- (0.001,0) [-32.768|32.767] "rad" Motor
+ SG_ velocity : 39|16@0- (0.001,0) [-32.768|32.767] "rad/s" Motor
+ SG_ effort : 55|16@0- (0.001,0) [-32.768|32.767] "Nm" Motor
+BO_ 385 MockFeedback: 8 Motor
+ SG_ sequence : 7|16@0+ (1,0) [0|65535] "" Host
+ SG_ position : 23|16@0- (0.001,0) [-32.768|32.767] "rad" Host
+ SG_ velocity : 39|16@0- (0.001,0) [-32.768|32.767] "rad/s" Host
+ SG_ effort : 55|16@0- (0.001,0) [-32.768|32.767] "Nm" Host

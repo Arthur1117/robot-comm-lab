@@ -1,0 +1,31 @@
+name: mock_joint_v2
+revision: '1.0'
+kind: mock
+provenance: MOCK_ONLY synthetic teaching protocol
+supported_models:
+- MOCK_ONLY
+firmware_range: not applicable
+frame_definitions:
+  command_id: 257
+  feedback_id: 385
+  dbc: mock.dbc
+unit_conversions: SI; signed integers x0.001; ties-to-even quantization
+capabilities:
+- position
+- velocity
+- effort
+- bounded_virtual_exchange
+state_machine:
+- OFFLINE
+- READY
+- ARMED
+- ACTIVE
+- FAULT
+transactions:
+- mock command echo
+fault_map:
+- TIMEOUT
+- STALE_COMMAND
+- LEASE_EXPIRED
+safety_behavior: virtual gate only; physical backend absent
+golden_vectors: golden_vectors.json

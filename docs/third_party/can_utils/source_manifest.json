@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/linux-can/can-utils",
+  "revision": "master",
+  "commit_resolved": false,
+  "retrieved": "2026-11-10",
+  "chosen_license": "BSD-3-Clause",
+  "files": [
+    {
+      "file": "canframelen.c",
+      "url": "https://raw.githubusercontent.com/linux-can/can-utils/master/canframelen.c",
+      "sha256": "118144639cd65255fb849937584230733f04de13bff3d19d2b3fb20a87e8866a"
+    },
+    {
+      "file": "canframelen.h",
+      "url": "https://raw.githubusercontent.com/linux-can/can-utils/master/canframelen.h",
+      "sha256": "eb5a35a56fee4dfedb91acd18f6e5dec6e53a4011b40d3b2769afd3f58b5cccd"
+    }
+  ],
+  "scope": "Classical data-frame reference only; upstream FD exact is unsupported; vendored bytes pinned by SHA256"
+}

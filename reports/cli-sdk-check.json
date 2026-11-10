@@ -1,0 +1,51 @@
+{
+  "protocol": "mock_be",
+  "state": "ACTIVE",
+  "feedback": {
+    "values": {
+      "sequence": 1,
+      "position": 0.2,
+      "velocity": 0.1,
+      "effort": 0.0
+    },
+    "received_ns": 103059093000000,
+    "model": "MOCK setpoint echo; no dynamics"
+  },
+  "error": null,
+  "events": [
+    {
+      "index": 0,
+      "source": "MOCK_ONLY",
+      "bus": "virtual",
+      "direction": "command",
+      "arbitration_id": 257,
+      "extended": false,
+      "is_fd": false,
+      "data_hex": "000100c800640000",
+      "host_monotonic_ns": 103059093000000,
+      "timestamp_domain": "host_monotonic",
+      "timestamp_point": "application",
+      "device_timestamp": null,
+      "device_timestamp_reason": "virtual mock has no device clock"
+    },
+    {
+      "index": 1,
+      "source": "MOCK_ONLY",
+      "bus": "virtual",
+      "direction": "feedback",
+      "arbitration_id": 385,
+      "extended": false,
+      "is_fd": false,
+      "data_hex": "000100c800640000",
+      "host_monotonic_ns": 103059093000000,
+      "timestamp_domain": "host_monotonic",
+      "timestamp_point": "application",
+      "device_timestamp": null,
+      "device_timestamp_reason": "virtual mock has no device clock"
+    }
+  ],
+  "rejections": [],
+  "physical_tx_count": 0,
+  "virtual_tx_count": 1,
+  "limitation": "MOCK_ONLY；命令回显，不模拟电机动力学；VirtualBus不验证线速/仲裁"
+}

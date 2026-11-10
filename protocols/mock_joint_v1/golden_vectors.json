@@ -1,0 +1,10 @@
+[
+  {
+    "sequence": 1,
+    "position": 1.0,
+    "velocity": -0.5,
+    "effort": 2.0,
+    "hex": "0100e8030cfed007",
+    "source": "independent manual int16 two-complement, endian decomposition"
+  }
+]

@@ -1,0 +1,721 @@
+{
+  "$defs": {
+    "Analysis": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_s": {
+          "exclusiveMinimum": 0,
+          "maximum": 3600,
+          "title": "Duration S",
+          "type": "number"
+        },
+        "seeds": {
+          "items": {
+            "maximum": 4294967295,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "title": "Seeds",
+          "type": "array"
+        },
+        "planning_load_target": {
+          "default": 0.5,
+          "exclusiveMinimum": 0,
+          "maximum": 1,
+          "title": "Planning Load Target",
+          "type": "number"
+        },
+        "error_model": {
+          "$ref": "#/$defs/ErrorModel"
+        }
+      },
+      "required": [
+        "duration_s",
+        "seeds",
+        "error_model"
+      ],
+      "title": "Analysis",
+      "type": "object"
+    },
+    "Bus": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "frame_family": {
+          "enum": [
+            "classical",
+            "fd_iso"
+          ],
+          "title": "Frame Family",
+          "type": "string"
+        },
+        "nominal_bitrate": {
+          "exclusiveMinimum": 0,
+          "title": "Nominal Bitrate",
+          "type": "integer"
+        },
+        "data_bitrate": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Data Bitrate"
+        },
+        "timing_source": {
+          "enum": [
+            "structural_upper",
+            "exact_frame",
+            "user_assumed",
+            "measured"
+          ],
+          "title": "Timing Source",
+          "type": "string"
+        },
+        "backend": {
+          "default": "none",
+          "enum": [
+            "none",
+            "virtual",
+            "replay",
+            "pcan",
+            "socketcan"
+          ],
+          "title": "Backend",
+          "type": "string"
+        },
+        "channel": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channel"
+        }
+      },
+      "required": [
+        "name",
+        "frame_family",
+        "nominal_bitrate",
+        "timing_source"
+      ],
+      "title": "Bus",
+      "type": "object"
+    },
+    "ErrorModel": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "none",
+          "title": "Kind",
+          "type": "string"
+        },
+        "max_events_per_window": {
+          "maximum": 0,
+          "minimum": 0,
+          "title": "Max Events Per Window",
+          "type": "integer"
+        },
+        "window_ms": {
+          "exclusiveMinimum": 0,
+          "title": "Window Ms",
+          "type": "integer"
+        },
+        "max_retries_per_frame": {
+          "maximum": 0,
+          "minimum": 0,
+          "title": "Max Retries Per Frame",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "kind",
+        "max_events_per_window",
+        "window_ms",
+        "max_retries_per_frame"
+      ],
+      "title": "ErrorModel",
+      "type": "object"
+    },
+    "Joint": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "bus": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Bus",
+          "type": "string"
+        },
+        "node_id": {
+          "minimum": 0,
+          "title": "Node Id",
+          "type": "integer"
+        },
+        "protocol": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Protocol",
+          "type": "string"
+        },
+        "joint_direction": {
+          "title": "Joint Direction",
+          "type": "integer"
+        },
+        "zero_offset_rad": {
+          "title": "Zero Offset Rad",
+          "type": "number"
+        },
+        "joint_limits": {
+          "$ref": "#/$defs/JointLimits"
+        }
+      },
+      "required": [
+        "name",
+        "bus",
+        "node_id",
+        "protocol",
+        "joint_direction",
+        "zero_offset_rad",
+        "joint_limits"
+      ],
+      "title": "Joint",
+      "type": "object"
+    },
+    "JointLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "position_min_rad": {
+          "title": "Position Min Rad",
+          "type": "number"
+        },
+        "position_max_rad": {
+          "title": "Position Max Rad",
+          "type": "number"
+        },
+        "velocity_max_rad_s": {
+          "exclusiveMinimum": 0,
+          "title": "Velocity Max Rad S",
+          "type": "number"
+        },
+        "torque_max_Nm": {
+          "exclusiveMinimum": 0,
+          "title": "Torque Max Nm",
+          "type": "number"
+        }
+      },
+      "required": [
+        "position_min_rad",
+        "position_max_rad",
+        "velocity_max_rad_s",
+        "torque_max_Nm"
+      ],
+      "title": "JointLimits",
+      "type": "object"
+    },
+    "Node": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "bus": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Bus",
+          "type": "string"
+        },
+        "tx_queue": {
+          "enum": [
+            "priority",
+            "fifo"
+          ],
+          "title": "Tx Queue",
+          "type": "string"
+        },
+        "queue_capacity": {
+          "exclusiveMinimum": 0,
+          "maximum": 100000,
+          "title": "Queue Capacity",
+          "type": "integer"
+        },
+        "mailboxes": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mailboxes"
+        }
+      },
+      "required": [
+        "name",
+        "bus",
+        "tx_queue",
+        "queue_capacity"
+      ],
+      "title": "Node",
+      "type": "object"
+    },
+    "Project": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "mode": {
+          "default": "offline",
+          "enum": [
+            "offline",
+            "virtual",
+            "replay",
+            "listen_only",
+            "bench"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "hardware_enabled": {
+          "default": false,
+          "title": "Hardware Enabled",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Project",
+      "type": "object"
+    },
+    "Protocol": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "path": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "mock",
+            "vendor"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "revision": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Revision"
+        },
+        "provenance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Provenance"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "name",
+        "path",
+        "kind"
+      ],
+      "title": "Protocol",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "document": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Document",
+          "type": "string"
+        },
+        "version": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version",
+          "type": "string"
+        },
+        "published": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Published",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-fA-F]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "license_or_authorization": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "License Or Authorization",
+          "type": "string"
+        },
+        "reviewer": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reviewer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document",
+        "version",
+        "published",
+        "sha256",
+        "license_or_authorization",
+        "reviewer"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Safety": {
+      "additionalProperties": false,
+      "properties": {
+        "allow_tx": {
+          "default": false,
+          "title": "Allow Tx",
+          "type": "boolean"
+        },
+        "allowed_ids": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "items": {
+                  "maximum": 536870911,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              "type": "object"
+            },
+            {
+              "items": {
+                "type": "integer"
+              },
+              "type": "array"
+            }
+          ],
+          "title": "Allowed Ids"
+        },
+        "command_ttl_ms": {
+          "exclusiveMinimum": 0,
+          "title": "Command Ttl Ms",
+          "type": "integer"
+        },
+        "feedback_timeout_ms": {
+          "exclusiveMinimum": 0,
+          "title": "Feedback Timeout Ms",
+          "type": "integer"
+        },
+        "owner_lease_ms": {
+          "exclusiveMinimum": 0,
+          "title": "Owner Lease Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "command_ttl_ms",
+        "feedback_timeout_ms",
+        "owner_lease_ms"
+      ],
+      "title": "Safety",
+      "type": "object"
+    },
+    "Stream": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "bus": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Bus",
+          "type": "string"
+        },
+        "sender": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Sender",
+          "type": "string"
+        },
+        "can_id": {
+          "maximum": 536870911,
+          "minimum": 0,
+          "title": "Can Id",
+          "type": "integer"
+        },
+        "extended": {
+          "title": "Extended",
+          "type": "boolean"
+        },
+        "frame_type": {
+          "const": "data",
+          "title": "Frame Type",
+          "type": "string"
+        },
+        "is_fd": {
+          "title": "Is Fd",
+          "type": "boolean"
+        },
+        "brs": {
+          "title": "Brs",
+          "type": "boolean"
+        },
+        "payload_bytes": {
+          "maximum": 64,
+          "minimum": 0,
+          "title": "Payload Bytes",
+          "type": "integer"
+        },
+        "padding_byte": {
+          "maximum": 255,
+          "minimum": 0,
+          "title": "Padding Byte",
+          "type": "integer"
+        },
+        "traffic": {
+          "$ref": "#/$defs/Traffic"
+        }
+      },
+      "required": [
+        "name",
+        "bus",
+        "sender",
+        "can_id",
+        "extended",
+        "frame_type",
+        "is_fd",
+        "brs",
+        "payload_bytes",
+        "padding_byte",
+        "traffic"
+      ],
+      "title": "Stream",
+      "type": "object"
+    },
+    "Traffic": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "periodic",
+            "sporadic"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "period_us": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Period Us"
+        },
+        "min_interval_us": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Min Interval Us"
+        },
+        "burst": {
+          "default": 1,
+          "exclusiveMinimum": 0,
+          "title": "Burst",
+          "type": "integer"
+        },
+        "deadline_us": {
+          "exclusiveMinimum": 0,
+          "title": "Deadline Us",
+          "type": "integer"
+        },
+        "jitter_us": {
+          "minimum": 0,
+          "title": "Jitter Us",
+          "type": "integer"
+        },
+        "phase_us": {
+          "minimum": 0,
+          "title": "Phase Us",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "kind",
+        "deadline_us",
+        "jitter_us",
+        "phase_us"
+      ],
+      "title": "Traffic",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "project": {
+      "$ref": "#/$defs/Project"
+    },
+    "buses": {
+      "items": {
+        "$ref": "#/$defs/Bus"
+      },
+      "maxItems": 1000,
+      "minItems": 1,
+      "title": "Buses",
+      "type": "array"
+    },
+    "nodes": {
+      "items": {
+        "$ref": "#/$defs/Node"
+      },
+      "maxItems": 10000,
+      "minItems": 1,
+      "title": "Nodes",
+      "type": "array"
+    },
+    "streams": {
+      "items": {
+        "$ref": "#/$defs/Stream"
+      },
+      "maxItems": 10000,
+      "title": "Streams",
+      "type": "array"
+    },
+    "protocols": {
+      "items": {
+        "$ref": "#/$defs/Protocol"
+      },
+      "maxItems": 1000,
+      "title": "Protocols",
+      "type": "array"
+    },
+    "joints": {
+      "items": {
+        "$ref": "#/$defs/Joint"
+      },
+      "maxItems": 10000,
+      "title": "Joints",
+      "type": "array"
+    },
+    "analysis": {
+      "$ref": "#/$defs/Analysis"
+    },
+    "safety": {
+      "$ref": "#/$defs/Safety"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project",
+    "buses",
+    "nodes",
+    "streams",
+    "protocols",
+    "joints",
+    "analysis",
+    "safety"
+  ],
+  "title": "ProjectConfig",
+  "type": "object"
+}

@@ -1,0 +1,6893 @@
+{
+  "version": "validation-evidence-v2",
+  "frame_budget": {
+    "revision": "record-constrained-v2-1",
+    "model_revision": "classical-content-crc15-1",
+    "window": {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "start_s": 0.0,
+      "end_s": 10.0,
+      "start_ns": 27743762302,
+      "end_ns": 37743762302,
+      "duration_s": 10.0,
+      "interval": "[start,end)",
+      "records": 328,
+      "unsupported_source_events": 0,
+      "coverage": "SAMPLED_RECORDS_ONLY"
+    },
+    "status": "NORMAL_FRAME_DIGITAL_MODEL",
+    "totals": {
+      "service_bits": 38993,
+      "structural_lower_bits": 36408,
+      "structural_upper_bits": 44280,
+      "stuff_bits": 2585
+    },
+    "unmodeled_records": 0,
+    "assumed_format_records": 328,
+    "bitrate": 1000000,
+    "recorded_service_percent": 0.38993,
+    "measured_bus_utilization": null,
+    "physical_validation": false,
+    "assumptions": [
+      "正常经典CAN数据帧；CRC15与动态填充按ID及数据计算",
+      "IFS计入一次；按记录时间归属窗口，不自动解释为SOF/EOF占用",
+      "不含错误、重传、过载帧和硬件处理；速率与全量采集需要另证"
+    ]
+  },
+  "traffic": {
+    "revision": "record-constrained-v2-1",
+    "status": "HELD_OUT_RECORDED_TRAFFIC_ONLY",
+    "seed": 20261110,
+    "train_window": {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "start_s": 0,
+      "end_s": 2628.37298764,
+      "start_ns": 27743762302,
+      "end_ns": 2656116749942,
+      "duration_s": 2628.37298764,
+      "interval": "[start,end)",
+      "records": 86109,
+      "unsupported_source_events": 0,
+      "coverage": "SAMPLED_RECORDS_ONLY"
+    },
+    "test_window": {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "start_s": 2628.37298764,
+      "end_s": 2638.37298764,
+      "start_ns": 2656116749942,
+      "end_ns": 2666116749942,
+      "duration_s": 10.0,
+      "interval": "[start,end)",
+      "records": 325,
+      "unsupported_source_events": 0,
+      "coverage": "SAMPLED_RECORDS_ONLY"
+    },
+    "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+    "fitted_parameters": {
+      "515": {
+        "training_records": 25069,
+        "interval_ns": {
+          "count": 25068,
+          "min": 99271450,
+          "median": 100810936.5,
+          "p95": 110133226.1,
+          "p99": 110418963.04999998,
+          "max": 117641207,
+          "mean": 104848513.94020265
+        }
+      },
+      "516": {
+        "training_records": 23999,
+        "interval_ns": {
+          "count": 23998,
+          "min": 99133121,
+          "median": 101287076.0,
+          "p95": 120390873.0,
+          "p99": 121379732.63,
+          "max": 130245510,
+          "mean": 109523741.66105509
+        }
+      },
+      "518": {
+        "training_records": 23899,
+        "interval_ns": {
+          "count": 23898,
+          "min": 98983848,
+          "median": 104037407.0,
+          "p95": 120133137.3,
+          "p99": 120674277.99,
+          "max": 125657481,
+          "mean": 109982117.8655536
+        }
+      },
+      "519": {
+        "training_records": 13142,
+        "interval_ns": {
+          "count": 13141,
+          "min": 182769011,
+          "median": 200011909.0,
+          "p95": 201315078.0,
+          "p99": 202678155.2,
+          "max": 216301150,
+          "mean": 200008234.07176015
+        }
+      }
+    },
+    "excluded_training_ids": [],
+    "unseen_test_ids": [],
+    "observed": {
+      "records": 325,
+      "streams": {
+        "515": {
+          "records": 95,
+          "hz": 9.5,
+          "interval_ms": {
+            "count": 94,
+            "min": 99.954739,
+            "median": 109.102136,
+            "p95": 110.13866425,
+            "p99": 110.63325387,
+            "max": 110.873046,
+            "mean": 105.21586322340426
+          }
+        },
+        "516": {
+          "records": 90,
+          "hz": 9.0,
+          "interval_ms": {
+            "count": 89,
+            "min": 99.980989,
+            "median": 118.58496,
+            "p95": 120.033073,
+            "p99": 121.23800904000001,
+            "max": 121.43026,
+            "mean": 110.10248101123597
+          }
+        },
+        "518": {
+          "records": 90,
+          "hz": 9.0,
+          "interval_ms": {
+            "count": 89,
+            "min": 99.944822,
+            "median": 119.720454,
+            "p95": 120.1551684,
+            "p99": 120.36356424,
+            "max": 121.537596,
+            "mean": 111.01610198876404
+          }
+        },
+        "519": {
+          "records": 50,
+          "hz": 5.0,
+          "interval_ms": {
+            "count": 49,
+            "min": 198.88307,
+            "median": 199.999022,
+            "p95": 201.0508058,
+            "p99": 201.15863252,
+            "max": 201.201893,
+            "mean": 200.0060224081633
+          }
+        }
+      },
+      "histogram": [
+        15,
+        17,
+        16,
+        17,
+        15,
+        16,
+        17,
+        17,
+        15,
+        16,
+        17,
+        16,
+        15,
+        17,
+        17,
+        16,
+        16,
+        16,
+        17,
+        17
+      ]
+    },
+    "models": {
+      "periodic_median": {
+        "metrics": {
+          "records": 345,
+          "streams": {
+            "518": {
+              "records": 97,
+              "hz": 9.7,
+              "interval_ms": {
+                "count": 96,
+                "min": 104.037407,
+                "median": 104.037407,
+                "p95": 104.037407,
+                "p99": 104.037407,
+                "max": 104.037407,
+                "mean": 104.03740699999999
+              }
+            },
+            "515": {
+              "records": 99,
+              "hz": 9.9,
+              "interval_ms": {
+                "count": 98,
+                "min": 100.810936,
+                "median": 100.810936,
+                "p95": 100.810936,
+                "p99": 100.810936,
+                "max": 100.810936,
+                "mean": 100.810936
+              }
+            },
+            "516": {
+              "records": 99,
+              "hz": 9.9,
+              "interval_ms": {
+                "count": 98,
+                "min": 101.287076,
+                "median": 101.287076,
+                "p95": 101.287076,
+                "p99": 101.287076,
+                "max": 101.287076,
+                "mean": 101.287076
+              }
+            },
+            "519": {
+              "records": 50,
+              "hz": 5.0,
+              "interval_ms": {
+                "count": 49,
+                "min": 200.011909,
+                "median": 200.011909,
+                "p95": 200.011909,
+                "p99": 200.011909,
+                "max": 200.011909,
+                "mean": 200.011909
+              }
+            }
+          },
+          "histogram": [
+            17,
+            18,
+            17,
+            18,
+            16,
+            18,
+            17,
+            18,
+            17,
+            17,
+            16,
+            18,
+            17,
+            18,
+            17,
+            17,
+            17,
+            17,
+            17,
+            18
+          ]
+        },
+        "comparison": [
+          {
+            "can_id": 515,
+            "actual_count": 95,
+            "predicted_count": 99,
+            "count_error": 4,
+            "count_error_pct": 4.2105263157894735,
+            "median_error_ms": -8.291200000000003,
+            "p95_error_ms": -9.327728250000007,
+            "p99_error_ms": -9.822317870000006
+          },
+          {
+            "can_id": 516,
+            "actual_count": 90,
+            "predicted_count": 99,
+            "count_error": 9,
+            "count_error_pct": 10.0,
+            "median_error_ms": -17.297883999999996,
+            "p95_error_ms": -18.745997000000003,
+            "p99_error_ms": -19.95093304000001
+          },
+          {
+            "can_id": 518,
+            "actual_count": 90,
+            "predicted_count": 97,
+            "count_error": 7,
+            "count_error_pct": 7.777777777777778,
+            "median_error_ms": -15.683047000000002,
+            "p95_error_ms": -16.117761399999992,
+            "p99_error_ms": -16.32615724
+          },
+          {
+            "can_id": 519,
+            "actual_count": 50,
+            "predicted_count": 50,
+            "count_error": 0,
+            "count_error_pct": 0.0,
+            "median_error_ms": 0.01288700000000631,
+            "p95_error_ms": -1.0388968000000034,
+            "p99_error_ms": -1.1467235199999948
+          }
+        ],
+        "count_absolute_error": 20,
+        "histogram_mae_frames": 1.1
+      },
+      "empirical_intervals": {
+        "metrics": {
+          "records": 326,
+          "streams": {
+            "519": {
+              "records": 50,
+              "hz": 5.0,
+              "interval_ms": {
+                "count": 49,
+                "min": 197.054264,
+                "median": 199.993451,
+                "p95": 201.0782932,
+                "p99": 201.1861036,
+                "max": 201.24739,
+                "mean": 199.8238602653061
+              }
+            },
+            "516": {
+              "records": 91,
+              "hz": 9.1,
+              "interval_ms": {
+                "count": 90,
+                "min": 99.809888,
+                "median": 110.767581,
+                "p95": 120.23149755,
+                "p99": 121.46554859,
+                "max": 121.783696,
+                "mean": 109.9921778
+              }
+            },
+            "515": {
+              "records": 95,
+              "hz": 9.5,
+              "interval_ms": {
+                "count": 94,
+                "min": 99.957856,
+                "median": 106.990926,
+                "p95": 110.1324318,
+                "p99": 110.23066136999999,
+                "max": 110.292126,
+                "mean": 105.0367005106383
+              }
+            },
+            "518": {
+              "records": 90,
+              "hz": 9.0,
+              "interval_ms": {
+                "count": 89,
+                "min": 99.953678,
+                "median": 119.457445,
+                "p95": 120.03903079999999,
+                "p99": 120.15171236,
+                "max": 120.187091,
+                "mean": 110.72441050561798
+              }
+            }
+          },
+          "histogram": [
+            18,
+            15,
+            18,
+            15,
+            17,
+            16,
+            17,
+            17,
+            15,
+            17,
+            18,
+            15,
+            17,
+            15,
+            17,
+            15,
+            16,
+            16,
+            17,
+            15
+          ]
+        },
+        "comparison": [
+          {
+            "can_id": 515,
+            "actual_count": 95,
+            "predicted_count": 95,
+            "count_error": 0,
+            "count_error_pct": 0.0,
+            "median_error_ms": -2.11121,
+            "p95_error_ms": -0.006232449999998835,
+            "p99_error_ms": -0.40259250000001146
+          },
+          {
+            "can_id": 516,
+            "actual_count": 90,
+            "predicted_count": 91,
+            "count_error": 1,
+            "count_error_pct": 1.1111111111111112,
+            "median_error_ms": -7.817378999999988,
+            "p95_error_ms": 0.1984245499999986,
+            "p99_error_ms": 0.22753954999998882
+          },
+          {
+            "can_id": 518,
+            "actual_count": 90,
+            "predicted_count": 90,
+            "count_error": 0,
+            "count_error_pct": 0.0,
+            "median_error_ms": -0.2630089999999967,
+            "p95_error_ms": -0.11613760000000184,
+            "p99_error_ms": -0.21185187999999755
+          },
+          {
+            "can_id": 519,
+            "actual_count": 50,
+            "predicted_count": 50,
+            "count_error": 0,
+            "count_error_pct": 0.0,
+            "median_error_ms": -0.005571000000003323,
+            "p95_error_ms": 0.027487399999984063,
+            "p99_error_ms": 0.027471079999997983
+          }
+        ],
+        "count_absolute_error": 1,
+        "histogram_mae_frames": 1.05
+      }
+    },
+    "physical_validation": false,
+    "limitations": [
+      "前段建模、紧接其后的留出段检验；没有使用检验段拟合",
+      "经验模型仅独立重采样间隔，未保留跨ID相关性/工况转换；单种子结果不保证改善",
+      "接收时间仅作观测流到达场景，不是真实控制器释放时刻",
+      "采样CSV仅检验采样后的流量；不输出真实排队/单向延迟精度"
+    ]
+  },
+  "queue": {
+    "model": "periodic_median",
+    "scenarios": {
+      "structural_upper": {
+        "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+        "duration_s": 10.0,
+        "bitrate": 1000000,
+        "options": {
+          "capacity": 64,
+          "policy": "priority",
+          "extra_service_us": 0.0,
+          "length_model": "structural_upper",
+          "assume_standard_classic": true
+        },
+        "metrics": {
+          "arrivals": 345,
+          "completed": 345,
+          "queue_full": 0,
+          "pending": 0,
+          "queue_high_water": 1,
+          "wire_service_percent": 0.46575,
+          "extra_service_percent": 0.0,
+          "queue_wait_ms": {
+            "count": 345,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.048656,
+            "mean": 0.00017426666666666666
+          },
+          "response_ms": {
+            "count": 345,
+            "min": 0.135,
+            "median": 0.135,
+            "p95": 0.135,
+            "p99": 0.135,
+            "max": 0.183656,
+            "mean": 0.13517426666666668
+          }
+        },
+        "trace": [
+          {
+            "index": 0,
+            "arrival_ns": 5842001,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5842001,
+            "completion_ns": 5977001,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 1,
+            "arrival_ns": 30159443,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 30159443,
+            "completion_ns": 30294443,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 2,
+            "arrival_ns": 41802639,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 41802639,
+            "completion_ns": 41937639,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 3,
+            "arrival_ns": 109879408,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 109879408,
+            "completion_ns": 110014408,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 4,
+            "arrival_ns": 130970379,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 130970379,
+            "completion_ns": 131105379,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 5,
+            "arrival_ns": 143089715,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 143089715,
+            "completion_ns": 143224715,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 6,
+            "arrival_ns": 187442618,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 187442618,
+            "completion_ns": 187577618,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 7,
+            "arrival_ns": 213916815,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 213916815,
+            "completion_ns": 214051815,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 8,
+            "arrival_ns": 231781315,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 231781315,
+            "completion_ns": 231916315,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 9,
+            "arrival_ns": 244376791,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 244376791,
+            "completion_ns": 244511791,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 10,
+            "arrival_ns": 317954222,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 317954222,
+            "completion_ns": 318089222,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 11,
+            "arrival_ns": 332592251,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 332592251,
+            "completion_ns": 332727251,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 12,
+            "arrival_ns": 345663867,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 345663867,
+            "completion_ns": 345798867,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 13,
+            "arrival_ns": 387454527,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 387454527,
+            "completion_ns": 387589527,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 14,
+            "arrival_ns": 421991629,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 421991629,
+            "completion_ns": 422126629,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 15,
+            "arrival_ns": 433403187,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 433403187,
+            "completion_ns": 433538187,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 16,
+            "arrival_ns": 446950943,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 446950943,
+            "completion_ns": 447085943,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 17,
+            "arrival_ns": 526029036,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 526029036,
+            "completion_ns": 526164036,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 18,
+            "arrival_ns": 534214123,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 534214123,
+            "completion_ns": 534349123,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 19,
+            "arrival_ns": 548238019,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 548238019,
+            "completion_ns": 548373019,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 20,
+            "arrival_ns": 587466436,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 587466436,
+            "completion_ns": 587601436,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 21,
+            "arrival_ns": 630066443,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 630066443,
+            "completion_ns": 630201443,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 22,
+            "arrival_ns": 635025059,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 635025059,
+            "completion_ns": 635160059,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 23,
+            "arrival_ns": 649525095,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 649525095,
+            "completion_ns": 649660095,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 24,
+            "arrival_ns": 734103850,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 734103850,
+            "completion_ns": 734238850,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 25,
+            "arrival_ns": 735835995,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 735835995,
+            "completion_ns": 735970995,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 26,
+            "arrival_ns": 750812171,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 750812171,
+            "completion_ns": 750947171,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 27,
+            "arrival_ns": 787478345,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 787478345,
+            "completion_ns": 787613345,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 28,
+            "arrival_ns": 836646931,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 836646931,
+            "completion_ns": 836781931,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 29,
+            "arrival_ns": 838141257,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 838141257,
+            "completion_ns": 838276257,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 30,
+            "arrival_ns": 852099247,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 852099247,
+            "completion_ns": 852234247,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 31,
+            "arrival_ns": 937457867,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 937457867,
+            "completion_ns": 937592867,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 32,
+            "arrival_ns": 942178664,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 942178664,
+            "completion_ns": 942313664,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 33,
+            "arrival_ns": 953386323,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 953386323,
+            "completion_ns": 953521323,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 34,
+            "arrival_ns": 987490254,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 987490254,
+            "completion_ns": 987625254,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 35,
+            "arrival_ns": 1038268803,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1038268803,
+            "completion_ns": 1038403803,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 36,
+            "arrival_ns": 1046216071,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1046216071,
+            "completion_ns": 1046351071,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 37,
+            "arrival_ns": 1054673399,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1054673399,
+            "completion_ns": 1054808399,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 38,
+            "arrival_ns": 1139079739,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1139079739,
+            "completion_ns": 1139214739,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 39,
+            "arrival_ns": 1150253478,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1150253478,
+            "completion_ns": 1150388478,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 40,
+            "arrival_ns": 1155960475,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1155960475,
+            "completion_ns": 1156095475,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 41,
+            "arrival_ns": 1187502163,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 1187502163,
+            "completion_ns": 1187637163,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 42,
+            "arrival_ns": 1239890675,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1239890675,
+            "completion_ns": 1240025675,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 43,
+            "arrival_ns": 1254290885,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1254290885,
+            "completion_ns": 1254425885,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 44,
+            "arrival_ns": 1257247551,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1257247551,
+            "completion_ns": 1257382551,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 45,
+            "arrival_ns": 1340701611,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1340701611,
+            "completion_ns": 1340836611,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 46,
+            "arrival_ns": 1358328292,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1358328292,
+            "completion_ns": 1358463292,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 47,
+            "arrival_ns": 1358534627,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1358534627,
+            "completion_ns": 1358669627,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 48,
+            "arrival_ns": 1387514072,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 1387514072,
+            "completion_ns": 1387649072,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 49,
+            "arrival_ns": 1441512547,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1441512547,
+            "completion_ns": 1441647547,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 50,
+            "arrival_ns": 1459821703,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1459821703,
+            "completion_ns": 1459956703,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 51,
+            "arrival_ns": 1462365699,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1462365699,
+            "completion_ns": 1462500699,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 52,
+            "arrival_ns": 1542323483,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1542323483,
+            "completion_ns": 1542458483,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 53,
+            "arrival_ns": 1561108779,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1561108779,
+            "completion_ns": 1561243779,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 54,
+            "arrival_ns": 1566403106,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1566403106,
+            "completion_ns": 1566538106,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 55,
+            "arrival_ns": 1587525981,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 1587525981,
+            "completion_ns": 1587660981,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 56,
+            "arrival_ns": 1643134419,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1643134419,
+            "completion_ns": 1643269419,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 57,
+            "arrival_ns": 1662395855,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1662395855,
+            "completion_ns": 1662530855,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 58,
+            "arrival_ns": 1670440513,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1670440513,
+            "completion_ns": 1670575513,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 59,
+            "arrival_ns": 1743945355,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1743945355,
+            "completion_ns": 1744080355,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 60,
+            "arrival_ns": 1763682931,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1763682931,
+            "completion_ns": 1763817931,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 61,
+            "arrival_ns": 1774477920,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1774477920,
+            "completion_ns": 1774612920,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 62,
+            "arrival_ns": 1787537890,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 1787537890,
+            "completion_ns": 1787672890,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 63,
+            "arrival_ns": 1844756291,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1844756291,
+            "completion_ns": 1844891291,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 64,
+            "arrival_ns": 1864970007,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1864970007,
+            "completion_ns": 1865105007,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 65,
+            "arrival_ns": 1878515327,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1878515327,
+            "completion_ns": 1878650327,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 66,
+            "arrival_ns": 1945567227,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 1945567227,
+            "completion_ns": 1945702227,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 67,
+            "arrival_ns": 1966257083,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 1966257083,
+            "completion_ns": 1966392083,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 68,
+            "arrival_ns": 1982552734,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 1982552734,
+            "completion_ns": 1982687734,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 69,
+            "arrival_ns": 1987549799,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 1987549799,
+            "completion_ns": 1987684799,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 70,
+            "arrival_ns": 2046378163,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2046378163,
+            "completion_ns": 2046513163,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 71,
+            "arrival_ns": 2067544159,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2067544159,
+            "completion_ns": 2067679159,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 72,
+            "arrival_ns": 2086590141,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2086590141,
+            "completion_ns": 2086725141,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 73,
+            "arrival_ns": 2147189099,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2147189099,
+            "completion_ns": 2147324099,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 74,
+            "arrival_ns": 2168831235,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2168831235,
+            "completion_ns": 2168966235,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 75,
+            "arrival_ns": 2187561708,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 2187561708,
+            "completion_ns": 2187696708,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 76,
+            "arrival_ns": 2190627548,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2190627548,
+            "completion_ns": 2190762548,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 77,
+            "arrival_ns": 2248000035,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2248000035,
+            "completion_ns": 2248135035,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 78,
+            "arrival_ns": 2270118311,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2270118311,
+            "completion_ns": 2270253311,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 79,
+            "arrival_ns": 2294664955,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2294664955,
+            "completion_ns": 2294799955,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 80,
+            "arrival_ns": 2348810971,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2348810971,
+            "completion_ns": 2348945971,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 81,
+            "arrival_ns": 2371405387,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2371405387,
+            "completion_ns": 2371540387,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 82,
+            "arrival_ns": 2387573617,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 2387573617,
+            "completion_ns": 2387708617,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 83,
+            "arrival_ns": 2398702362,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2398702362,
+            "completion_ns": 2398837362,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 84,
+            "arrival_ns": 2449621907,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2449621907,
+            "completion_ns": 2449756907,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 85,
+            "arrival_ns": 2472692463,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2472692463,
+            "completion_ns": 2472827463,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 86,
+            "arrival_ns": 2502739769,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2502739769,
+            "completion_ns": 2502874769,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 87,
+            "arrival_ns": 2550432843,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2550432843,
+            "completion_ns": 2550567843,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 88,
+            "arrival_ns": 2573979539,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2573979539,
+            "completion_ns": 2574114539,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 89,
+            "arrival_ns": 2587585526,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 2587585526,
+            "completion_ns": 2587720526,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 90,
+            "arrival_ns": 2606777176,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2606777176,
+            "completion_ns": 2606912176,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 91,
+            "arrival_ns": 2651243779,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2651243779,
+            "completion_ns": 2651378779,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 92,
+            "arrival_ns": 2675266615,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2675266615,
+            "completion_ns": 2675401615,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 93,
+            "arrival_ns": 2710814583,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2710814583,
+            "completion_ns": 2710949583,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 94,
+            "arrival_ns": 2752054715,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2752054715,
+            "completion_ns": 2752189715,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 95,
+            "arrival_ns": 2776553691,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2776553691,
+            "completion_ns": 2776688691,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 96,
+            "arrival_ns": 2787597435,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 2787597435,
+            "completion_ns": 2787732435,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 97,
+            "arrival_ns": 2814851990,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2814851990,
+            "completion_ns": 2814986990,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 98,
+            "arrival_ns": 2852865651,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2852865651,
+            "completion_ns": 2853000651,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 99,
+            "arrival_ns": 2877840767,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2877840767,
+            "completion_ns": 2877975767,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 100,
+            "arrival_ns": 2918889397,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 2918889397,
+            "completion_ns": 2919024397,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 101,
+            "arrival_ns": 2953676587,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 2953676587,
+            "completion_ns": 2953811587,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 102,
+            "arrival_ns": 2979127843,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 2979127843,
+            "completion_ns": 2979262843,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 103,
+            "arrival_ns": 2987609344,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 2987609344,
+            "completion_ns": 2987744344,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 104,
+            "arrival_ns": 3022926804,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3022926804,
+            "completion_ns": 3023061804,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 105,
+            "arrival_ns": 3054487523,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3054487523,
+            "completion_ns": 3054622523,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 106,
+            "arrival_ns": 3080414919,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3080414919,
+            "completion_ns": 3080549919,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 107,
+            "arrival_ns": 3126964211,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3126964211,
+            "completion_ns": 3127099211,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 108,
+            "arrival_ns": 3155298459,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3155298459,
+            "completion_ns": 3155433459,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 109,
+            "arrival_ns": 3181701995,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3181701995,
+            "completion_ns": 3181836995,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 110,
+            "arrival_ns": 3187621253,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 3187621253,
+            "completion_ns": 3187756253,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 111,
+            "arrival_ns": 3231001618,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3231001618,
+            "completion_ns": 3231136618,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 112,
+            "arrival_ns": 3256109395,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3256109395,
+            "completion_ns": 3256244395,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 113,
+            "arrival_ns": 3282989071,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3282989071,
+            "completion_ns": 3283124071,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 114,
+            "arrival_ns": 3335039025,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3335039025,
+            "completion_ns": 3335174025,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 115,
+            "arrival_ns": 3356920331,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3356920331,
+            "completion_ns": 3357055331,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 116,
+            "arrival_ns": 3384276147,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3384276147,
+            "completion_ns": 3384411147,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 117,
+            "arrival_ns": 3387633162,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 3387633162,
+            "completion_ns": 3387768162,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 118,
+            "arrival_ns": 3439076432,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3439076432,
+            "completion_ns": 3439211432,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 119,
+            "arrival_ns": 3457731267,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3457731267,
+            "completion_ns": 3457866267,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 120,
+            "arrival_ns": 3485563223,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3485563223,
+            "completion_ns": 3485698223,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 121,
+            "arrival_ns": 3543113839,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3543113839,
+            "completion_ns": 3543248839,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 122,
+            "arrival_ns": 3558542203,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3558542203,
+            "completion_ns": 3558677203,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 123,
+            "arrival_ns": 3586850299,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3586850299,
+            "completion_ns": 3586985299,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 124,
+            "arrival_ns": 3587645071,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 3587645071,
+            "completion_ns": 3587780071,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 125,
+            "arrival_ns": 3647151246,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3647151246,
+            "completion_ns": 3647286246,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 126,
+            "arrival_ns": 3659353139,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3659353139,
+            "completion_ns": 3659488139,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 127,
+            "arrival_ns": 3688137375,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3688137375,
+            "completion_ns": 3688272375,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 128,
+            "arrival_ns": 3751188653,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3751188653,
+            "completion_ns": 3751323653,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 129,
+            "arrival_ns": 3760164075,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3760164075,
+            "completion_ns": 3760299075,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 130,
+            "arrival_ns": 3787656980,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 3787656980,
+            "completion_ns": 3787791980,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 131,
+            "arrival_ns": 3789424451,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3789424451,
+            "completion_ns": 3789559451,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 132,
+            "arrival_ns": 3855226060,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3855226060,
+            "completion_ns": 3855361060,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 133,
+            "arrival_ns": 3860975011,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3860975011,
+            "completion_ns": 3861110011,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 134,
+            "arrival_ns": 3890711527,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3890711527,
+            "completion_ns": 3890846527,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 135,
+            "arrival_ns": 3959263467,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 3959263467,
+            "completion_ns": 3959398467,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 136,
+            "arrival_ns": 3961785947,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 3961785947,
+            "completion_ns": 3961920947,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 137,
+            "arrival_ns": 3987668889,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 3987668889,
+            "completion_ns": 3987803889,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 138,
+            "arrival_ns": 3991998603,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 3991998603,
+            "completion_ns": 3992133603,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 139,
+            "arrival_ns": 4062596883,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4062596883,
+            "completion_ns": 4062731883,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 140,
+            "arrival_ns": 4063300874,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4063300874,
+            "completion_ns": 4063435874,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 141,
+            "arrival_ns": 4093285679,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4093285679,
+            "completion_ns": 4093420679,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 142,
+            "arrival_ns": 4163407819,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4163407819,
+            "completion_ns": 4163542819,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 143,
+            "arrival_ns": 4167338281,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4167338281,
+            "completion_ns": 4167473281,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 144,
+            "arrival_ns": 4187680798,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 4187680798,
+            "completion_ns": 4187815798,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 145,
+            "arrival_ns": 4194572755,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4194572755,
+            "completion_ns": 4194707755,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 146,
+            "arrival_ns": 4264218755,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4264218755,
+            "completion_ns": 4264353755,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 147,
+            "arrival_ns": 4271375688,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4271375688,
+            "completion_ns": 4271510688,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 148,
+            "arrival_ns": 4295859831,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4295859831,
+            "completion_ns": 4295994831,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 149,
+            "arrival_ns": 4365029691,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4365029691,
+            "completion_ns": 4365164691,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 150,
+            "arrival_ns": 4375413095,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4375413095,
+            "completion_ns": 4375548095,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 151,
+            "arrival_ns": 4387692707,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 4387692707,
+            "completion_ns": 4387827707,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 152,
+            "arrival_ns": 4397146907,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4397146907,
+            "completion_ns": 4397281907,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 153,
+            "arrival_ns": 4465840627,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4465840627,
+            "completion_ns": 4465975627,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 154,
+            "arrival_ns": 4479450502,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4479450502,
+            "completion_ns": 4479585502,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 155,
+            "arrival_ns": 4498433983,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4498433983,
+            "completion_ns": 4498568983,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 156,
+            "arrival_ns": 4566651563,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4566651563,
+            "completion_ns": 4566786563,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 157,
+            "arrival_ns": 4583487909,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4583487909,
+            "completion_ns": 4583622909,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 158,
+            "arrival_ns": 4587704616,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 4587704616,
+            "completion_ns": 4587839616,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 159,
+            "arrival_ns": 4599721059,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4599721059,
+            "completion_ns": 4599856059,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 160,
+            "arrival_ns": 4667462499,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4667462499,
+            "completion_ns": 4667597499,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 161,
+            "arrival_ns": 4687525316,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4687525316,
+            "completion_ns": 4687660316,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 162,
+            "arrival_ns": 4701008135,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4701008135,
+            "completion_ns": 4701143135,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 163,
+            "arrival_ns": 4768273435,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4768273435,
+            "completion_ns": 4768408435,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 164,
+            "arrival_ns": 4787716525,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 4787716525,
+            "completion_ns": 4787851525,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 165,
+            "arrival_ns": 4791562723,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4791562723,
+            "completion_ns": 4791697723,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 166,
+            "arrival_ns": 4802295211,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4802295211,
+            "completion_ns": 4802430211,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 167,
+            "arrival_ns": 4869084371,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4869084371,
+            "completion_ns": 4869219371,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 168,
+            "arrival_ns": 4895600130,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4895600130,
+            "completion_ns": 4895735130,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 169,
+            "arrival_ns": 4903582287,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 4903582287,
+            "completion_ns": 4903717287,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 170,
+            "arrival_ns": 4969895307,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 4969895307,
+            "completion_ns": 4970030307,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 171,
+            "arrival_ns": 4987728434,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 4987728434,
+            "completion_ns": 4987863434,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 172,
+            "arrival_ns": 4999637537,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 4999637537,
+            "completion_ns": 4999772537,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 173,
+            "arrival_ns": 5004869363,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5004869363,
+            "completion_ns": 5005004363,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 174,
+            "arrival_ns": 5070706243,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5070706243,
+            "completion_ns": 5070841243,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 175,
+            "arrival_ns": 5103674944,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5103674944,
+            "completion_ns": 5103809944,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 176,
+            "arrival_ns": 5106156439,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5106156439,
+            "completion_ns": 5106291439,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 177,
+            "arrival_ns": 5171517179,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5171517179,
+            "completion_ns": 5171652179,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 178,
+            "arrival_ns": 5187740343,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 5187740343,
+            "completion_ns": 5187875343,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 179,
+            "arrival_ns": 5207443515,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5207443515,
+            "completion_ns": 5207578515,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 180,
+            "arrival_ns": 5207712351,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5207712351,
+            "completion_ns": 5207847351,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 181,
+            "arrival_ns": 5272328115,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5272328115,
+            "completion_ns": 5272463115,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 182,
+            "arrival_ns": 5308730591,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5308730591,
+            "completion_ns": 5308865591,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 183,
+            "arrival_ns": 5311749758,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5311749758,
+            "completion_ns": 5311884758,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 184,
+            "arrival_ns": 5373139051,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5373139051,
+            "completion_ns": 5373274051,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 185,
+            "arrival_ns": 5387752252,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 5387752252,
+            "completion_ns": 5387887252,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 186,
+            "arrival_ns": 5410017667,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5410017667,
+            "completion_ns": 5410152667,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 187,
+            "arrival_ns": 5415787165,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5415787165,
+            "completion_ns": 5415922165,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 188,
+            "arrival_ns": 5473949987,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5473949987,
+            "completion_ns": 5474084987,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 189,
+            "arrival_ns": 5511304743,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5511304743,
+            "completion_ns": 5511439743,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 190,
+            "arrival_ns": 5519824572,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5519824572,
+            "completion_ns": 5519959572,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 191,
+            "arrival_ns": 5574760923,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5574760923,
+            "completion_ns": 5574895923,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 192,
+            "arrival_ns": 5587764161,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 5587764161,
+            "completion_ns": 5587899161,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 193,
+            "arrival_ns": 5612591819,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5612591819,
+            "completion_ns": 5612726819,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 194,
+            "arrival_ns": 5623861979,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5623861979,
+            "completion_ns": 5623996979,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 195,
+            "arrival_ns": 5675571859,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5675571859,
+            "completion_ns": 5675706859,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 196,
+            "arrival_ns": 5713878895,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5713878895,
+            "completion_ns": 5714013895,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 197,
+            "arrival_ns": 5727899386,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5727899386,
+            "completion_ns": 5728034386,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 198,
+            "arrival_ns": 5776382795,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5776382795,
+            "completion_ns": 5776517795,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 199,
+            "arrival_ns": 5787776070,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 5787776070,
+            "completion_ns": 5787911070,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 200,
+            "arrival_ns": 5815165971,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5815165971,
+            "completion_ns": 5815300971,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 201,
+            "arrival_ns": 5831936793,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5831936793,
+            "completion_ns": 5832071793,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 202,
+            "arrival_ns": 5877193731,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5877193731,
+            "completion_ns": 5877328731,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 203,
+            "arrival_ns": 5916453047,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 5916453047,
+            "completion_ns": 5916588047,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 204,
+            "arrival_ns": 5935974200,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 5935974200,
+            "completion_ns": 5936109200,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 205,
+            "arrival_ns": 5978004667,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 5978004667,
+            "completion_ns": 5978139667,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 206,
+            "arrival_ns": 5987787979,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 5987787979,
+            "completion_ns": 5987922979,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 207,
+            "arrival_ns": 6017740123,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6017740123,
+            "completion_ns": 6017875123,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 208,
+            "arrival_ns": 6040011607,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6040011607,
+            "completion_ns": 6040146607,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 209,
+            "arrival_ns": 6078815603,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6078815603,
+            "completion_ns": 6078950603,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 210,
+            "arrival_ns": 6119027199,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6119027199,
+            "completion_ns": 6119162199,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 211,
+            "arrival_ns": 6144049014,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6144049014,
+            "completion_ns": 6144184014,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 212,
+            "arrival_ns": 6179626539,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6179626539,
+            "completion_ns": 6179761539,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 213,
+            "arrival_ns": 6187799888,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 6187799888,
+            "completion_ns": 6187934888,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 214,
+            "arrival_ns": 6220314275,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6220314275,
+            "completion_ns": 6220449275,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 215,
+            "arrival_ns": 6248086421,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6248086421,
+            "completion_ns": 6248221421,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 216,
+            "arrival_ns": 6280437475,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6280437475,
+            "completion_ns": 6280572475,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 217,
+            "arrival_ns": 6321601351,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6321601351,
+            "completion_ns": 6321736351,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 218,
+            "arrival_ns": 6352123828,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6352123828,
+            "completion_ns": 6352258828,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 219,
+            "arrival_ns": 6381248411,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6381248411,
+            "completion_ns": 6381383411,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 220,
+            "arrival_ns": 6387811797,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 6387811797,
+            "completion_ns": 6387946797,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 221,
+            "arrival_ns": 6422888427,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6422888427,
+            "completion_ns": 6423023427,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 222,
+            "arrival_ns": 6456161235,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6456161235,
+            "completion_ns": 6456296235,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 223,
+            "arrival_ns": 6482059347,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6482059347,
+            "completion_ns": 6482194347,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 224,
+            "arrival_ns": 6524175503,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6524175503,
+            "completion_ns": 6524310503,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 225,
+            "arrival_ns": 6560198642,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6560198642,
+            "completion_ns": 6560333642,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 226,
+            "arrival_ns": 6582870283,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6582870283,
+            "completion_ns": 6583005283,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 227,
+            "arrival_ns": 6587823706,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 6587823706,
+            "completion_ns": 6587958706,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 228,
+            "arrival_ns": 6625462579,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6625462579,
+            "completion_ns": 6625597579,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 229,
+            "arrival_ns": 6664236049,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6664236049,
+            "completion_ns": 6664371049,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 230,
+            "arrival_ns": 6683681219,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6683681219,
+            "completion_ns": 6683816219,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 231,
+            "arrival_ns": 6726749655,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6726749655,
+            "completion_ns": 6726884655,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 232,
+            "arrival_ns": 6768273456,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6768273456,
+            "completion_ns": 6768408456,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 233,
+            "arrival_ns": 6784492155,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6784492155,
+            "completion_ns": 6784627155,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 234,
+            "arrival_ns": 6787835615,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 6787835615,
+            "completion_ns": 6787970615,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 235,
+            "arrival_ns": 6828036731,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6828036731,
+            "completion_ns": 6828171731,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 236,
+            "arrival_ns": 6872310863,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6872310863,
+            "completion_ns": 6872445863,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 237,
+            "arrival_ns": 6885303091,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6885303091,
+            "completion_ns": 6885438091,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 238,
+            "arrival_ns": 6929323807,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 6929323807,
+            "completion_ns": 6929458807,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 239,
+            "arrival_ns": 6976348270,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 6976348270,
+            "completion_ns": 6976483270,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 240,
+            "arrival_ns": 6986114027,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 6986114027,
+            "completion_ns": 6986249027,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 241,
+            "arrival_ns": 6987847524,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 6987847524,
+            "completion_ns": 6987982524,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 242,
+            "arrival_ns": 7030610883,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7030610883,
+            "completion_ns": 7030745883,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 243,
+            "arrival_ns": 7080385677,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7080385677,
+            "completion_ns": 7080520677,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 244,
+            "arrival_ns": 7086924963,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7086924963,
+            "completion_ns": 7087059963,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 245,
+            "arrival_ns": 7131897959,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7131897959,
+            "completion_ns": 7132032959,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 246,
+            "arrival_ns": 7184423084,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7184423084,
+            "completion_ns": 7184558084,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 247,
+            "arrival_ns": 7187735899,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7187735899,
+            "completion_ns": 7187870899,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 248,
+            "arrival_ns": 7187859433,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 7187870899,
+            "completion_ns": 7188005899,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 249,
+            "arrival_ns": 7233185035,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7233185035,
+            "completion_ns": 7233320035,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 250,
+            "arrival_ns": 7288460491,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7288460491,
+            "completion_ns": 7288595491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 251,
+            "arrival_ns": 7288546835,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7288595491,
+            "completion_ns": 7288730491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 252,
+            "arrival_ns": 7334472111,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7334472111,
+            "completion_ns": 7334607111,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 253,
+            "arrival_ns": 7387871342,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 7387871342,
+            "completion_ns": 7388006342,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 254,
+            "arrival_ns": 7389357771,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7389357771,
+            "completion_ns": 7389492771,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 255,
+            "arrival_ns": 7392497898,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7392497898,
+            "completion_ns": 7392632898,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 256,
+            "arrival_ns": 7435759187,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7435759187,
+            "completion_ns": 7435894187,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 257,
+            "arrival_ns": 7490168707,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7490168707,
+            "completion_ns": 7490303707,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 258,
+            "arrival_ns": 7496535305,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7496535305,
+            "completion_ns": 7496670305,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 259,
+            "arrival_ns": 7537046263,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7537046263,
+            "completion_ns": 7537181263,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 260,
+            "arrival_ns": 7587883251,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 7587883251,
+            "completion_ns": 7588018251,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 261,
+            "arrival_ns": 7590979643,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7590979643,
+            "completion_ns": 7591114643,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 262,
+            "arrival_ns": 7600572712,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7600572712,
+            "completion_ns": 7600707712,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 263,
+            "arrival_ns": 7638333339,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7638333339,
+            "completion_ns": 7638468339,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 264,
+            "arrival_ns": 7691790579,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7691790579,
+            "completion_ns": 7691925579,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 265,
+            "arrival_ns": 7704610119,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7704610119,
+            "completion_ns": 7704745119,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 266,
+            "arrival_ns": 7739620415,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7739620415,
+            "completion_ns": 7739755415,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 267,
+            "arrival_ns": 7787895160,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 7787895160,
+            "completion_ns": 7788030160,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 268,
+            "arrival_ns": 7792601515,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7792601515,
+            "completion_ns": 7792736515,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 269,
+            "arrival_ns": 7808647526,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7808647526,
+            "completion_ns": 7808782526,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 270,
+            "arrival_ns": 7840907491,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7840907491,
+            "completion_ns": 7841042491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 271,
+            "arrival_ns": 7893412451,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7893412451,
+            "completion_ns": 7893547451,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 272,
+            "arrival_ns": 7912684933,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 7912684933,
+            "completion_ns": 7912819933,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 273,
+            "arrival_ns": 7942194567,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 7942194567,
+            "completion_ns": 7942329567,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 274,
+            "arrival_ns": 7987907069,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 7987907069,
+            "completion_ns": 7988042069,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 275,
+            "arrival_ns": 7994223387,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 7994223387,
+            "completion_ns": 7994358387,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 276,
+            "arrival_ns": 8016722340,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8016722340,
+            "completion_ns": 8016857340,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 277,
+            "arrival_ns": 8043481643,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8043481643,
+            "completion_ns": 8043616643,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 278,
+            "arrival_ns": 8095034323,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8095034323,
+            "completion_ns": 8095169323,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 279,
+            "arrival_ns": 8120759747,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8120759747,
+            "completion_ns": 8120894747,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 280,
+            "arrival_ns": 8144768719,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8144768719,
+            "completion_ns": 8144903719,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 281,
+            "arrival_ns": 8187918978,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 8187918978,
+            "completion_ns": 8188053978,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 282,
+            "arrival_ns": 8195845259,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8195845259,
+            "completion_ns": 8195980259,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 283,
+            "arrival_ns": 8224797154,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8224797154,
+            "completion_ns": 8224932154,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 284,
+            "arrival_ns": 8246055795,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8246055795,
+            "completion_ns": 8246190795,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 285,
+            "arrival_ns": 8296656195,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8296656195,
+            "completion_ns": 8296791195,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 286,
+            "arrival_ns": 8328834561,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8328834561,
+            "completion_ns": 8328969561,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 287,
+            "arrival_ns": 8347342871,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8347342871,
+            "completion_ns": 8347477871,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 288,
+            "arrival_ns": 8387930887,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 8387930887,
+            "completion_ns": 8388065887,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 289,
+            "arrival_ns": 8397467131,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8397467131,
+            "completion_ns": 8397602131,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 290,
+            "arrival_ns": 8432871968,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8432871968,
+            "completion_ns": 8433006968,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 291,
+            "arrival_ns": 8448629947,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8448629947,
+            "completion_ns": 8448764947,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 292,
+            "arrival_ns": 8498278067,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8498278067,
+            "completion_ns": 8498413067,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 293,
+            "arrival_ns": 8536909375,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8536909375,
+            "completion_ns": 8537044375,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 294,
+            "arrival_ns": 8549917023,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8549917023,
+            "completion_ns": 8550052023,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 295,
+            "arrival_ns": 8587942796,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 8587942796,
+            "completion_ns": 8588077796,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 296,
+            "arrival_ns": 8599089003,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8599089003,
+            "completion_ns": 8599224003,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 297,
+            "arrival_ns": 8640946782,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8640946782,
+            "completion_ns": 8641081782,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 298,
+            "arrival_ns": 8651204099,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8651204099,
+            "completion_ns": 8651339099,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 299,
+            "arrival_ns": 8699899939,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8699899939,
+            "completion_ns": 8700034939,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 300,
+            "arrival_ns": 8744984189,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8744984189,
+            "completion_ns": 8745119189,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 301,
+            "arrival_ns": 8752491175,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8752491175,
+            "completion_ns": 8752626175,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 302,
+            "arrival_ns": 8787954705,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 8787954705,
+            "completion_ns": 8788089705,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 303,
+            "arrival_ns": 8800710875,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8800710875,
+            "completion_ns": 8800845875,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 304,
+            "arrival_ns": 8849021596,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8849021596,
+            "completion_ns": 8849156596,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 305,
+            "arrival_ns": 8853778251,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8853778251,
+            "completion_ns": 8853913251,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 306,
+            "arrival_ns": 8901521811,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 8901521811,
+            "completion_ns": 8901656811,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 307,
+            "arrival_ns": 8953059003,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 8953059003,
+            "completion_ns": 8953194003,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 308,
+            "arrival_ns": 8955065327,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 8955065327,
+            "completion_ns": 8955200327,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 309,
+            "arrival_ns": 8987966614,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 8987966614,
+            "completion_ns": 8988101614,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 310,
+            "arrival_ns": 9002332747,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9002332747,
+            "completion_ns": 9002467747,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 311,
+            "arrival_ns": 9056352403,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9056352403,
+            "completion_ns": 9056487403,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 312,
+            "arrival_ns": 9057096410,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9057096410,
+            "completion_ns": 9057231410,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 313,
+            "arrival_ns": 9103143683,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9103143683,
+            "completion_ns": 9103278683,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 314,
+            "arrival_ns": 9157639479,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9157639479,
+            "completion_ns": 9157774479,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 315,
+            "arrival_ns": 9161133817,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9161133817,
+            "completion_ns": 9161268817,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 316,
+            "arrival_ns": 9187978523,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 9187978523,
+            "completion_ns": 9188113523,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 317,
+            "arrival_ns": 9203954619,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9203954619,
+            "completion_ns": 9204089619,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 318,
+            "arrival_ns": 9258926555,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9258926555,
+            "completion_ns": 9259061555,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 319,
+            "arrival_ns": 9265171224,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9265171224,
+            "completion_ns": 9265306224,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 320,
+            "arrival_ns": 9304765555,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9304765555,
+            "completion_ns": 9304900555,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 321,
+            "arrival_ns": 9360213631,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9360213631,
+            "completion_ns": 9360348631,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 322,
+            "arrival_ns": 9369208631,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9369208631,
+            "completion_ns": 9369343631,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 323,
+            "arrival_ns": 9387990432,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 9387990432,
+            "completion_ns": 9388125432,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 324,
+            "arrival_ns": 9405576491,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9405576491,
+            "completion_ns": 9405711491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 325,
+            "arrival_ns": 9461500707,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9461500707,
+            "completion_ns": 9461635707,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 326,
+            "arrival_ns": 9473246038,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9473246038,
+            "completion_ns": 9473381038,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 327,
+            "arrival_ns": 9506387427,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9506387427,
+            "completion_ns": 9506522427,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 328,
+            "arrival_ns": 9562787783,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9562787783,
+            "completion_ns": 9562922783,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 329,
+            "arrival_ns": 9577283445,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9577283445,
+            "completion_ns": 9577418445,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 330,
+            "arrival_ns": 9588002341,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 9588002341,
+            "completion_ns": 9588137341,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 331,
+            "arrival_ns": 9607198363,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9607198363,
+            "completion_ns": 9607333363,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 332,
+            "arrival_ns": 9664074859,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9664074859,
+            "completion_ns": 9664209859,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 333,
+            "arrival_ns": 9681320852,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9681320852,
+            "completion_ns": 9681455852,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 334,
+            "arrival_ns": 9708009299,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9708009299,
+            "completion_ns": 9708144299,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 335,
+            "arrival_ns": 9765361935,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9765361935,
+            "completion_ns": 9765496935,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 336,
+            "arrival_ns": 9785358259,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9785358259,
+            "completion_ns": 9785493259,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 337,
+            "arrival_ns": 9788014250,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 9788014250,
+            "completion_ns": 9788149250,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 338,
+            "arrival_ns": 9808820235,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9808820235,
+            "completion_ns": 9808955235,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 339,
+            "arrival_ns": 9866649011,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9866649011,
+            "completion_ns": 9866784011,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 340,
+            "arrival_ns": 9889395666,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9889395666,
+            "completion_ns": 9889530666,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 341,
+            "arrival_ns": 9909631171,
+            "can_id": 515,
+            "bits": 135,
+            "start_ns": 9909631171,
+            "completion_ns": 9909766171,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 342,
+            "arrival_ns": 9967936087,
+            "can_id": 516,
+            "bits": 135,
+            "start_ns": 9967936087,
+            "completion_ns": 9968071087,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 343,
+            "arrival_ns": 9988026159,
+            "can_id": 519,
+            "bits": 135,
+            "start_ns": 9988026159,
+            "completion_ns": 9988161159,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 344,
+            "arrival_ns": 9993433073,
+            "can_id": 518,
+            "bits": 135,
+            "start_ns": 9993433073,
+            "completion_ns": 9993568073,
+            "status": "COMPLETED"
+          }
+        ],
+        "physical_validation": false,
+        "assumptions": [
+          "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+          "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+          "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+          "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+        ]
+      },
+      "content": {
+        "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+        "duration_s": 10.0,
+        "bitrate": 1000000,
+        "options": {
+          "capacity": 64,
+          "policy": "priority",
+          "extra_service_us": 0.0,
+          "length_model": "content",
+          "assume_standard_classic": true
+        },
+        "metrics": {
+          "arrivals": 345,
+          "completed": 345,
+          "queue_full": 0,
+          "pending": 0,
+          "queue_high_water": 1,
+          "wire_service_percent": 0.40821,
+          "extra_service_percent": 0.0,
+          "queue_wait_ms": {
+            "count": 345,
+            "min": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.030656,
+            "mean": 8.885797101449275e-05
+          },
+          "response_ms": {
+            "count": 345,
+            "min": 0.115,
+            "median": 0.118,
+            "p95": 0.121,
+            "p99": 0.12256,
+            "max": 0.150656,
+            "mean": 0.11841059710144927
+          }
+        },
+        "trace": [
+          {
+            "index": 0,
+            "arrival_ns": 5842001,
+            "can_id": 518,
+            "bits": 120,
+            "start_ns": 5842001,
+            "completion_ns": 5962001,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 1,
+            "arrival_ns": 30159443,
+            "can_id": 515,
+            "bits": 115,
+            "start_ns": 30159443,
+            "completion_ns": 30274443,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 2,
+            "arrival_ns": 41802639,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 41802639,
+            "completion_ns": 41921639,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 3,
+            "arrival_ns": 109879408,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 109879408,
+            "completion_ns": 109998408,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 4,
+            "arrival_ns": 130970379,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 130970379,
+            "completion_ns": 131089379,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 5,
+            "arrival_ns": 143089715,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 143089715,
+            "completion_ns": 143207715,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 6,
+            "arrival_ns": 187442618,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 187442618,
+            "completion_ns": 187559618,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 7,
+            "arrival_ns": 213916815,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 213916815,
+            "completion_ns": 214032815,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 8,
+            "arrival_ns": 231781315,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 231781315,
+            "completion_ns": 231899315,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 9,
+            "arrival_ns": 244376791,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 244376791,
+            "completion_ns": 244495791,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 10,
+            "arrival_ns": 317954222,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 317954222,
+            "completion_ns": 318072222,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 11,
+            "arrival_ns": 332592251,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 332592251,
+            "completion_ns": 332708251,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 12,
+            "arrival_ns": 345663867,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 345663867,
+            "completion_ns": 345781867,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 13,
+            "arrival_ns": 387454527,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 387454527,
+            "completion_ns": 387571527,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 14,
+            "arrival_ns": 421991629,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 421991629,
+            "completion_ns": 422109629,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 15,
+            "arrival_ns": 433403187,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 433403187,
+            "completion_ns": 433519187,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 16,
+            "arrival_ns": 446950943,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 446950943,
+            "completion_ns": 447069943,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 17,
+            "arrival_ns": 526029036,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 526029036,
+            "completion_ns": 526148036,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 18,
+            "arrival_ns": 534214123,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 534214123,
+            "completion_ns": 534331123,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 19,
+            "arrival_ns": 548238019,
+            "can_id": 516,
+            "bits": 123,
+            "start_ns": 548238019,
+            "completion_ns": 548361019,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 20,
+            "arrival_ns": 587466436,
+            "can_id": 519,
+            "bits": 120,
+            "start_ns": 587466436,
+            "completion_ns": 587586436,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 21,
+            "arrival_ns": 630066443,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 630066443,
+            "completion_ns": 630185443,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 22,
+            "arrival_ns": 635025059,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 635025059,
+            "completion_ns": 635142059,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 23,
+            "arrival_ns": 649525095,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 649525095,
+            "completion_ns": 649644095,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 24,
+            "arrival_ns": 734103850,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 734103850,
+            "completion_ns": 734224850,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 25,
+            "arrival_ns": 735835995,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 735835995,
+            "completion_ns": 735952995,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 26,
+            "arrival_ns": 750812171,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 750812171,
+            "completion_ns": 750932171,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 27,
+            "arrival_ns": 787478345,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 787478345,
+            "completion_ns": 787595345,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 28,
+            "arrival_ns": 836646931,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 836646931,
+            "completion_ns": 836762931,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 29,
+            "arrival_ns": 838141257,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 838141257,
+            "completion_ns": 838259257,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 30,
+            "arrival_ns": 852099247,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 852099247,
+            "completion_ns": 852219247,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 31,
+            "arrival_ns": 937457867,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 937457867,
+            "completion_ns": 937575867,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 32,
+            "arrival_ns": 942178664,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 942178664,
+            "completion_ns": 942297664,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 33,
+            "arrival_ns": 953386323,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 953386323,
+            "completion_ns": 953504323,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 34,
+            "arrival_ns": 987490254,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 987490254,
+            "completion_ns": 987607254,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 35,
+            "arrival_ns": 1038268803,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 1038268803,
+            "completion_ns": 1038386803,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 36,
+            "arrival_ns": 1046216071,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 1046216071,
+            "completion_ns": 1046333071,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 37,
+            "arrival_ns": 1054673399,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 1054673399,
+            "completion_ns": 1054793399,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 38,
+            "arrival_ns": 1139079739,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 1139079739,
+            "completion_ns": 1139197739,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 39,
+            "arrival_ns": 1150253478,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 1150253478,
+            "completion_ns": 1150369478,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 40,
+            "arrival_ns": 1155960475,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 1155960475,
+            "completion_ns": 1156081475,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 41,
+            "arrival_ns": 1187502163,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 1187502163,
+            "completion_ns": 1187621163,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 42,
+            "arrival_ns": 1239890675,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 1239890675,
+            "completion_ns": 1240008675,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 43,
+            "arrival_ns": 1254290885,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 1254290885,
+            "completion_ns": 1254406885,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 44,
+            "arrival_ns": 1257247551,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 1257247551,
+            "completion_ns": 1257367551,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 45,
+            "arrival_ns": 1340701611,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 1340701611,
+            "completion_ns": 1340818611,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 46,
+            "arrival_ns": 1358328292,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 1358328292,
+            "completion_ns": 1358447292,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 47,
+            "arrival_ns": 1358534627,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 1358534627,
+            "completion_ns": 1358652627,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 48,
+            "arrival_ns": 1387514072,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 1387514072,
+            "completion_ns": 1387632072,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 49,
+            "arrival_ns": 1441512547,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 1441512547,
+            "completion_ns": 1441628547,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 50,
+            "arrival_ns": 1459821703,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 1459821703,
+            "completion_ns": 1459940703,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 51,
+            "arrival_ns": 1462365699,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 1462365699,
+            "completion_ns": 1462482699,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 52,
+            "arrival_ns": 1542323483,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 1542323483,
+            "completion_ns": 1542443483,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 53,
+            "arrival_ns": 1561108779,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 1561108779,
+            "completion_ns": 1561229779,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 54,
+            "arrival_ns": 1566403106,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 1566403106,
+            "completion_ns": 1566522106,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 55,
+            "arrival_ns": 1587525981,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 1587525981,
+            "completion_ns": 1587644981,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 56,
+            "arrival_ns": 1643134419,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 1643134419,
+            "completion_ns": 1643252419,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 57,
+            "arrival_ns": 1662395855,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 1662395855,
+            "completion_ns": 1662514855,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 58,
+            "arrival_ns": 1670440513,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 1670440513,
+            "completion_ns": 1670557513,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 59,
+            "arrival_ns": 1743945355,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 1743945355,
+            "completion_ns": 1744063355,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 60,
+            "arrival_ns": 1763682931,
+            "can_id": 516,
+            "bits": 116,
+            "start_ns": 1763682931,
+            "completion_ns": 1763798931,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 61,
+            "arrival_ns": 1774477920,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 1774477920,
+            "completion_ns": 1774593920,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 62,
+            "arrival_ns": 1787537890,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 1787537890,
+            "completion_ns": 1787654890,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 63,
+            "arrival_ns": 1844756291,
+            "can_id": 515,
+            "bits": 115,
+            "start_ns": 1844756291,
+            "completion_ns": 1844871291,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 64,
+            "arrival_ns": 1864970007,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 1864970007,
+            "completion_ns": 1865088007,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 65,
+            "arrival_ns": 1878515327,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 1878515327,
+            "completion_ns": 1878632327,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 66,
+            "arrival_ns": 1945567227,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 1945567227,
+            "completion_ns": 1945687227,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 67,
+            "arrival_ns": 1966257083,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 1966257083,
+            "completion_ns": 1966374083,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 68,
+            "arrival_ns": 1982552734,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 1982552734,
+            "completion_ns": 1982670734,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 69,
+            "arrival_ns": 1987549799,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 1987549799,
+            "completion_ns": 1987667799,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 70,
+            "arrival_ns": 2046378163,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 2046378163,
+            "completion_ns": 2046496163,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 71,
+            "arrival_ns": 2067544159,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 2067544159,
+            "completion_ns": 2067663159,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 72,
+            "arrival_ns": 2086590141,
+            "can_id": 518,
+            "bits": 120,
+            "start_ns": 2086590141,
+            "completion_ns": 2086710141,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 73,
+            "arrival_ns": 2147189099,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 2147189099,
+            "completion_ns": 2147305099,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 74,
+            "arrival_ns": 2168831235,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 2168831235,
+            "completion_ns": 2168948235,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 75,
+            "arrival_ns": 2187561708,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 2187561708,
+            "completion_ns": 2187678708,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 76,
+            "arrival_ns": 2190627548,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 2190627548,
+            "completion_ns": 2190743548,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 77,
+            "arrival_ns": 2248000035,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 2248000035,
+            "completion_ns": 2248117035,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 78,
+            "arrival_ns": 2270118311,
+            "can_id": 516,
+            "bits": 123,
+            "start_ns": 2270118311,
+            "completion_ns": 2270241311,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 79,
+            "arrival_ns": 2294664955,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 2294664955,
+            "completion_ns": 2294782955,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 80,
+            "arrival_ns": 2348810971,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 2348810971,
+            "completion_ns": 2348928971,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 81,
+            "arrival_ns": 2371405387,
+            "can_id": 516,
+            "bits": 116,
+            "start_ns": 2371405387,
+            "completion_ns": 2371521387,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 82,
+            "arrival_ns": 2387573617,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 2387573617,
+            "completion_ns": 2387690617,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 83,
+            "arrival_ns": 2398702362,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 2398702362,
+            "completion_ns": 2398823362,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 84,
+            "arrival_ns": 2449621907,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 2449621907,
+            "completion_ns": 2449739907,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 85,
+            "arrival_ns": 2472692463,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 2472692463,
+            "completion_ns": 2472813463,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 86,
+            "arrival_ns": 2502739769,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 2502739769,
+            "completion_ns": 2502860769,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 87,
+            "arrival_ns": 2550432843,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 2550432843,
+            "completion_ns": 2550548843,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 88,
+            "arrival_ns": 2573979539,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 2573979539,
+            "completion_ns": 2574099539,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 89,
+            "arrival_ns": 2587585526,
+            "can_id": 519,
+            "bits": 121,
+            "start_ns": 2587585526,
+            "completion_ns": 2587706526,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 90,
+            "arrival_ns": 2606777176,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 2606777176,
+            "completion_ns": 2606894176,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 91,
+            "arrival_ns": 2651243779,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 2651243779,
+            "completion_ns": 2651361779,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 92,
+            "arrival_ns": 2675266615,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 2675266615,
+            "completion_ns": 2675385615,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 93,
+            "arrival_ns": 2710814583,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 2710814583,
+            "completion_ns": 2710931583,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 94,
+            "arrival_ns": 2752054715,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 2752054715,
+            "completion_ns": 2752172715,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 95,
+            "arrival_ns": 2776553691,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 2776553691,
+            "completion_ns": 2776673691,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 96,
+            "arrival_ns": 2787597435,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 2787597435,
+            "completion_ns": 2787716435,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 97,
+            "arrival_ns": 2814851990,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 2814851990,
+            "completion_ns": 2814968990,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 98,
+            "arrival_ns": 2852865651,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 2852865651,
+            "completion_ns": 2852981651,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 99,
+            "arrival_ns": 2877840767,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 2877840767,
+            "completion_ns": 2877958767,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 100,
+            "arrival_ns": 2918889397,
+            "can_id": 518,
+            "bits": 122,
+            "start_ns": 2918889397,
+            "completion_ns": 2919011397,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 101,
+            "arrival_ns": 2953676587,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 2953676587,
+            "completion_ns": 2953794587,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 102,
+            "arrival_ns": 2979127843,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 2979127843,
+            "completion_ns": 2979246843,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 103,
+            "arrival_ns": 2987609344,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 2987609344,
+            "completion_ns": 2987727344,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 104,
+            "arrival_ns": 3022926804,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 3022926804,
+            "completion_ns": 3023044804,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 105,
+            "arrival_ns": 3054487523,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 3054487523,
+            "completion_ns": 3054605523,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 106,
+            "arrival_ns": 3080414919,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 3080414919,
+            "completion_ns": 3080534919,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 107,
+            "arrival_ns": 3126964211,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 3126964211,
+            "completion_ns": 3127083211,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 108,
+            "arrival_ns": 3155298459,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 3155298459,
+            "completion_ns": 3155417459,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 109,
+            "arrival_ns": 3181701995,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 3181701995,
+            "completion_ns": 3181819995,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 110,
+            "arrival_ns": 3187621253,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 3187621253,
+            "completion_ns": 3187738253,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 111,
+            "arrival_ns": 3231001618,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 3231001618,
+            "completion_ns": 3231119618,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 112,
+            "arrival_ns": 3256109395,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 3256109395,
+            "completion_ns": 3256229395,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 113,
+            "arrival_ns": 3282989071,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 3282989071,
+            "completion_ns": 3283108071,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 114,
+            "arrival_ns": 3335039025,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 3335039025,
+            "completion_ns": 3335156025,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 115,
+            "arrival_ns": 3356920331,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 3356920331,
+            "completion_ns": 3357036331,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 116,
+            "arrival_ns": 3384276147,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 3384276147,
+            "completion_ns": 3384394147,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 117,
+            "arrival_ns": 3387633162,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 3387633162,
+            "completion_ns": 3387751162,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 118,
+            "arrival_ns": 3439076432,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 3439076432,
+            "completion_ns": 3439194432,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 119,
+            "arrival_ns": 3457731267,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 3457731267,
+            "completion_ns": 3457848267,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 120,
+            "arrival_ns": 3485563223,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 3485563223,
+            "completion_ns": 3485683223,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 121,
+            "arrival_ns": 3543113839,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 3543113839,
+            "completion_ns": 3543234839,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 122,
+            "arrival_ns": 3558542203,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 3558542203,
+            "completion_ns": 3558659203,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 123,
+            "arrival_ns": 3586850299,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 3586850299,
+            "completion_ns": 3586969299,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 124,
+            "arrival_ns": 3587645071,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 3587645071,
+            "completion_ns": 3587764071,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 125,
+            "arrival_ns": 3647151246,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 3647151246,
+            "completion_ns": 3647270246,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 126,
+            "arrival_ns": 3659353139,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 3659353139,
+            "completion_ns": 3659471139,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 127,
+            "arrival_ns": 3688137375,
+            "can_id": 516,
+            "bits": 122,
+            "start_ns": 3688137375,
+            "completion_ns": 3688259375,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 128,
+            "arrival_ns": 3751188653,
+            "can_id": 518,
+            "bits": 120,
+            "start_ns": 3751188653,
+            "completion_ns": 3751308653,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 129,
+            "arrival_ns": 3760164075,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 3760164075,
+            "completion_ns": 3760281075,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 130,
+            "arrival_ns": 3787656980,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 3787656980,
+            "completion_ns": 3787773980,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 131,
+            "arrival_ns": 3789424451,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 3789424451,
+            "completion_ns": 3789543451,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 132,
+            "arrival_ns": 3855226060,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 3855226060,
+            "completion_ns": 3855344060,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 133,
+            "arrival_ns": 3860975011,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 3860975011,
+            "completion_ns": 3861093011,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 134,
+            "arrival_ns": 3890711527,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 3890711527,
+            "completion_ns": 3890829527,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 135,
+            "arrival_ns": 3959263467,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 3959263467,
+            "completion_ns": 3959380467,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 136,
+            "arrival_ns": 3961785947,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 3961785947,
+            "completion_ns": 3961901947,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 137,
+            "arrival_ns": 3987668889,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 3987668889,
+            "completion_ns": 3987786889,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 138,
+            "arrival_ns": 3991998603,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 3991998603,
+            "completion_ns": 3992119603,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 139,
+            "arrival_ns": 4062596883,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 4062596883,
+            "completion_ns": 4062712883,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 140,
+            "arrival_ns": 4063300874,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 4063300874,
+            "completion_ns": 4063419874,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 141,
+            "arrival_ns": 4093285679,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 4093285679,
+            "completion_ns": 4093405679,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 142,
+            "arrival_ns": 4163407819,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 4163407819,
+            "completion_ns": 4163524819,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 143,
+            "arrival_ns": 4167338281,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4167338281,
+            "completion_ns": 4167455281,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 144,
+            "arrival_ns": 4187680798,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 4187680798,
+            "completion_ns": 4187797798,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 145,
+            "arrival_ns": 4194572755,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 4194572755,
+            "completion_ns": 4194689755,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 146,
+            "arrival_ns": 4264218755,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 4264218755,
+            "completion_ns": 4264336755,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 147,
+            "arrival_ns": 4271375688,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4271375688,
+            "completion_ns": 4271492688,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 148,
+            "arrival_ns": 4295859831,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 4295859831,
+            "completion_ns": 4295977831,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 149,
+            "arrival_ns": 4365029691,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 4365029691,
+            "completion_ns": 4365145691,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 150,
+            "arrival_ns": 4375413095,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4375413095,
+            "completion_ns": 4375530095,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 151,
+            "arrival_ns": 4387692707,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 4387692707,
+            "completion_ns": 4387810707,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 152,
+            "arrival_ns": 4397146907,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 4397146907,
+            "completion_ns": 4397264907,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 153,
+            "arrival_ns": 4465840627,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 4465840627,
+            "completion_ns": 4465958627,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 154,
+            "arrival_ns": 4479450502,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 4479450502,
+            "completion_ns": 4479569502,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 155,
+            "arrival_ns": 4498433983,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 4498433983,
+            "completion_ns": 4498553983,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 156,
+            "arrival_ns": 4566651563,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 4566651563,
+            "completion_ns": 4566767563,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 157,
+            "arrival_ns": 4583487909,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4583487909,
+            "completion_ns": 4583604909,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 158,
+            "arrival_ns": 4587704616,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 4587704616,
+            "completion_ns": 4587822616,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 159,
+            "arrival_ns": 4599721059,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 4599721059,
+            "completion_ns": 4599840059,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 160,
+            "arrival_ns": 4667462499,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 4667462499,
+            "completion_ns": 4667582499,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 161,
+            "arrival_ns": 4687525316,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4687525316,
+            "completion_ns": 4687642316,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 162,
+            "arrival_ns": 4701008135,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 4701008135,
+            "completion_ns": 4701129135,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 163,
+            "arrival_ns": 4768273435,
+            "can_id": 515,
+            "bits": 121,
+            "start_ns": 4768273435,
+            "completion_ns": 4768394435,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 164,
+            "arrival_ns": 4787716525,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 4787716525,
+            "completion_ns": 4787834525,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 165,
+            "arrival_ns": 4791562723,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4791562723,
+            "completion_ns": 4791679723,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 166,
+            "arrival_ns": 4802295211,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 4802295211,
+            "completion_ns": 4802413211,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 167,
+            "arrival_ns": 4869084371,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 4869084371,
+            "completion_ns": 4869203371,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 168,
+            "arrival_ns": 4895600130,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4895600130,
+            "completion_ns": 4895717130,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 169,
+            "arrival_ns": 4903582287,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 4903582287,
+            "completion_ns": 4903701287,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 170,
+            "arrival_ns": 4969895307,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 4969895307,
+            "completion_ns": 4970012307,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 171,
+            "arrival_ns": 4987728434,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 4987728434,
+            "completion_ns": 4987846434,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 172,
+            "arrival_ns": 4999637537,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 4999637537,
+            "completion_ns": 4999754537,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 173,
+            "arrival_ns": 5004869363,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 5004869363,
+            "completion_ns": 5004990363,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 174,
+            "arrival_ns": 5070706243,
+            "can_id": 515,
+            "bits": 115,
+            "start_ns": 5070706243,
+            "completion_ns": 5070821243,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 175,
+            "arrival_ns": 5103674944,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 5103674944,
+            "completion_ns": 5103790944,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 176,
+            "arrival_ns": 5106156439,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 5106156439,
+            "completion_ns": 5106274439,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 177,
+            "arrival_ns": 5171517179,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 5171517179,
+            "completion_ns": 5171634179,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 178,
+            "arrival_ns": 5187740343,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 5187740343,
+            "completion_ns": 5187858343,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 179,
+            "arrival_ns": 5207443515,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 5207443515,
+            "completion_ns": 5207560515,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 180,
+            "arrival_ns": 5207712351,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 5207712351,
+            "completion_ns": 5207830351,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 181,
+            "arrival_ns": 5272328115,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 5272328115,
+            "completion_ns": 5272445115,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 182,
+            "arrival_ns": 5308730591,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 5308730591,
+            "completion_ns": 5308851591,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 183,
+            "arrival_ns": 5311749758,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 5311749758,
+            "completion_ns": 5311870758,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 184,
+            "arrival_ns": 5373139051,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 5373139051,
+            "completion_ns": 5373255051,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 185,
+            "arrival_ns": 5387752252,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 5387752252,
+            "completion_ns": 5387870252,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 186,
+            "arrival_ns": 5410017667,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 5410017667,
+            "completion_ns": 5410137667,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 187,
+            "arrival_ns": 5415787165,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 5415787165,
+            "completion_ns": 5415905165,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 188,
+            "arrival_ns": 5473949987,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 5473949987,
+            "completion_ns": 5474068987,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 189,
+            "arrival_ns": 5511304743,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 5511304743,
+            "completion_ns": 5511423743,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 190,
+            "arrival_ns": 5519824572,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 5519824572,
+            "completion_ns": 5519943572,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 191,
+            "arrival_ns": 5574760923,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 5574760923,
+            "completion_ns": 5574876923,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 192,
+            "arrival_ns": 5587764161,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 5587764161,
+            "completion_ns": 5587883161,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 193,
+            "arrival_ns": 5612591819,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 5612591819,
+            "completion_ns": 5612711819,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 194,
+            "arrival_ns": 5623861979,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 5623861979,
+            "completion_ns": 5623979979,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 195,
+            "arrival_ns": 5675571859,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 5675571859,
+            "completion_ns": 5675691859,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 196,
+            "arrival_ns": 5713878895,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 5713878895,
+            "completion_ns": 5713999895,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 197,
+            "arrival_ns": 5727899386,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 5727899386,
+            "completion_ns": 5728018386,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 198,
+            "arrival_ns": 5776382795,
+            "can_id": 515,
+            "bits": 121,
+            "start_ns": 5776382795,
+            "completion_ns": 5776503795,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 199,
+            "arrival_ns": 5787776070,
+            "can_id": 519,
+            "bits": 120,
+            "start_ns": 5787776070,
+            "completion_ns": 5787896070,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 200,
+            "arrival_ns": 5815165971,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 5815165971,
+            "completion_ns": 5815283971,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 201,
+            "arrival_ns": 5831936793,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 5831936793,
+            "completion_ns": 5832053793,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 202,
+            "arrival_ns": 5877193731,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 5877193731,
+            "completion_ns": 5877313731,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 203,
+            "arrival_ns": 5916453047,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 5916453047,
+            "completion_ns": 5916571047,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 204,
+            "arrival_ns": 5935974200,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 5935974200,
+            "completion_ns": 5936090200,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 205,
+            "arrival_ns": 5978004667,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 5978004667,
+            "completion_ns": 5978121667,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 206,
+            "arrival_ns": 5987787979,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 5987787979,
+            "completion_ns": 5987904979,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 207,
+            "arrival_ns": 6017740123,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 6017740123,
+            "completion_ns": 6017860123,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 208,
+            "arrival_ns": 6040011607,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 6040011607,
+            "completion_ns": 6040128607,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 209,
+            "arrival_ns": 6078815603,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 6078815603,
+            "completion_ns": 6078935603,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 210,
+            "arrival_ns": 6119027199,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 6119027199,
+            "completion_ns": 6119144199,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 211,
+            "arrival_ns": 6144049014,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 6144049014,
+            "completion_ns": 6144166014,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 212,
+            "arrival_ns": 6179626539,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 6179626539,
+            "completion_ns": 6179743539,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 213,
+            "arrival_ns": 6187799888,
+            "can_id": 519,
+            "bits": 120,
+            "start_ns": 6187799888,
+            "completion_ns": 6187919888,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 214,
+            "arrival_ns": 6220314275,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 6220314275,
+            "completion_ns": 6220432275,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 215,
+            "arrival_ns": 6248086421,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 6248086421,
+            "completion_ns": 6248204421,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 216,
+            "arrival_ns": 6280437475,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 6280437475,
+            "completion_ns": 6280557475,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 217,
+            "arrival_ns": 6321601351,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 6321601351,
+            "completion_ns": 6321720351,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 218,
+            "arrival_ns": 6352123828,
+            "can_id": 518,
+            "bits": 120,
+            "start_ns": 6352123828,
+            "completion_ns": 6352243828,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 219,
+            "arrival_ns": 6381248411,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 6381248411,
+            "completion_ns": 6381367411,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 220,
+            "arrival_ns": 6387811797,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 6387811797,
+            "completion_ns": 6387930797,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 221,
+            "arrival_ns": 6422888427,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 6422888427,
+            "completion_ns": 6423008427,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 222,
+            "arrival_ns": 6456161235,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 6456161235,
+            "completion_ns": 6456280235,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 223,
+            "arrival_ns": 6482059347,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 6482059347,
+            "completion_ns": 6482176347,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 224,
+            "arrival_ns": 6524175503,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 6524175503,
+            "completion_ns": 6524292503,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 225,
+            "arrival_ns": 6560198642,
+            "can_id": 518,
+            "bits": 120,
+            "start_ns": 6560198642,
+            "completion_ns": 6560318642,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 226,
+            "arrival_ns": 6582870283,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 6582870283,
+            "completion_ns": 6582986283,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 227,
+            "arrival_ns": 6587823706,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 6587823706,
+            "completion_ns": 6587941706,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 228,
+            "arrival_ns": 6625462579,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 6625462579,
+            "completion_ns": 6625581579,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 229,
+            "arrival_ns": 6664236049,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 6664236049,
+            "completion_ns": 6664357049,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 230,
+            "arrival_ns": 6683681219,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 6683681219,
+            "completion_ns": 6683798219,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 231,
+            "arrival_ns": 6726749655,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 6726749655,
+            "completion_ns": 6726868655,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 232,
+            "arrival_ns": 6768273456,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 6768273456,
+            "completion_ns": 6768391456,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 233,
+            "arrival_ns": 6784492155,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 6784492155,
+            "completion_ns": 6784609155,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 234,
+            "arrival_ns": 6787835615,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 6787835615,
+            "completion_ns": 6787953615,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 235,
+            "arrival_ns": 6828036731,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 6828036731,
+            "completion_ns": 6828155731,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 236,
+            "arrival_ns": 6872310863,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 6872310863,
+            "completion_ns": 6872427863,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 237,
+            "arrival_ns": 6885303091,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 6885303091,
+            "completion_ns": 6885419091,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 238,
+            "arrival_ns": 6929323807,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 6929323807,
+            "completion_ns": 6929444807,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 239,
+            "arrival_ns": 6976348270,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 6976348270,
+            "completion_ns": 6976467270,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 240,
+            "arrival_ns": 6986114027,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 6986114027,
+            "completion_ns": 6986230027,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 241,
+            "arrival_ns": 6987847524,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 6987847524,
+            "completion_ns": 6987965524,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 242,
+            "arrival_ns": 7030610883,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 7030610883,
+            "completion_ns": 7030729883,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 243,
+            "arrival_ns": 7080385677,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 7080385677,
+            "completion_ns": 7080504677,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 244,
+            "arrival_ns": 7086924963,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 7086924963,
+            "completion_ns": 7087041963,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 245,
+            "arrival_ns": 7131897959,
+            "can_id": 516,
+            "bits": 122,
+            "start_ns": 7131897959,
+            "completion_ns": 7132019959,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 246,
+            "arrival_ns": 7184423084,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 7184423084,
+            "completion_ns": 7184539084,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 247,
+            "arrival_ns": 7187735899,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 7187735899,
+            "completion_ns": 7187852899,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 248,
+            "arrival_ns": 7187859433,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 7187859433,
+            "completion_ns": 7187977433,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 249,
+            "arrival_ns": 7233185035,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 7233185035,
+            "completion_ns": 7233305035,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 250,
+            "arrival_ns": 7288460491,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 7288460491,
+            "completion_ns": 7288577491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 251,
+            "arrival_ns": 7288546835,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 7288577491,
+            "completion_ns": 7288697491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 252,
+            "arrival_ns": 7334472111,
+            "can_id": 516,
+            "bits": 123,
+            "start_ns": 7334472111,
+            "completion_ns": 7334595111,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 253,
+            "arrival_ns": 7387871342,
+            "can_id": 519,
+            "bits": 116,
+            "start_ns": 7387871342,
+            "completion_ns": 7387987342,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 254,
+            "arrival_ns": 7389357771,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 7389357771,
+            "completion_ns": 7389475771,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 255,
+            "arrival_ns": 7392497898,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 7392497898,
+            "completion_ns": 7392615898,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 256,
+            "arrival_ns": 7435759187,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 7435759187,
+            "completion_ns": 7435879187,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 257,
+            "arrival_ns": 7490168707,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 7490168707,
+            "completion_ns": 7490285707,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 258,
+            "arrival_ns": 7496535305,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 7496535305,
+            "completion_ns": 7496652305,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 259,
+            "arrival_ns": 7537046263,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 7537046263,
+            "completion_ns": 7537166263,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 260,
+            "arrival_ns": 7587883251,
+            "can_id": 519,
+            "bits": 120,
+            "start_ns": 7587883251,
+            "completion_ns": 7588003251,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 261,
+            "arrival_ns": 7590979643,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 7590979643,
+            "completion_ns": 7591095643,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 262,
+            "arrival_ns": 7600572712,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 7600572712,
+            "completion_ns": 7600691712,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 263,
+            "arrival_ns": 7638333339,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 7638333339,
+            "completion_ns": 7638454339,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 264,
+            "arrival_ns": 7691790579,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 7691790579,
+            "completion_ns": 7691910579,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 265,
+            "arrival_ns": 7704610119,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 7704610119,
+            "completion_ns": 7704729119,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 266,
+            "arrival_ns": 7739620415,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 7739620415,
+            "completion_ns": 7739740415,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 267,
+            "arrival_ns": 7787895160,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 7787895160,
+            "completion_ns": 7788012160,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 268,
+            "arrival_ns": 7792601515,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 7792601515,
+            "completion_ns": 7792719515,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 269,
+            "arrival_ns": 7808647526,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 7808647526,
+            "completion_ns": 7808768526,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 270,
+            "arrival_ns": 7840907491,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 7840907491,
+            "completion_ns": 7841027491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 271,
+            "arrival_ns": 7893412451,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 7893412451,
+            "completion_ns": 7893530451,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 272,
+            "arrival_ns": 7912684933,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 7912684933,
+            "completion_ns": 7912803933,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 273,
+            "arrival_ns": 7942194567,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 7942194567,
+            "completion_ns": 7942315567,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 274,
+            "arrival_ns": 7987907069,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 7987907069,
+            "completion_ns": 7988026069,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 275,
+            "arrival_ns": 7994223387,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 7994223387,
+            "completion_ns": 7994340387,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 276,
+            "arrival_ns": 8016722340,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 8016722340,
+            "completion_ns": 8016840340,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 277,
+            "arrival_ns": 8043481643,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 8043481643,
+            "completion_ns": 8043598643,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 278,
+            "arrival_ns": 8095034323,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 8095034323,
+            "completion_ns": 8095151323,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 279,
+            "arrival_ns": 8120759747,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 8120759747,
+            "completion_ns": 8120877747,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 280,
+            "arrival_ns": 8144768719,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 8144768719,
+            "completion_ns": 8144885719,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 281,
+            "arrival_ns": 8187918978,
+            "can_id": 519,
+            "bits": 119,
+            "start_ns": 8187918978,
+            "completion_ns": 8188037978,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 282,
+            "arrival_ns": 8195845259,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 8195845259,
+            "completion_ns": 8195964259,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 283,
+            "arrival_ns": 8224797154,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 8224797154,
+            "completion_ns": 8224916154,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 284,
+            "arrival_ns": 8246055795,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 8246055795,
+            "completion_ns": 8246175795,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 285,
+            "arrival_ns": 8296656195,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 8296656195,
+            "completion_ns": 8296772195,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 286,
+            "arrival_ns": 8328834561,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 8328834561,
+            "completion_ns": 8328953561,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 287,
+            "arrival_ns": 8347342871,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 8347342871,
+            "completion_ns": 8347462871,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 288,
+            "arrival_ns": 8387930887,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 8387930887,
+            "completion_ns": 8388047887,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 289,
+            "arrival_ns": 8397467131,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 8397467131,
+            "completion_ns": 8397583131,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 290,
+            "arrival_ns": 8432871968,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 8432871968,
+            "completion_ns": 8432990968,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 291,
+            "arrival_ns": 8448629947,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 8448629947,
+            "completion_ns": 8448750947,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 292,
+            "arrival_ns": 8498278067,
+            "can_id": 515,
+            "bits": 120,
+            "start_ns": 8498278067,
+            "completion_ns": 8498398067,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 293,
+            "arrival_ns": 8536909375,
+            "can_id": 518,
+            "bits": 117,
+            "start_ns": 8536909375,
+            "completion_ns": 8537026375,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 294,
+            "arrival_ns": 8549917023,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 8549917023,
+            "completion_ns": 8550036023,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 295,
+            "arrival_ns": 8587942796,
+            "can_id": 519,
+            "bits": 120,
+            "start_ns": 8587942796,
+            "completion_ns": 8588062796,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 296,
+            "arrival_ns": 8599089003,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 8599089003,
+            "completion_ns": 8599205003,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 297,
+            "arrival_ns": 8640946782,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 8640946782,
+            "completion_ns": 8641064782,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 298,
+            "arrival_ns": 8651204099,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 8651204099,
+            "completion_ns": 8651323099,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 299,
+            "arrival_ns": 8699899939,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 8699899939,
+            "completion_ns": 8700018939,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 300,
+            "arrival_ns": 8744984189,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 8744984189,
+            "completion_ns": 8745100189,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 301,
+            "arrival_ns": 8752491175,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 8752491175,
+            "completion_ns": 8752611175,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 302,
+            "arrival_ns": 8787954705,
+            "can_id": 519,
+            "bits": 116,
+            "start_ns": 8787954705,
+            "completion_ns": 8788070705,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 303,
+            "arrival_ns": 8800710875,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 8800710875,
+            "completion_ns": 8800826875,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 304,
+            "arrival_ns": 8849021596,
+            "can_id": 518,
+            "bits": 120,
+            "start_ns": 8849021596,
+            "completion_ns": 8849141596,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 305,
+            "arrival_ns": 8853778251,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 8853778251,
+            "completion_ns": 8853897251,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 306,
+            "arrival_ns": 8901521811,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 8901521811,
+            "completion_ns": 8901639811,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 307,
+            "arrival_ns": 8953059003,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 8953059003,
+            "completion_ns": 8953177003,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 308,
+            "arrival_ns": 8955065327,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 8955065327,
+            "completion_ns": 8955186327,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 309,
+            "arrival_ns": 8987966614,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 8987966614,
+            "completion_ns": 8988083614,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 310,
+            "arrival_ns": 9002332747,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 9002332747,
+            "completion_ns": 9002450747,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 311,
+            "arrival_ns": 9056352403,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 9056352403,
+            "completion_ns": 9056471403,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 312,
+            "arrival_ns": 9057096410,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 9057096410,
+            "completion_ns": 9057212410,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 313,
+            "arrival_ns": 9103143683,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 9103143683,
+            "completion_ns": 9103262683,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 314,
+            "arrival_ns": 9157639479,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 9157639479,
+            "completion_ns": 9157760479,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 315,
+            "arrival_ns": 9161133817,
+            "can_id": 518,
+            "bits": 121,
+            "start_ns": 9161133817,
+            "completion_ns": 9161254817,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 316,
+            "arrival_ns": 9187978523,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 9187978523,
+            "completion_ns": 9188096523,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 317,
+            "arrival_ns": 9203954619,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 9203954619,
+            "completion_ns": 9204071619,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 318,
+            "arrival_ns": 9258926555,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 9258926555,
+            "completion_ns": 9259046555,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 319,
+            "arrival_ns": 9265171224,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 9265171224,
+            "completion_ns": 9265290224,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 320,
+            "arrival_ns": 9304765555,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 9304765555,
+            "completion_ns": 9304882555,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 321,
+            "arrival_ns": 9360213631,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 9360213631,
+            "completion_ns": 9360333631,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 322,
+            "arrival_ns": 9369208631,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 9369208631,
+            "completion_ns": 9369327631,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 323,
+            "arrival_ns": 9387990432,
+            "can_id": 519,
+            "bits": 120,
+            "start_ns": 9387990432,
+            "completion_ns": 9388110432,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 324,
+            "arrival_ns": 9405576491,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 9405576491,
+            "completion_ns": 9405693491,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 325,
+            "arrival_ns": 9461500707,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 9461500707,
+            "completion_ns": 9461618707,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 326,
+            "arrival_ns": 9473246038,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 9473246038,
+            "completion_ns": 9473365038,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 327,
+            "arrival_ns": 9506387427,
+            "can_id": 515,
+            "bits": 119,
+            "start_ns": 9506387427,
+            "completion_ns": 9506506427,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 328,
+            "arrival_ns": 9562787783,
+            "can_id": 516,
+            "bits": 117,
+            "start_ns": 9562787783,
+            "completion_ns": 9562904783,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 329,
+            "arrival_ns": 9577283445,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 9577283445,
+            "completion_ns": 9577402445,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 330,
+            "arrival_ns": 9588002341,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 9588002341,
+            "completion_ns": 9588120341,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 331,
+            "arrival_ns": 9607198363,
+            "can_id": 515,
+            "bits": 118,
+            "start_ns": 9607198363,
+            "completion_ns": 9607316363,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 332,
+            "arrival_ns": 9664074859,
+            "can_id": 516,
+            "bits": 119,
+            "start_ns": 9664074859,
+            "completion_ns": 9664193859,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 333,
+            "arrival_ns": 9681320852,
+            "can_id": 518,
+            "bits": 118,
+            "start_ns": 9681320852,
+            "completion_ns": 9681438852,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 334,
+            "arrival_ns": 9708009299,
+            "can_id": 515,
+            "bits": 116,
+            "start_ns": 9708009299,
+            "completion_ns": 9708125299,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 335,
+            "arrival_ns": 9765361935,
+            "can_id": 516,
+            "bits": 120,
+            "start_ns": 9765361935,
+            "completion_ns": 9765481935,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 336,
+            "arrival_ns": 9785358259,
+            "can_id": 518,
+            "bits": 116,
+            "start_ns": 9785358259,
+            "completion_ns": 9785474259,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 337,
+            "arrival_ns": 9788014250,
+            "can_id": 519,
+            "bits": 118,
+            "start_ns": 9788014250,
+            "completion_ns": 9788132250,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 338,
+            "arrival_ns": 9808820235,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 9808820235,
+            "completion_ns": 9808937235,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 339,
+            "arrival_ns": 9866649011,
+            "can_id": 516,
+            "bits": 118,
+            "start_ns": 9866649011,
+            "completion_ns": 9866767011,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 340,
+            "arrival_ns": 9889395666,
+            "can_id": 518,
+            "bits": 119,
+            "start_ns": 9889395666,
+            "completion_ns": 9889514666,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 341,
+            "arrival_ns": 9909631171,
+            "can_id": 515,
+            "bits": 117,
+            "start_ns": 9909631171,
+            "completion_ns": 9909748171,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 342,
+            "arrival_ns": 9967936087,
+            "can_id": 516,
+            "bits": 121,
+            "start_ns": 9967936087,
+            "completion_ns": 9968057087,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 343,
+            "arrival_ns": 9988026159,
+            "can_id": 519,
+            "bits": 117,
+            "start_ns": 9988026159,
+            "completion_ns": 9988143159,
+            "status": "COMPLETED"
+          },
+          {
+            "index": 344,
+            "arrival_ns": 9993433073,
+            "can_id": 518,
+            "bits": 120,
+            "start_ns": 9993433073,
+            "completion_ns": 9993553073,
+            "status": "COMPLETED"
+          }
+        ],
+        "physical_validation": false,
+        "assumptions": [
+          "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+          "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+          "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+          "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+        ]
+      }
+    }
+  },
+  "repeated_checks": {
+    "revision": "record-constrained-v2-1",
+    "checks": [
+      {
+        "train_fraction": 0.5,
+        "seed": 1,
+        "train_end_s": 2190.310823033,
+        "test_end_s": 2200.310823033,
+        "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+        "periodic_count_error": 20,
+        "empirical_count_error": 2,
+        "count_error_change": -18,
+        "periodic_histogram_mae": 1.1,
+        "empirical_histogram_mae": 1.4
+      },
+      {
+        "train_fraction": 0.5,
+        "seed": 17,
+        "train_end_s": 2190.310823033,
+        "test_end_s": 2200.310823033,
+        "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+        "periodic_count_error": 20,
+        "empirical_count_error": 3,
+        "count_error_change": -17,
+        "periodic_histogram_mae": 1.5,
+        "empirical_histogram_mae": 0.85
+      },
+      {
+        "train_fraction": 0.5,
+        "seed": 20261110,
+        "train_end_s": 2190.310823033,
+        "test_end_s": 2200.310823033,
+        "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+        "periodic_count_error": 20,
+        "empirical_count_error": 2,
+        "count_error_change": -18,
+        "periodic_histogram_mae": 1.4,
+        "empirical_histogram_mae": 1.6
+      },
+      {
+        "train_fraction": 0.6,
+        "seed": 1,
+        "train_end_s": 2628.37298764,
+        "test_end_s": 2638.37298764,
+        "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+        "periodic_count_error": 19,
+        "empirical_count_error": 3,
+        "count_error_change": -16,
+        "periodic_histogram_mae": 1.25,
+        "empirical_histogram_mae": 1.35
+      },
+      {
+        "train_fraction": 0.6,
+        "seed": 17,
+        "train_end_s": 2628.37298764,
+        "test_end_s": 2638.37298764,
+        "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+        "periodic_count_error": 19,
+        "empirical_count_error": 3,
+        "count_error_change": -16,
+        "periodic_histogram_mae": 1.05,
+        "empirical_histogram_mae": 0.85
+      },
+      {
+        "train_fraction": 0.6,
+        "seed": 20261110,
+        "train_end_s": 2628.37298764,
+        "test_end_s": 2638.37298764,
+        "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+        "periodic_count_error": 20,
+        "empirical_count_error": 1,
+        "count_error_change": -19,
+        "periodic_histogram_mae": 1.1,
+        "empirical_histogram_mae": 1.05
+      },
+      {
+        "train_fraction": 0.7,
+        "seed": 1,
+        "train_end_s": 3066.435152246,
+        "test_end_s": 3076.435152246,
+        "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+        "periodic_count_error": 16,
+        "empirical_count_error": 4,
+        "count_error_change": -12,
+        "periodic_histogram_mae": 1.1,
+        "empirical_histogram_mae": 1.1
+      },
+      {
+        "train_fraction": 0.7,
+        "seed": 17,
+        "train_end_s": 3066.435152246,
+        "test_end_s": 3076.435152246,
+        "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+        "periodic_count_error": 16,
+        "empirical_count_error": 3,
+        "count_error_change": -13,
+        "periodic_histogram_mae": 1.1,
+        "empirical_histogram_mae": 1.35
+      },
+      {
+        "train_fraction": 0.7,
+        "seed": 20261110,
+        "train_end_s": 3066.435152246,
+        "test_end_s": 3076.435152246,
+        "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+        "periodic_count_error": 14,
+        "empirical_count_error": 2,
+        "count_error_change": -12,
+        "periodic_histogram_mae": 1.2,
+        "empirical_histogram_mae": 0.6
+      }
+    ],
+    "physical_validation": false,
+    "improved": 9,
+    "tied": 0,
+    "degraded": 0,
+    "scope": "预先固定3个时间划分及3个种子的敏感性复测；窗口可能重叠，不是独立试验或置信区间"
+  },
+  "physical_hardware_tests": "NOT_RUN"
+}

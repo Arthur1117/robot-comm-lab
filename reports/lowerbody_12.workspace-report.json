@@ -1,0 +1,3576 @@
+{
+  "stage": "OFFLINE_V1",
+  "workspace_hash": "2bf896b5c5a25115ddb0a12c8e08a1b802089cfde325f4d085914d4f4639b19d",
+  "input_workspace": {
+    "workspace_version": "1.0",
+    "title": "12轴下肢参考",
+    "robot_style": "lower_body",
+    "can": {
+      "schema_version": "1.0",
+      "project": {
+        "name": "12轴下肢参考",
+        "mode": "offline",
+        "hardware_enabled": false
+      },
+      "buses": [
+        {
+          "name": "bus_1",
+          "frame_family": "classical",
+          "nominal_bitrate": 1000000,
+          "data_bitrate": null,
+          "timing_source": "structural_upper",
+          "backend": "none",
+          "channel": null
+        },
+        {
+          "name": "bus_2",
+          "frame_family": "classical",
+          "nominal_bitrate": 1000000,
+          "data_bitrate": null,
+          "timing_source": "structural_upper",
+          "backend": "none",
+          "channel": null
+        }
+      ],
+      "nodes": [
+        {
+          "name": "host_1",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 128,
+          "mailboxes": null
+        },
+        {
+          "name": "host_2",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 128,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_1",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_2",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_3",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_4",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_5",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_6",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_7",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_8",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_9",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_10",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_11",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_12",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        }
+      ],
+      "streams": [
+        {
+          "name": "joint_1_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 256,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_1_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_1",
+          "can_id": 768,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_2_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 257,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_2_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_2",
+          "can_id": 769,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_3_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 258,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_3_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_3",
+          "can_id": 770,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_4_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 259,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_4_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_4",
+          "can_id": 771,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_5_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 260,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_5_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_5",
+          "can_id": 772,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_6_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 261,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_6_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_6",
+          "can_id": 773,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_7_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 262,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_7_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_7",
+          "can_id": 774,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_8_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 263,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_8_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_8",
+          "can_id": 775,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_9_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 264,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_9_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_9",
+          "can_id": 776,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_10_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 265,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_10_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_10",
+          "can_id": 777,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_11_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 266,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_11_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_11",
+          "can_id": 778,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_12_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 267,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_12_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_12",
+          "can_id": 779,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        }
+      ],
+      "protocols": [
+        {
+          "name": "mock_joint_v1",
+          "path": "protocols/mock_joint_v1/protocol.yaml",
+          "kind": "mock",
+          "revision": null,
+          "provenance": null
+        }
+      ],
+      "joints": [
+        {
+          "name": "left_leg_1",
+          "bus": "bus_1",
+          "node_id": 1,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_2",
+          "bus": "bus_1",
+          "node_id": 2,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_3",
+          "bus": "bus_1",
+          "node_id": 3,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_4",
+          "bus": "bus_1",
+          "node_id": 4,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_5",
+          "bus": "bus_1",
+          "node_id": 5,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_6",
+          "bus": "bus_1",
+          "node_id": 6,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_1",
+          "bus": "bus_2",
+          "node_id": 7,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_2",
+          "bus": "bus_2",
+          "node_id": 8,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_3",
+          "bus": "bus_2",
+          "node_id": 9,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_4",
+          "bus": "bus_2",
+          "node_id": 10,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_5",
+          "bus": "bus_2",
+          "node_id": 11,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_6",
+          "bus": "bus_2",
+          "node_id": 12,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        }
+      ],
+      "analysis": {
+        "duration_s": 60.0,
+        "seeds": [
+          1
+        ],
+        "planning_load_target": 0.5,
+        "error_model": {
+          "kind": "none",
+          "max_events_per_window": 0,
+          "window_ms": 1000,
+          "max_retries_per_frame": 0
+        }
+      },
+      "safety": {
+        "allow_tx": false,
+        "allowed_ids": [],
+        "command_ttl_ms": 20,
+        "feedback_timeout_ms": 50,
+        "owner_lease_ms": 500
+      }
+    },
+    "joint_parts": {
+      "left_leg_1": "left_leg",
+      "left_leg_2": "left_leg",
+      "left_leg_3": "left_leg",
+      "left_leg_4": "left_leg",
+      "left_leg_5": "left_leg",
+      "left_leg_6": "left_leg",
+      "right_leg_1": "right_leg",
+      "right_leg_2": "right_leg",
+      "right_leg_3": "right_leg",
+      "right_leg_4": "right_leg",
+      "right_leg_5": "right_leg",
+      "right_leg_6": "right_leg"
+    },
+    "motor_labels": {},
+    "upper_computer": "NVIDIA / 通用上位机（可修改）",
+    "lower_computer": "RK3588 / 通用下位机（可修改）",
+    "ethernet": {
+      "protocol": "udp_ipv4",
+      "bitrate": 1000000000,
+      "command_bytes_per_joint": 12,
+      "state_bytes_per_joint": 16,
+      "application_header_bytes": 32,
+      "period_us": 5000,
+      "vlan": false,
+      "tagged_min_frame_bytes": 68,
+      "hops": 1,
+      "processing_budget_us": 0,
+      "queue_budget_us": null,
+      "packing_budget_us": 0
+    },
+    "spi_groups": [
+      {
+        "name": "SPI_1",
+        "buses": [
+          "bus_1",
+          "bus_2"
+        ],
+        "bitrate": 10000000,
+        "bytes_per_can_frame": 80
+      }
+    ],
+    "notes": [
+      "MOCK_ONLY；26轴六路参考来自既有2026-10-28设计草案，参数可变，非实物规格",
+      "双腿各6、双臂各5、腰2、颈2；每轴命令/反馈各1帧；200Hz、1Mbit/s为教学输入",
+      "参考上位NVIDIA→Ethernet→RK3588→SPI/CAN，电机型号和板级实现仍待定"
+    ]
+  },
+  "can": {
+    "status": "COMPLETE_ESTIMATE",
+    "stage": "M1",
+    "input_config": {
+      "schema_version": "1.0",
+      "project": {
+        "name": "12轴下肢参考",
+        "mode": "offline",
+        "hardware_enabled": false
+      },
+      "buses": [
+        {
+          "name": "bus_1",
+          "frame_family": "classical",
+          "nominal_bitrate": 1000000,
+          "data_bitrate": null,
+          "timing_source": "structural_upper",
+          "backend": "none",
+          "channel": null
+        },
+        {
+          "name": "bus_2",
+          "frame_family": "classical",
+          "nominal_bitrate": 1000000,
+          "data_bitrate": null,
+          "timing_source": "structural_upper",
+          "backend": "none",
+          "channel": null
+        }
+      ],
+      "nodes": [
+        {
+          "name": "host_1",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 128,
+          "mailboxes": null
+        },
+        {
+          "name": "host_2",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 128,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_1",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_2",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_3",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_4",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_5",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_6",
+          "bus": "bus_1",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_7",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_8",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_9",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_10",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_11",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        },
+        {
+          "name": "MOCK_motor_12",
+          "bus": "bus_2",
+          "tx_queue": "priority",
+          "queue_capacity": 16,
+          "mailboxes": null
+        }
+      ],
+      "streams": [
+        {
+          "name": "joint_1_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 256,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_1_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_1",
+          "can_id": 768,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_2_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 257,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_2_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_2",
+          "can_id": 769,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_3_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 258,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_3_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_3",
+          "can_id": 770,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_4_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 259,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_4_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_4",
+          "can_id": 771,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_5_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 260,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_5_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_5",
+          "can_id": 772,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_6_command",
+          "bus": "bus_1",
+          "sender": "host_1",
+          "can_id": 261,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_6_feedback",
+          "bus": "bus_1",
+          "sender": "MOCK_motor_6",
+          "can_id": 773,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_7_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 262,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_7_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_7",
+          "can_id": 774,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_8_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 263,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_8_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_8",
+          "can_id": 775,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_9_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 264,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_9_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_9",
+          "can_id": 776,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_10_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 265,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_10_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_10",
+          "can_id": 777,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_11_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 266,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_11_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_11",
+          "can_id": 778,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_12_command",
+          "bus": "bus_2",
+          "sender": "host_2",
+          "can_id": 267,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        },
+        {
+          "name": "joint_12_feedback",
+          "bus": "bus_2",
+          "sender": "MOCK_motor_12",
+          "can_id": 779,
+          "extended": false,
+          "frame_type": "data",
+          "is_fd": false,
+          "brs": false,
+          "payload_bytes": 8,
+          "padding_byte": 0,
+          "traffic": {
+            "kind": "periodic",
+            "period_us": 5000,
+            "min_interval_us": null,
+            "burst": 1,
+            "deadline_us": 5000,
+            "jitter_us": 0,
+            "phase_us": 0
+          }
+        }
+      ],
+      "protocols": [
+        {
+          "name": "mock_joint_v1",
+          "path": "protocols/mock_joint_v1/protocol.yaml",
+          "kind": "mock",
+          "revision": null,
+          "provenance": null
+        }
+      ],
+      "joints": [
+        {
+          "name": "left_leg_1",
+          "bus": "bus_1",
+          "node_id": 1,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_2",
+          "bus": "bus_1",
+          "node_id": 2,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_3",
+          "bus": "bus_1",
+          "node_id": 3,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_4",
+          "bus": "bus_1",
+          "node_id": 4,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_5",
+          "bus": "bus_1",
+          "node_id": 5,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "left_leg_6",
+          "bus": "bus_1",
+          "node_id": 6,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_1",
+          "bus": "bus_2",
+          "node_id": 7,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_2",
+          "bus": "bus_2",
+          "node_id": 8,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_3",
+          "bus": "bus_2",
+          "node_id": 9,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_4",
+          "bus": "bus_2",
+          "node_id": 10,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_5",
+          "bus": "bus_2",
+          "node_id": 11,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        },
+        {
+          "name": "right_leg_6",
+          "bus": "bus_2",
+          "node_id": 12,
+          "protocol": "mock_joint_v1",
+          "joint_direction": 1,
+          "zero_offset_rad": 0.0,
+          "joint_limits": {
+            "position_min_rad": -1.0,
+            "position_max_rad": 1.0,
+            "velocity_max_rad_s": 0.5,
+            "torque_max_Nm": 1.0
+          }
+        }
+      ],
+      "analysis": {
+        "duration_s": 60.0,
+        "seeds": [
+          1
+        ],
+        "planning_load_target": 0.5,
+        "error_model": {
+          "kind": "none",
+          "max_events_per_window": 0,
+          "window_ms": 1000,
+          "max_retries_per_frame": 0
+        }
+      },
+      "safety": {
+        "allow_tx": false,
+        "allowed_ids": [],
+        "command_ttl_ms": 20,
+        "feedback_timeout_ms": 50,
+        "owner_lease_ms": 500
+      }
+    },
+    "software_version": "1.0.0",
+    "dependencies": {
+      "pydantic": "2.14.2",
+      "PyYAML": "6.0.3"
+    },
+    "config_hash": "015198ec43e0f1616467d158b6adf721c218eb865c4e4c56d2dd07beb6102d53",
+    "model_revision": "classical-structural-1.0",
+    "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+    "planning_load_target": 0.5,
+    "hardware_access": "NOT_IMPLEMENTED",
+    "physical_tx_count": 0,
+    "schedulability_status": "NOT_ANALYZED",
+    "fd_status": "NOT_REQUESTED",
+    "busiest_bus": "bus_1",
+    "busiest_utilization_upper": 0.324,
+    "sum_bus_utilization_upper": 0.648,
+    "buses": [
+      {
+        "name": "bus_1",
+        "nominal_bitrate": 1000000,
+        "stream_count": 12,
+        "estimated_stream_count": 12,
+        "unestimated_streams": [],
+        "complete": true,
+        "known_utilization_lower": 0.2664,
+        "known_utilization_upper": 0.324,
+        "utilization_lower": 0.2664,
+        "utilization_upper": 0.324,
+        "utilization_lower_exact": {
+          "numerator": 333,
+          "denominator": 1250
+        },
+        "utilization_upper_exact": {
+          "numerator": 81,
+          "denominator": 250
+        },
+        "margin_upper_budget": 0.676,
+        "capacity_status": "WITHIN_PLANNING_TARGET",
+        "joint_count": 6
+      },
+      {
+        "name": "bus_2",
+        "nominal_bitrate": 1000000,
+        "stream_count": 12,
+        "estimated_stream_count": 12,
+        "unestimated_streams": [],
+        "complete": true,
+        "known_utilization_lower": 0.2664,
+        "known_utilization_upper": 0.324,
+        "utilization_lower": 0.2664,
+        "utilization_upper": 0.324,
+        "utilization_lower_exact": {
+          "numerator": 333,
+          "denominator": 1250
+        },
+        "utilization_upper_exact": {
+          "numerator": 81,
+          "denominator": 250
+        },
+        "margin_upper_budget": 0.676,
+        "capacity_status": "WITHIN_PLANNING_TARGET",
+        "joint_count": 6
+      }
+    ],
+    "streams": [
+      {
+        "name": "joint_1_command",
+        "bus": "bus_1",
+        "sender": "host_1",
+        "can_id": 256,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_1_feedback",
+        "bus": "bus_1",
+        "sender": "MOCK_motor_1",
+        "can_id": 768,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_2_command",
+        "bus": "bus_1",
+        "sender": "host_1",
+        "can_id": 257,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_2_feedback",
+        "bus": "bus_1",
+        "sender": "MOCK_motor_2",
+        "can_id": 769,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_3_command",
+        "bus": "bus_1",
+        "sender": "host_1",
+        "can_id": 258,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_3_feedback",
+        "bus": "bus_1",
+        "sender": "MOCK_motor_3",
+        "can_id": 770,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_4_command",
+        "bus": "bus_1",
+        "sender": "host_1",
+        "can_id": 259,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_4_feedback",
+        "bus": "bus_1",
+        "sender": "MOCK_motor_4",
+        "can_id": 771,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_5_command",
+        "bus": "bus_1",
+        "sender": "host_1",
+        "can_id": 260,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_5_feedback",
+        "bus": "bus_1",
+        "sender": "MOCK_motor_5",
+        "can_id": 772,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_6_command",
+        "bus": "bus_1",
+        "sender": "host_1",
+        "can_id": 261,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_6_feedback",
+        "bus": "bus_1",
+        "sender": "MOCK_motor_6",
+        "can_id": 773,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_7_command",
+        "bus": "bus_2",
+        "sender": "host_2",
+        "can_id": 262,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_7_feedback",
+        "bus": "bus_2",
+        "sender": "MOCK_motor_7",
+        "can_id": 774,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_8_command",
+        "bus": "bus_2",
+        "sender": "host_2",
+        "can_id": 263,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_8_feedback",
+        "bus": "bus_2",
+        "sender": "MOCK_motor_8",
+        "can_id": 775,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_9_command",
+        "bus": "bus_2",
+        "sender": "host_2",
+        "can_id": 264,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_9_feedback",
+        "bus": "bus_2",
+        "sender": "MOCK_motor_9",
+        "can_id": 776,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_10_command",
+        "bus": "bus_2",
+        "sender": "host_2",
+        "can_id": 265,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_10_feedback",
+        "bus": "bus_2",
+        "sender": "MOCK_motor_10",
+        "can_id": 777,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_11_command",
+        "bus": "bus_2",
+        "sender": "host_2",
+        "can_id": 266,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_11_feedback",
+        "bus": "bus_2",
+        "sender": "MOCK_motor_11",
+        "can_id": 778,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_12_command",
+        "bus": "bus_2",
+        "sender": "host_2",
+        "can_id": 267,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      },
+      {
+        "name": "joint_12_feedback",
+        "bus": "bus_2",
+        "sender": "MOCK_motor_12",
+        "can_id": 779,
+        "extended": false,
+        "traffic_kind": "periodic",
+        "status": "ESTIMATED",
+        "timing": {
+          "format": "standard",
+          "family": "classical",
+          "dlc": 8,
+          "payload_bytes": 8,
+          "nominal_bitrate": 1000000,
+          "field_bits_no_stuff": {
+            "sof": 1,
+            "arbitration": 12,
+            "control": 6,
+            "data": 64,
+            "crc_sequence": 15,
+            "crc_delimiter": 1,
+            "ack": 2,
+            "eof": 7
+          },
+          "frame_bits_no_stuff": 108,
+          "stuffed_region_bits": 98,
+          "dynamic_stuff_bits_upper": 24,
+          "ifs_bits": 3,
+          "frame_bits_upper_excluding_ifs": 132,
+          "service_bits_lower": 111,
+          "service_bits_upper": 135,
+          "ifs_time_ns_exact": {
+            "numerator": 3000,
+            "denominator": 1
+          },
+          "service_time_lower_ns_floor": 111000,
+          "service_time_upper_ns_ceil": 135000,
+          "service_time_lower_ns_exact": {
+            "numerator": 111000,
+            "denominator": 1
+          },
+          "service_time_upper_ns_exact": {
+            "numerator": 135000,
+            "denominator": 1
+          },
+          "fidelity": "structural_upper",
+          "source_revision": "task-book-1.0/6.2; linux-v6.12/include/linux/can/length.h",
+          "model_revision": "classical-structural-1.0"
+        },
+        "arrival_interval_us": 5000,
+        "frames_per_interval": 1,
+        "frame_rate_hz": 200.0,
+        "frame_rate_exact": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "utilization_lower": 0.0222,
+        "utilization_upper": 0.027,
+        "utilization_lower_exact": {
+          "numerator": 111,
+          "denominator": 5000
+        },
+        "utilization_upper_exact": {
+          "numerator": 27,
+          "denominator": 1000
+        },
+        "deadline_us": 5000,
+        "jitter_us": 0,
+        "phase_us": 0
+      }
+    ],
+    "assumptions": [
+      "正常 Classical CAN 数据帧，SOF 至 CRC sequence 动态填充上界",
+      "每帧服务包含一次 3 bit Intermission；不额外叠加 IFS",
+      "所有配置流均计入，包括命令、反馈、诊断和心跳；未配置流量不自动补齐",
+      "sporadic burst 表示每 min_interval_us 最多释放 burst 帧的长期需求包络",
+      "只计算长期平均需求包络；相位、抖动和突发峰值由后续调度/仿真处理"
+    ],
+    "limitations": [
+      "结构下界不代表可达到；通用填充上界也不一定对给定 ID/CRC 可达到",
+      "低于规划目标不证明截止期或硬件可承载；上界超限通常只表示保守预算不足",
+      "未计错误、重传、过载帧、error-passive 等待、USB、邮箱与处理延迟",
+      "不支持 exact_frame/user_assumed/measured 时间输入或 FD 时长模型",
+      "仅报告现有分组，不改变布线、节点或供应商协议；不提供自动重分组"
+    ]
+  },
+  "ethernet": {
+    "status": "USER_ASSUMED_BUDGET",
+    "protocol": "UDP/IPv4, no options, application packetization",
+    "directions": {
+      "command": {
+        "packet_payload_bytes": [
+          176
+        ],
+        "packet_count": 1,
+        "wire_bytes": 242,
+        "utilization": 0.0003872,
+        "utilization_exact": {
+          "numerator": 121,
+          "denominator": 312500
+        },
+        "serialization_us": 1.936,
+        "serialization_us_exact": {
+          "numerator": 242,
+          "denominator": 125
+        }
+      },
+      "feedback": {
+        "packet_payload_bytes": [
+          224
+        ],
+        "packet_count": 1,
+        "wire_bytes": 290,
+        "utilization": 0.000464,
+        "utilization_exact": {
+          "numerator": 29,
+          "denominator": 62500
+        },
+        "serialization_us": 2.32,
+        "serialization_us_exact": {
+          "numerator": 58,
+          "denominator": 25
+        }
+      }
+    },
+    "joint_count": 12,
+    "config": {
+      "protocol": "udp_ipv4",
+      "bitrate": 1000000000,
+      "command_bytes_per_joint": 12,
+      "state_bytes_per_joint": 16,
+      "application_header_bytes": 32,
+      "period_us": 5000,
+      "vlan": false,
+      "tagged_min_frame_bytes": 68,
+      "hops": 1,
+      "processing_budget_us": 0,
+      "queue_budget_us": null,
+      "packing_budget_us": 0
+    },
+    "command_path_service_and_processing_us": 1.936,
+    "command_path_user_budget_us": null,
+    "schedulability_status": "NOT_PROVEN",
+    "assumptions": [
+      "全双工上下行分别计算，不把两方向相加成单向负载",
+      "MTU 1500；UDP 8B + IPv4 20B；每包应用头单独计入；应用分包不等于已有设备协议",
+      "VLAN短包补齐由tagged_min_frame_bytes选择64/68B；默认68B保守预算，需按设备校准",
+      "每跳 store-and-forward，保守服务预算按含 IFG 线占用相加；同速率、无链路故障",
+      "处理/排队/凑包预算由用户假设提供，并非实测或经证明的最坏界"
+    ],
+    "limitations": [
+      "不模拟 TCP 重传、EtherCAT、TSN、PTP、交换机队列及内核实时性",
+      "该链路结果不能直接与 CAN 时长相加声称整机端到端保证；跨链路排队尚需实测"
+    ]
+  },
+  "spi": [
+    {
+      "name": "SPI_1",
+      "buses": [
+        "bus_1",
+        "bus_2"
+      ],
+      "status": "USER_ASSUMED_BUDGET",
+      "utilization": 0.3072,
+      "frames_per_second": 4800.0,
+      "bytes_per_can_frame": 80,
+      "limitation": "每 CAN 帧 SPI 综合开销为用户输入；不含未计入的寄存器/TEF/IRQ流量，不证明时延"
+    }
+  ],
+  "status": "OFFLINE_ESTIMATES_ONLY",
+  "not_run": [
+    "physical_hardware",
+    "ISO_FD_exact",
+    "formal_RTA",
+    "robot_dynamics"
+  ]
+}

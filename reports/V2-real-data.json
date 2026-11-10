@@ -1,0 +1,2858 @@
+{
+  "version": "1.2.0",
+  "stage": "V2_RECORD_CONSTRAINED_SIMULATION",
+  "groups": [
+    {
+      "dataset_id": "12c9370e17371e0bc02e902b",
+      "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+      "channel": "can1",
+      "records": 143358,
+      "content_budget": {
+        "revision": "record-constrained-v2-1",
+        "model_revision": "classical-content-crc15-1",
+        "window": {
+          "dataset_id": "12c9370e17371e0bc02e902b",
+          "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+          "channel": "can1",
+          "start_s": 0,
+          "end_s": 4380.621646066,
+          "start_ns": 27743762302,
+          "end_ns": 4408365408368,
+          "duration_s": 4380.621646066,
+          "interval": "[start,end)",
+          "records": 143358,
+          "unsupported_source_events": 0,
+          "coverage": "SAMPLED_RECORDS_ONLY"
+        },
+        "status": "NORMAL_FRAME_DIGITAL_MODEL",
+        "totals": {
+          "service_bits": 16957454,
+          "structural_lower_bits": 15912738,
+          "structural_upper_bits": 19353330,
+          "stuff_bits": 1044716
+        },
+        "unmodeled_records": 0,
+        "assumed_format_records": 143358,
+        "bitrate": 1000000,
+        "recorded_service_percent": 0.3871015433443921,
+        "measured_bus_utilization": null,
+        "physical_validation": false,
+        "assumptions": [
+          "正常经典CAN数据帧；CRC15与动态填充按ID及数据计算",
+          "IFS计入一次；按记录时间归属窗口，不自动解释为SOF/EOF占用",
+          "不含错误、重传、过载帧和硬件处理；速率与全量采集需要另证"
+        ]
+      },
+      "held_out": {
+        "revision": "record-constrained-v2-1",
+        "status": "HELD_OUT_RECORDED_TRAFFIC_ONLY",
+        "seed": 20261110,
+        "train_window": {
+          "dataset_id": "12c9370e17371e0bc02e902b",
+          "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+          "channel": "can1",
+          "start_s": 0,
+          "end_s": 2628.37298764,
+          "start_ns": 27743762302,
+          "end_ns": 2656116749942,
+          "duration_s": 2628.37298764,
+          "interval": "[start,end)",
+          "records": 86109,
+          "unsupported_source_events": 0,
+          "coverage": "SAMPLED_RECORDS_ONLY"
+        },
+        "test_window": {
+          "dataset_id": "12c9370e17371e0bc02e902b",
+          "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+          "channel": "can1",
+          "start_s": 2628.37298764,
+          "end_s": 2638.37298764,
+          "start_ns": 2656116749942,
+          "end_ns": 2666116749942,
+          "duration_s": 10.0,
+          "interval": "[start,end)",
+          "records": 325,
+          "unsupported_source_events": 0,
+          "coverage": "SAMPLED_RECORDS_ONLY"
+        },
+        "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+        "fitted_parameters": {
+          "515": {
+            "training_records": 25069,
+            "interval_ns": {
+              "count": 25068,
+              "min": 99271450,
+              "median": 100810936.5,
+              "p95": 110133226.1,
+              "p99": 110418963.04999998,
+              "max": 117641207,
+              "mean": 104848513.94020265
+            }
+          },
+          "516": {
+            "training_records": 23999,
+            "interval_ns": {
+              "count": 23998,
+              "min": 99133121,
+              "median": 101287076.0,
+              "p95": 120390873.0,
+              "p99": 121379732.63,
+              "max": 130245510,
+              "mean": 109523741.66105509
+            }
+          },
+          "518": {
+            "training_records": 23899,
+            "interval_ns": {
+              "count": 23898,
+              "min": 98983848,
+              "median": 104037407.0,
+              "p95": 120133137.3,
+              "p99": 120674277.99,
+              "max": 125657481,
+              "mean": 109982117.8655536
+            }
+          },
+          "519": {
+            "training_records": 13142,
+            "interval_ns": {
+              "count": 13141,
+              "min": 182769011,
+              "median": 200011909.0,
+              "p95": 201315078.0,
+              "p99": 202678155.2,
+              "max": 216301150,
+              "mean": 200008234.07176015
+            }
+          }
+        },
+        "excluded_training_ids": [],
+        "unseen_test_ids": [],
+        "observed": {
+          "records": 325,
+          "streams": {
+            "515": {
+              "records": 95,
+              "hz": 9.5,
+              "interval_ms": {
+                "count": 94,
+                "min": 99.954739,
+                "median": 109.102136,
+                "p95": 110.13866425,
+                "p99": 110.63325387,
+                "max": 110.873046,
+                "mean": 105.21586322340426
+              }
+            },
+            "516": {
+              "records": 90,
+              "hz": 9.0,
+              "interval_ms": {
+                "count": 89,
+                "min": 99.980989,
+                "median": 118.58496,
+                "p95": 120.033073,
+                "p99": 121.23800904000001,
+                "max": 121.43026,
+                "mean": 110.10248101123597
+              }
+            },
+            "518": {
+              "records": 90,
+              "hz": 9.0,
+              "interval_ms": {
+                "count": 89,
+                "min": 99.944822,
+                "median": 119.720454,
+                "p95": 120.1551684,
+                "p99": 120.36356424,
+                "max": 121.537596,
+                "mean": 111.01610198876404
+              }
+            },
+            "519": {
+              "records": 50,
+              "hz": 5.0,
+              "interval_ms": {
+                "count": 49,
+                "min": 198.88307,
+                "median": 199.999022,
+                "p95": 201.0508058,
+                "p99": 201.15863252,
+                "max": 201.201893,
+                "mean": 200.0060224081633
+              }
+            }
+          },
+          "histogram": [
+            15,
+            17,
+            16,
+            17,
+            15,
+            16,
+            17,
+            17,
+            15,
+            16,
+            17,
+            16,
+            15,
+            17,
+            17,
+            16,
+            16,
+            16,
+            17,
+            17
+          ]
+        },
+        "models": {
+          "periodic_median": {
+            "metrics": {
+              "records": 345,
+              "streams": {
+                "518": {
+                  "records": 97,
+                  "hz": 9.7,
+                  "interval_ms": {
+                    "count": 96,
+                    "min": 104.037407,
+                    "median": 104.037407,
+                    "p95": 104.037407,
+                    "p99": 104.037407,
+                    "max": 104.037407,
+                    "mean": 104.03740699999999
+                  }
+                },
+                "515": {
+                  "records": 99,
+                  "hz": 9.9,
+                  "interval_ms": {
+                    "count": 98,
+                    "min": 100.810936,
+                    "median": 100.810936,
+                    "p95": 100.810936,
+                    "p99": 100.810936,
+                    "max": 100.810936,
+                    "mean": 100.810936
+                  }
+                },
+                "516": {
+                  "records": 99,
+                  "hz": 9.9,
+                  "interval_ms": {
+                    "count": 98,
+                    "min": 101.287076,
+                    "median": 101.287076,
+                    "p95": 101.287076,
+                    "p99": 101.287076,
+                    "max": 101.287076,
+                    "mean": 101.287076
+                  }
+                },
+                "519": {
+                  "records": 50,
+                  "hz": 5.0,
+                  "interval_ms": {
+                    "count": 49,
+                    "min": 200.011909,
+                    "median": 200.011909,
+                    "p95": 200.011909,
+                    "p99": 200.011909,
+                    "max": 200.011909,
+                    "mean": 200.011909
+                  }
+                }
+              },
+              "histogram": [
+                17,
+                18,
+                17,
+                18,
+                16,
+                18,
+                17,
+                18,
+                17,
+                17,
+                16,
+                18,
+                17,
+                18,
+                17,
+                17,
+                17,
+                17,
+                17,
+                18
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 515,
+                "actual_count": 95,
+                "predicted_count": 99,
+                "count_error": 4,
+                "count_error_pct": 4.2105263157894735,
+                "median_error_ms": -8.291200000000003,
+                "p95_error_ms": -9.327728250000007,
+                "p99_error_ms": -9.822317870000006
+              },
+              {
+                "can_id": 516,
+                "actual_count": 90,
+                "predicted_count": 99,
+                "count_error": 9,
+                "count_error_pct": 10.0,
+                "median_error_ms": -17.297883999999996,
+                "p95_error_ms": -18.745997000000003,
+                "p99_error_ms": -19.95093304000001
+              },
+              {
+                "can_id": 518,
+                "actual_count": 90,
+                "predicted_count": 97,
+                "count_error": 7,
+                "count_error_pct": 7.777777777777778,
+                "median_error_ms": -15.683047000000002,
+                "p95_error_ms": -16.117761399999992,
+                "p99_error_ms": -16.32615724
+              },
+              {
+                "can_id": 519,
+                "actual_count": 50,
+                "predicted_count": 50,
+                "count_error": 0,
+                "count_error_pct": 0.0,
+                "median_error_ms": 0.01288700000000631,
+                "p95_error_ms": -1.0388968000000034,
+                "p99_error_ms": -1.1467235199999948
+              }
+            ],
+            "count_absolute_error": 20,
+            "histogram_mae_frames": 1.1
+          },
+          "empirical_intervals": {
+            "metrics": {
+              "records": 326,
+              "streams": {
+                "519": {
+                  "records": 50,
+                  "hz": 5.0,
+                  "interval_ms": {
+                    "count": 49,
+                    "min": 197.054264,
+                    "median": 199.993451,
+                    "p95": 201.0782932,
+                    "p99": 201.1861036,
+                    "max": 201.24739,
+                    "mean": 199.8238602653061
+                  }
+                },
+                "516": {
+                  "records": 91,
+                  "hz": 9.1,
+                  "interval_ms": {
+                    "count": 90,
+                    "min": 99.809888,
+                    "median": 110.767581,
+                    "p95": 120.23149755,
+                    "p99": 121.46554859,
+                    "max": 121.783696,
+                    "mean": 109.9921778
+                  }
+                },
+                "515": {
+                  "records": 95,
+                  "hz": 9.5,
+                  "interval_ms": {
+                    "count": 94,
+                    "min": 99.957856,
+                    "median": 106.990926,
+                    "p95": 110.1324318,
+                    "p99": 110.23066136999999,
+                    "max": 110.292126,
+                    "mean": 105.0367005106383
+                  }
+                },
+                "518": {
+                  "records": 90,
+                  "hz": 9.0,
+                  "interval_ms": {
+                    "count": 89,
+                    "min": 99.953678,
+                    "median": 119.457445,
+                    "p95": 120.03903079999999,
+                    "p99": 120.15171236,
+                    "max": 120.187091,
+                    "mean": 110.72441050561798
+                  }
+                }
+              },
+              "histogram": [
+                18,
+                15,
+                18,
+                15,
+                17,
+                16,
+                17,
+                17,
+                15,
+                17,
+                18,
+                15,
+                17,
+                15,
+                17,
+                15,
+                16,
+                16,
+                17,
+                15
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 515,
+                "actual_count": 95,
+                "predicted_count": 95,
+                "count_error": 0,
+                "count_error_pct": 0.0,
+                "median_error_ms": -2.11121,
+                "p95_error_ms": -0.006232449999998835,
+                "p99_error_ms": -0.40259250000001146
+              },
+              {
+                "can_id": 516,
+                "actual_count": 90,
+                "predicted_count": 91,
+                "count_error": 1,
+                "count_error_pct": 1.1111111111111112,
+                "median_error_ms": -7.817378999999988,
+                "p95_error_ms": 0.1984245499999986,
+                "p99_error_ms": 0.22753954999998882
+              },
+              {
+                "can_id": 518,
+                "actual_count": 90,
+                "predicted_count": 90,
+                "count_error": 0,
+                "count_error_pct": 0.0,
+                "median_error_ms": -0.2630089999999967,
+                "p95_error_ms": -0.11613760000000184,
+                "p99_error_ms": -0.21185187999999755
+              },
+              {
+                "can_id": 519,
+                "actual_count": 50,
+                "predicted_count": 50,
+                "count_error": 0,
+                "count_error_pct": 0.0,
+                "median_error_ms": -0.005571000000003323,
+                "p95_error_ms": 0.027487399999984063,
+                "p99_error_ms": 0.027471079999997983
+              }
+            ],
+            "count_absolute_error": 1,
+            "histogram_mae_frames": 1.05
+          }
+        },
+        "physical_validation": false,
+        "limitations": [
+          "前段建模、紧接其后的留出段检验；没有使用检验段拟合",
+          "经验模型仅独立重采样间隔，未保留跨ID相关性/工况转换；单种子结果不保证改善",
+          "接收时间仅作观测流到达场景，不是真实控制器释放时刻",
+          "采样CSV仅检验采样后的流量；不输出真实排队/单向延迟精度"
+        ]
+      },
+      "repeated_checks": {
+        "revision": "record-constrained-v2-1",
+        "checks": [
+          {
+            "train_fraction": 0.5,
+            "seed": 1,
+            "train_end_s": 2190.310823033,
+            "test_end_s": 2200.310823033,
+            "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+            "periodic_count_error": 20,
+            "empirical_count_error": 2,
+            "count_error_change": -18,
+            "periodic_histogram_mae": 1.1,
+            "empirical_histogram_mae": 1.4
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 17,
+            "train_end_s": 2190.310823033,
+            "test_end_s": 2200.310823033,
+            "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+            "periodic_count_error": 20,
+            "empirical_count_error": 3,
+            "count_error_change": -17,
+            "periodic_histogram_mae": 1.5,
+            "empirical_histogram_mae": 0.85
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 20261110,
+            "train_end_s": 2190.310823033,
+            "test_end_s": 2200.310823033,
+            "training_hash": "efd7753107932aade7f41309396e5db704367f69480511b74fa341d31194b2d4",
+            "periodic_count_error": 20,
+            "empirical_count_error": 2,
+            "count_error_change": -18,
+            "periodic_histogram_mae": 1.4,
+            "empirical_histogram_mae": 1.6
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 1,
+            "train_end_s": 2628.37298764,
+            "test_end_s": 2638.37298764,
+            "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+            "periodic_count_error": 19,
+            "empirical_count_error": 3,
+            "count_error_change": -16,
+            "periodic_histogram_mae": 1.25,
+            "empirical_histogram_mae": 1.35
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 17,
+            "train_end_s": 2628.37298764,
+            "test_end_s": 2638.37298764,
+            "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+            "periodic_count_error": 19,
+            "empirical_count_error": 3,
+            "count_error_change": -16,
+            "periodic_histogram_mae": 1.05,
+            "empirical_histogram_mae": 0.85
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 20261110,
+            "train_end_s": 2628.37298764,
+            "test_end_s": 2638.37298764,
+            "training_hash": "34c62ec01beddf7627400f4c5e3fccbf88977e8d08d360389bf26a0946c6efef",
+            "periodic_count_error": 20,
+            "empirical_count_error": 1,
+            "count_error_change": -19,
+            "periodic_histogram_mae": 1.1,
+            "empirical_histogram_mae": 1.05
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 1,
+            "train_end_s": 3066.435152246,
+            "test_end_s": 3076.435152246,
+            "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+            "periodic_count_error": 16,
+            "empirical_count_error": 4,
+            "count_error_change": -12,
+            "periodic_histogram_mae": 1.1,
+            "empirical_histogram_mae": 1.1
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 17,
+            "train_end_s": 3066.435152246,
+            "test_end_s": 3076.435152246,
+            "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+            "periodic_count_error": 16,
+            "empirical_count_error": 3,
+            "count_error_change": -13,
+            "periodic_histogram_mae": 1.1,
+            "empirical_histogram_mae": 1.35
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 20261110,
+            "train_end_s": 3066.435152246,
+            "test_end_s": 3076.435152246,
+            "training_hash": "ea429f26186e20ca4a58ceac7b47a7fc79de7eb935ed67e1307de2c35e3c3fd9",
+            "periodic_count_error": 14,
+            "empirical_count_error": 2,
+            "count_error_change": -12,
+            "periodic_histogram_mae": 1.2,
+            "empirical_histogram_mae": 0.6
+          }
+        ],
+        "physical_validation": false,
+        "improved": 9,
+        "tied": 0,
+        "degraded": 0,
+        "scope": "预先固定3个时间划分及3个种子的敏感性复测；窗口可能重叠，不是独立试验或置信区间"
+      },
+      "scenarios": {
+        "content": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 10.0,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "content",
+            "assume_standard_classic": true
+          },
+          "metrics": {
+            "arrivals": 326,
+            "completed": 326,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 1,
+            "wire_service_percent": 0.38562,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 326,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0,
+              "mean": 0.0
+            },
+            "response_ms": {
+              "count": 326,
+              "min": 0.115,
+              "median": 0.118,
+              "p95": 0.121,
+              "p99": 0.122,
+              "max": 0.123,
+              "mean": 0.1182883435582822
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        },
+        "structural_upper": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 10.0,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "structural_upper",
+            "assume_standard_classic": true
+          },
+          "metrics": {
+            "arrivals": 326,
+            "completed": 326,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 1,
+            "wire_service_percent": 0.4401,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 326,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.013086,
+              "mean": 4.014110429447853e-05
+            },
+            "response_ms": {
+              "count": 326,
+              "min": 0.135,
+              "median": 0.135,
+              "p95": 0.135,
+              "p99": 0.135,
+              "max": 0.148086,
+              "mean": 0.1350401411042945
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        }
+      },
+      "independent_reference": {
+        "verdict": "NOT_ELIGIBLE",
+        "difference_pp": null,
+        "reason": "No independent measurement supplied; template remains unfilled"
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:380f1d00ca149111305f890b:block0",
+      "channel": "ASC:1",
+      "records": 1185,
+      "content_budget": {
+        "revision": "record-constrained-v2-1",
+        "model_revision": "classical-content-crc15-1",
+        "window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:380f1d00ca149111305f890b:block0",
+          "channel": "ASC:1",
+          "start_s": 0,
+          "end_s": 151.817500001,
+          "start_ns": 0,
+          "end_ns": 151817500001,
+          "duration_s": 151.817500001,
+          "interval": "[start,end)",
+          "records": 1185,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "status": "NORMAL_FRAME_DIGITAL_MODEL",
+        "totals": {
+          "service_bits": 131416,
+          "structural_lower_bits": 118895,
+          "structural_upper_bits": 144175,
+          "stuff_bits": 12521
+        },
+        "unmodeled_records": 0,
+        "assumed_format_records": 0,
+        "bitrate": 1000000,
+        "recorded_service_percent": 0.08656182587589334,
+        "measured_bus_utilization": null,
+        "physical_validation": false,
+        "assumptions": [
+          "正常经典CAN数据帧；CRC15与动态填充按ID及数据计算",
+          "IFS计入一次；按记录时间归属窗口，不自动解释为SOF/EOF占用",
+          "不含错误、重传、过载帧和硬件处理；速率与全量采集需要另证"
+        ]
+      },
+      "held_out": {
+        "revision": "record-constrained-v2-1",
+        "status": "HELD_OUT_RECORDED_TRAFFIC_ONLY",
+        "seed": 20261110,
+        "train_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:380f1d00ca149111305f890b:block0",
+          "channel": "ASC:1",
+          "start_s": 0,
+          "end_s": 91.090500001,
+          "start_ns": 0,
+          "end_ns": 91090500001,
+          "duration_s": 91.090500001,
+          "interval": "[start,end)",
+          "records": 699,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "test_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:380f1d00ca149111305f890b:block0",
+          "channel": "ASC:1",
+          "start_s": 91.090500001,
+          "end_s": 101.090500001,
+          "start_ns": 91090500001,
+          "end_ns": 101090500001,
+          "duration_s": 10.0,
+          "interval": "[start,end)",
+          "records": 79,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "training_hash": "1a85d473474395b740e96ae136edcec3a10caecbf9c5213fb508065ebd6e52ab",
+        "fitted_parameters": {
+          "512": {
+            "training_records": 699,
+            "interval_ns": {
+              "count": 698,
+              "min": 0,
+              "median": 30300000.0,
+              "p95": 473000000.0,
+              "p99": 490900000.0,
+              "max": 497000000,
+              "mean": 130499426.93409742
+            }
+          }
+        },
+        "excluded_training_ids": [],
+        "unseen_test_ids": [],
+        "observed": {
+          "records": 79,
+          "streams": {
+            "512": {
+              "records": 79,
+              "hz": 7.9,
+              "interval_ms": {
+                "count": 78,
+                "min": 0.5,
+                "median": 93.69999999999999,
+                "p95": 321.56499999999994,
+                "p99": 331.98400000000004,
+                "max": 332.6,
+                "mean": 124.12051282051281
+              }
+            }
+          },
+          "histogram": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            3,
+            5,
+            4,
+            4,
+            4,
+            4,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3
+          ]
+        },
+        "models": {
+          "periodic_median": {
+            "metrics": {
+              "records": 330,
+              "streams": {
+                "512": {
+                  "records": 330,
+                  "hz": 33.0,
+                  "interval_ms": {
+                    "count": 329,
+                    "min": 30.3,
+                    "median": 30.3,
+                    "p95": 30.3,
+                    "p99": 30.3,
+                    "max": 30.3,
+                    "mean": 30.3
+                  }
+                }
+              },
+              "histogram": [
+                17,
+                16,
+                17,
+                16,
+                17,
+                16,
+                17,
+                16,
+                17,
+                16,
+                17,
+                16,
+                17,
+                16,
+                17,
+                16,
+                17,
+                16,
+                17,
+                16
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 512,
+                "actual_count": 79,
+                "predicted_count": 330,
+                "count_error": 251,
+                "count_error_pct": 317.72151898734177,
+                "median_error_ms": -63.39999999999999,
+                "p95_error_ms": -291.26499999999993,
+                "p99_error_ms": -301.684
+              }
+            ],
+            "count_absolute_error": 251,
+            "histogram_mae_frames": 12.55
+          },
+          "empirical_intervals": {
+            "metrics": {
+              "records": 63,
+              "streams": {
+                "512": {
+                  "records": 63,
+                  "hz": 6.3,
+                  "interval_ms": {
+                    "count": 62,
+                    "min": 1.0,
+                    "median": 63.0,
+                    "p95": 476.905,
+                    "p99": 492.096,
+                    "max": 496.0,
+                    "mean": 161.2274193548387
+                  }
+                }
+              },
+              "histogram": [
+                2,
+                4,
+                1,
+                2,
+                2,
+                1,
+                3,
+                1,
+                2,
+                12,
+                5,
+                2,
+                5,
+                2,
+                6,
+                2,
+                4,
+                1,
+                1,
+                5
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 512,
+                "actual_count": 79,
+                "predicted_count": 63,
+                "count_error": -16,
+                "count_error_pct": -20.253164556962027,
+                "median_error_ms": -30.69999999999999,
+                "p95_error_ms": 155.34000000000003,
+                "p99_error_ms": 160.11199999999997
+              }
+            ],
+            "count_absolute_error": 16,
+            "histogram_mae_frames": 2.0
+          }
+        },
+        "physical_validation": false,
+        "limitations": [
+          "前段建模、紧接其后的留出段检验；没有使用检验段拟合",
+          "经验模型仅独立重采样间隔，未保留跨ID相关性/工况转换；单种子结果不保证改善",
+          "接收时间仅作观测流到达场景，不是真实控制器释放时刻",
+          "采样CSV仅检验采样后的流量；不输出真实排队/单向延迟精度"
+        ]
+      },
+      "repeated_checks": {
+        "revision": "record-constrained-v2-1",
+        "checks": [
+          {
+            "train_fraction": 0.5,
+            "seed": 1,
+            "train_end_s": 75.90875,
+            "test_end_s": 85.90875,
+            "training_hash": "5d29494b751961a33dd2574d4e6faea6ded98c374e21065dc897d612f24b6b3e",
+            "periodic_count_error": 383,
+            "empirical_count_error": 13,
+            "count_error_change": -370,
+            "periodic_histogram_mae": 19.15,
+            "empirical_histogram_mae": 2.65
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 17,
+            "train_end_s": 75.90875,
+            "test_end_s": 85.90875,
+            "training_hash": "5d29494b751961a33dd2574d4e6faea6ded98c374e21065dc897d612f24b6b3e",
+            "periodic_count_error": 383,
+            "empirical_count_error": 19,
+            "count_error_change": -364,
+            "periodic_histogram_mae": 19.15,
+            "empirical_histogram_mae": 2.95
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 20261110,
+            "train_end_s": 75.90875,
+            "test_end_s": 85.90875,
+            "training_hash": "5d29494b751961a33dd2574d4e6faea6ded98c374e21065dc897d612f24b6b3e",
+            "periodic_count_error": 383,
+            "empirical_count_error": 15,
+            "count_error_change": -368,
+            "periodic_histogram_mae": 19.15,
+            "empirical_histogram_mae": 1.95
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 1,
+            "train_end_s": 91.090500001,
+            "test_end_s": 101.090500001,
+            "training_hash": "1a85d473474395b740e96ae136edcec3a10caecbf9c5213fb508065ebd6e52ab",
+            "periodic_count_error": 251,
+            "empirical_count_error": 1,
+            "count_error_change": -250,
+            "periodic_histogram_mae": 12.55,
+            "empirical_histogram_mae": 2.55
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 17,
+            "train_end_s": 91.090500001,
+            "test_end_s": 101.090500001,
+            "training_hash": "1a85d473474395b740e96ae136edcec3a10caecbf9c5213fb508065ebd6e52ab",
+            "periodic_count_error": 251,
+            "empirical_count_error": 1,
+            "count_error_change": -250,
+            "periodic_histogram_mae": 12.55,
+            "empirical_histogram_mae": 2.45
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 20261110,
+            "train_end_s": 91.090500001,
+            "test_end_s": 101.090500001,
+            "training_hash": "1a85d473474395b740e96ae136edcec3a10caecbf9c5213fb508065ebd6e52ab",
+            "periodic_count_error": 251,
+            "empirical_count_error": 16,
+            "count_error_change": -235,
+            "periodic_histogram_mae": 12.55,
+            "empirical_histogram_mae": 2.0
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 1,
+            "train_end_s": 106.272250001,
+            "test_end_s": 116.272250001,
+            "training_hash": "7dc25abae2c8d714448600083b9dffce01b6752b667652d32e52b6c8c88509bb",
+            "periodic_count_error": 223,
+            "empirical_count_error": 3,
+            "count_error_change": -220,
+            "periodic_histogram_mae": 11.15,
+            "empirical_histogram_mae": 2.15
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 17,
+            "train_end_s": 106.272250001,
+            "test_end_s": 116.272250001,
+            "training_hash": "7dc25abae2c8d714448600083b9dffce01b6752b667652d32e52b6c8c88509bb",
+            "periodic_count_error": 223,
+            "empirical_count_error": 14,
+            "count_error_change": -209,
+            "periodic_histogram_mae": 11.15,
+            "empirical_histogram_mae": 1.8
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 20261110,
+            "train_end_s": 106.272250001,
+            "test_end_s": 116.272250001,
+            "training_hash": "7dc25abae2c8d714448600083b9dffce01b6752b667652d32e52b6c8c88509bb",
+            "periodic_count_error": 223,
+            "empirical_count_error": 10,
+            "count_error_change": -213,
+            "periodic_histogram_mae": 11.15,
+            "empirical_histogram_mae": 2.2
+          }
+        ],
+        "physical_validation": false,
+        "improved": 9,
+        "tied": 0,
+        "degraded": 0,
+        "scope": "预先固定3个时间划分及3个种子的敏感性复测；窗口可能重叠，不是独立试验或置信区间"
+      },
+      "scenarios": {
+        "content": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 10.0,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "content",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 63,
+            "completed": 63,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 1,
+            "wire_service_percent": 0.06816,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 63,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0,
+              "mean": 0.0
+            },
+            "response_ms": {
+              "count": 63,
+              "min": 0.083,
+              "median": 0.104,
+              "p95": 0.126,
+              "p99": 0.126,
+              "max": 0.126,
+              "mean": 0.10819047619047618
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        },
+        "structural_upper": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 10.0,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "structural_upper",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 63,
+            "completed": 63,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 1,
+            "wire_service_percent": 0.07505,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 63,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0,
+              "mean": 0.0
+            },
+            "response_ms": {
+              "count": 63,
+              "min": 0.095,
+              "median": 0.115,
+              "p95": 0.135,
+              "p99": 0.135,
+              "max": 0.135,
+              "mean": 0.11912698412698414
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        }
+      },
+      "independent_reference": {
+        "verdict": "NOT_ELIGIBLE",
+        "difference_pp": null,
+        "reason": "No independent measurement supplied; template remains unfilled"
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:1",
+      "records": 7335,
+      "content_budget": {
+        "revision": "record-constrained-v2-1",
+        "model_revision": "classical-content-crc15-1",
+        "window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+          "channel": "ASC:1",
+          "start_s": 0,
+          "end_s": 3.919600001,
+          "start_ns": 600000,
+          "end_ns": 3920200001,
+          "duration_s": 3.919600001,
+          "interval": "[start,end)",
+          "records": 7335,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "status": "NORMAL_FRAME_DIGITAL_MODEL",
+        "totals": {
+          "service_bits": 870752,
+          "structural_lower_bits": 814185,
+          "structural_upper_bits": 990225,
+          "stuff_bits": 56567
+        },
+        "unmodeled_records": 0,
+        "assumed_format_records": 0,
+        "bitrate": 1000000,
+        "recorded_service_percent": 22.215328089035786,
+        "measured_bus_utilization": null,
+        "physical_validation": false,
+        "assumptions": [
+          "正常经典CAN数据帧；CRC15与动态填充按ID及数据计算",
+          "IFS计入一次；按记录时间归属窗口，不自动解释为SOF/EOF占用",
+          "不含错误、重传、过载帧和硬件处理；速率与全量采集需要另证"
+        ]
+      },
+      "held_out": {
+        "revision": "record-constrained-v2-1",
+        "status": "HELD_OUT_RECORDED_TRAFFIC_ONLY",
+        "seed": 20261110,
+        "train_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+          "channel": "ASC:1",
+          "start_s": 0,
+          "end_s": 2.351760001,
+          "start_ns": 600000,
+          "end_ns": 2352360001,
+          "duration_s": 2.351760001,
+          "interval": "[start,end)",
+          "records": 4415,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "test_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+          "channel": "ASC:1",
+          "start_s": 2.351760001,
+          "end_s": 3.919600001,
+          "start_ns": 2352360001,
+          "end_ns": 3920200001,
+          "duration_s": 1.56784,
+          "interval": "[start,end)",
+          "records": 2920,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "training_hash": "3cd8a61a0afbbefbd469897d927608411064201bdc4c7e598a7ec98d39dc743a",
+        "fitted_parameters": {
+          "50": {
+            "training_records": 401,
+            "interval_ns": {
+              "count": 400,
+              "min": 4100000,
+              "median": 5650000.0,
+              "p95": 7400000.0,
+              "p99": 8509999.99999999,
+              "max": 14100000,
+              "mean": 5865250.0
+            }
+          },
+          "151": {
+            "training_records": 2007,
+            "interval_ns": {
+              "count": 2006,
+              "min": 800000,
+              "median": 1000000.0,
+              "p95": 2200000.0,
+              "p99": 2900000.0,
+              "max": 10100000,
+              "mean": 1171884.3469591227
+            }
+          },
+          "152": {
+            "training_records": 2007,
+            "interval_ns": {
+              "count": 2006,
+              "min": 700000,
+              "median": 1000000.0,
+              "p95": 2200000.0,
+              "p99": 2900000.0,
+              "max": 10100000,
+              "mean": 1171934.1974077767
+            }
+          }
+        },
+        "excluded_training_ids": [],
+        "unseen_test_ids": [],
+        "observed": {
+          "records": 2920,
+          "streams": {
+            "151": {
+              "records": 1328,
+              "hz": 847.0252066537402,
+              "interval_ms": {
+                "count": 1327,
+                "min": 0.8,
+                "median": 1.0,
+                "p95": 2.2,
+                "p99": 3.0,
+                "max": 6.1,
+                "mean": 1.1814619442351169
+              }
+            },
+            "152": {
+              "records": 1327,
+              "hz": 846.387386468007,
+              "interval_ms": {
+                "count": 1326,
+                "min": 0.7,
+                "median": 1.0,
+                "p95": 2.2,
+                "p99": 3.0,
+                "max": 6.1,
+                "mean": 1.1815233785822021
+              }
+            },
+            "50": {
+              "records": 265,
+              "hz": 169.0223492193081,
+              "interval_ms": {
+                "count": 264,
+                "min": 3.6,
+                "median": 5.7,
+                "p95": 7.484999999999999,
+                "p99": 8.574,
+                "max": 10.6,
+                "mean": 5.906060606060606
+              }
+            }
+          },
+          "histogram": [
+            145,
+            135,
+            145,
+            139,
+            143,
+            146,
+            148,
+            146,
+            145,
+            156,
+            148,
+            160,
+            148,
+            145,
+            146,
+            140,
+            147,
+            134,
+            157,
+            147
+          ]
+        },
+        "models": {
+          "periodic_median": {
+            "metrics": {
+              "records": 3413,
+              "streams": {
+                "152": {
+                  "records": 1568,
+                  "hz": 1000.1020512297173,
+                  "interval_ms": {
+                    "count": 1567,
+                    "min": 1.0,
+                    "median": 1.0,
+                    "p95": 1.0,
+                    "p99": 1.0,
+                    "max": 1.0,
+                    "mean": 1.0
+                  }
+                },
+                "151": {
+                  "records": 1567,
+                  "hz": 999.4642310439841,
+                  "interval_ms": {
+                    "count": 1566,
+                    "min": 1.0,
+                    "median": 1.0,
+                    "p95": 1.0,
+                    "p99": 1.0,
+                    "max": 1.0,
+                    "mean": 1.0
+                  }
+                },
+                "50": {
+                  "records": 278,
+                  "hz": 177.31401163384018,
+                  "interval_ms": {
+                    "count": 277,
+                    "min": 5.65,
+                    "median": 5.65,
+                    "p95": 5.65,
+                    "p99": 5.65,
+                    "max": 5.65,
+                    "mean": 5.65
+                  }
+                }
+              },
+              "histogram": [
+                171,
+                170,
+                172,
+                170,
+                171,
+                170,
+                170,
+                172,
+                170,
+                170,
+                172,
+                170,
+                172,
+                169,
+                170,
+                172,
+                170,
+                171,
+                171,
+                170
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 50,
+                "actual_count": 265,
+                "predicted_count": 278,
+                "count_error": 13,
+                "count_error_pct": 4.90566037735849,
+                "median_error_ms": -0.04999999999999982,
+                "p95_error_ms": -1.834999999999999,
+                "p99_error_ms": -2.9239999999999995
+              },
+              {
+                "can_id": 151,
+                "actual_count": 1328,
+                "predicted_count": 1567,
+                "count_error": 239,
+                "count_error_pct": 17.996987951807228,
+                "median_error_ms": 0.0,
+                "p95_error_ms": -1.2000000000000002,
+                "p99_error_ms": -2.0
+              },
+              {
+                "can_id": 152,
+                "actual_count": 1327,
+                "predicted_count": 1568,
+                "count_error": 241,
+                "count_error_pct": 18.161266013564433,
+                "median_error_ms": 0.0,
+                "p95_error_ms": -1.2000000000000002,
+                "p99_error_ms": -2.0
+              }
+            ],
+            "count_absolute_error": 493,
+            "histogram_mae_frames": 24.65
+          },
+          "empirical_intervals": {
+            "metrics": {
+              "records": 2935,
+              "streams": {
+                "152": {
+                  "records": 1335,
+                  "hz": 851.4899479538728,
+                  "interval_ms": {
+                    "count": 1334,
+                    "min": 0.7,
+                    "median": 1.0,
+                    "p95": 2.2,
+                    "p99": 2.867000000000007,
+                    "max": 10.1,
+                    "mean": 1.1748125937031484
+                  }
+                },
+                "151": {
+                  "records": 1328,
+                  "hz": 847.0252066537402,
+                  "interval_ms": {
+                    "count": 1327,
+                    "min": 0.8,
+                    "median": 1.0,
+                    "p95": 2.3,
+                    "p99": 2.8,
+                    "max": 6.3,
+                    "mean": 1.1798040693293141
+                  }
+                },
+                "50": {
+                  "records": 272,
+                  "hz": 173.48709051944076,
+                  "interval_ms": {
+                    "count": 271,
+                    "min": 4.1,
+                    "median": 5.6,
+                    "p95": 7.05,
+                    "p99": 8.4,
+                    "max": 9.5,
+                    "mean": 5.7715867158671585
+                  }
+                }
+              },
+              "histogram": [
+                142,
+                132,
+                152,
+                146,
+                150,
+                144,
+                145,
+                147,
+                140,
+                146,
+                152,
+                151,
+                149,
+                151,
+                139,
+                148,
+                153,
+                149,
+                152,
+                147
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 50,
+                "actual_count": 265,
+                "predicted_count": 272,
+                "count_error": 7,
+                "count_error_pct": 2.641509433962264,
+                "median_error_ms": -0.10000000000000053,
+                "p95_error_ms": -0.4349999999999996,
+                "p99_error_ms": -0.1739999999999995
+              },
+              {
+                "can_id": 151,
+                "actual_count": 1328,
+                "predicted_count": 1328,
+                "count_error": 0,
+                "count_error_pct": 0.0,
+                "median_error_ms": 0.0,
+                "p95_error_ms": 0.09999999999999964,
+                "p99_error_ms": -0.20000000000000018
+              },
+              {
+                "can_id": 152,
+                "actual_count": 1327,
+                "predicted_count": 1335,
+                "count_error": 8,
+                "count_error_pct": 0.6028636021100227,
+                "median_error_ms": 0.0,
+                "p95_error_ms": 0.0,
+                "p99_error_ms": -0.1329999999999929
+              }
+            ],
+            "count_absolute_error": 15,
+            "histogram_mae_frames": 5.45
+          }
+        },
+        "physical_validation": false,
+        "limitations": [
+          "前段建模、紧接其后的留出段检验；没有使用检验段拟合",
+          "经验模型仅独立重采样间隔，未保留跨ID相关性/工况转换；单种子结果不保证改善",
+          "接收时间仅作观测流到达场景，不是真实控制器释放时刻",
+          "采样CSV仅检验采样后的流量；不输出真实排队/单向延迟精度"
+        ]
+      },
+      "repeated_checks": {
+        "revision": "record-constrained-v2-1",
+        "checks": [
+          {
+            "train_fraction": 0.5,
+            "seed": 1,
+            "train_end_s": 1.9598,
+            "test_end_s": 3.919600001,
+            "training_hash": "899e73ba341f0583a466cd9668debf705ab60dbaf94e884578fcd3dd70cd9508",
+            "periodic_count_error": 610,
+            "empirical_count_error": 16,
+            "count_error_change": -594,
+            "periodic_histogram_mae": 30.5,
+            "empirical_histogram_mae": 6.7
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 17,
+            "train_end_s": 1.9598,
+            "test_end_s": 3.919600001,
+            "training_hash": "899e73ba341f0583a466cd9668debf705ab60dbaf94e884578fcd3dd70cd9508",
+            "periodic_count_error": 608,
+            "empirical_count_error": 5,
+            "count_error_change": -603,
+            "periodic_histogram_mae": 30.4,
+            "empirical_histogram_mae": 7.15
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 20261110,
+            "train_end_s": 1.9598,
+            "test_end_s": 3.919600001,
+            "training_hash": "899e73ba341f0583a466cd9668debf705ab60dbaf94e884578fcd3dd70cd9508",
+            "periodic_count_error": 610,
+            "empirical_count_error": 30,
+            "count_error_change": -580,
+            "periodic_histogram_mae": 30.5,
+            "empirical_histogram_mae": 7.3
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 1,
+            "train_end_s": 2.351760001,
+            "test_end_s": 3.919600001,
+            "training_hash": "3cd8a61a0afbbefbd469897d927608411064201bdc4c7e598a7ec98d39dc743a",
+            "periodic_count_error": 493,
+            "empirical_count_error": 42,
+            "count_error_change": -451,
+            "periodic_histogram_mae": 24.65,
+            "empirical_histogram_mae": 6.8
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 17,
+            "train_end_s": 2.351760001,
+            "test_end_s": 3.919600001,
+            "training_hash": "3cd8a61a0afbbefbd469897d927608411064201bdc4c7e598a7ec98d39dc743a",
+            "periodic_count_error": 493,
+            "empirical_count_error": 26,
+            "count_error_change": -467,
+            "periodic_histogram_mae": 24.65,
+            "empirical_histogram_mae": 6.1
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 20261110,
+            "train_end_s": 2.351760001,
+            "test_end_s": 3.919600001,
+            "training_hash": "3cd8a61a0afbbefbd469897d927608411064201bdc4c7e598a7ec98d39dc743a",
+            "periodic_count_error": 493,
+            "empirical_count_error": 15,
+            "count_error_change": -478,
+            "periodic_histogram_mae": 24.65,
+            "empirical_histogram_mae": 5.45
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 1,
+            "train_end_s": 2.743720001,
+            "test_end_s": 3.919600001,
+            "training_hash": "9962f3c0b104d05ad17c94b8ea0199fbdc5b3128879d7f7caca087c5f545838a",
+            "periodic_count_error": 346,
+            "empirical_count_error": 32,
+            "count_error_change": -314,
+            "periodic_histogram_mae": 17.3,
+            "empirical_histogram_mae": 5.1
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 17,
+            "train_end_s": 2.743720001,
+            "test_end_s": 3.919600001,
+            "training_hash": "9962f3c0b104d05ad17c94b8ea0199fbdc5b3128879d7f7caca087c5f545838a",
+            "periodic_count_error": 345,
+            "empirical_count_error": 19,
+            "count_error_change": -326,
+            "periodic_histogram_mae": 17.25,
+            "empirical_histogram_mae": 6.25
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 20261110,
+            "train_end_s": 2.743720001,
+            "test_end_s": 3.919600001,
+            "training_hash": "9962f3c0b104d05ad17c94b8ea0199fbdc5b3128879d7f7caca087c5f545838a",
+            "periodic_count_error": 345,
+            "empirical_count_error": 26,
+            "count_error_change": -319,
+            "periodic_histogram_mae": 17.25,
+            "empirical_histogram_mae": 4.9
+          }
+        ],
+        "physical_validation": false,
+        "improved": 9,
+        "tied": 0,
+        "degraded": 0,
+        "scope": "预先固定3个时间划分及3个种子的敏感性复测；窗口可能重叠，不是独立试验或置信区间"
+      },
+      "scenarios": {
+        "content": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 1.56784,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "content",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 2935,
+            "completed": 2935,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 2,
+            "wire_service_percent": 22.16227421165425,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 2935,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.10248,
+              "p99": 0.1143841599999985,
+              "max": 0.22648,
+              "mean": 0.007621247018739352
+            },
+            "response_ms": {
+              "count": 2935,
+              "min": 0.115,
+              "median": 0.119,
+              "p95": 0.21948,
+              "p99": 0.23376415999999953,
+              "max": 0.34248,
+              "mean": 0.12600932197614992
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        },
+        "structural_upper": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 1.56784,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "structural_upper",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 2935,
+            "completed": 2935,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 2,
+            "wire_service_percent": 25.272030309215225,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 2935,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.12048,
+              "p99": 0.1293841599999985,
+              "max": 0.25548,
+              "mean": 0.010106085178875639
+            },
+            "response_ms": {
+              "count": 2935,
+              "min": 0.135,
+              "median": 0.135,
+              "p95": 0.25548,
+              "p99": 0.2643841599999985,
+              "max": 0.39048,
+              "mean": 0.14510608517887566
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        }
+      },
+      "independent_reference": {
+        "verdict": "NOT_ELIGIBLE",
+        "difference_pp": null,
+        "reason": "No independent measurement supplied; template remains unfilled"
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+      "channel": "ASC:2",
+      "records": 2665,
+      "content_budget": {
+        "revision": "record-constrained-v2-1",
+        "model_revision": "classical-content-crc15-1",
+        "window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+          "channel": "ASC:2",
+          "start_s": 0,
+          "end_s": 3.918400001,
+          "start_ns": 0,
+          "end_ns": 3918400001,
+          "duration_s": 3.918400001,
+          "interval": "[start,end)",
+          "records": 2665,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "status": "NORMAL_FRAME_DIGITAL_MODEL",
+        "totals": {
+          "service_bits": 294363,
+          "structural_lower_bits": 274487,
+          "structural_upper_bits": 333115,
+          "stuff_bits": 19876
+        },
+        "unmodeled_records": 0,
+        "assumed_format_records": 0,
+        "bitrate": 1000000,
+        "recorded_service_percent": 7.512326457862309,
+        "measured_bus_utilization": null,
+        "physical_validation": false,
+        "assumptions": [
+          "正常经典CAN数据帧；CRC15与动态填充按ID及数据计算",
+          "IFS计入一次；按记录时间归属窗口，不自动解释为SOF/EOF占用",
+          "不含错误、重传、过载帧和硬件处理；速率与全量采集需要另证"
+        ]
+      },
+      "held_out": {
+        "revision": "record-constrained-v2-1",
+        "status": "HELD_OUT_RECORDED_TRAFFIC_ONLY",
+        "seed": 20261110,
+        "train_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+          "channel": "ASC:2",
+          "start_s": 0,
+          "end_s": 2.351040001,
+          "start_ns": 0,
+          "end_ns": 2351040001,
+          "duration_s": 2.351040001,
+          "interval": "[start,end)",
+          "records": 1601,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "test_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+          "channel": "ASC:2",
+          "start_s": 2.351040001,
+          "end_s": 3.918400001,
+          "start_ns": 2351040001,
+          "end_ns": 3918400001,
+          "duration_s": 1.56736,
+          "interval": "[start,end)",
+          "records": 1064,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "training_hash": "ba10a5e202df0a439e7fd656e0dbf888f839c4c85d65d7b294f218b774ad8ca4",
+        "fitted_parameters": {
+          "0": {
+            "training_records": 801,
+            "interval_ns": {
+              "count": 800,
+              "min": 0,
+              "median": 4400000.0,
+              "p95": 6604999.999999995,
+              "p99": 8300999.999999999,
+              "max": 12800000,
+              "mean": 2933125.0
+            }
+          },
+          "1": {
+            "training_records": 400,
+            "interval_ns": {
+              "count": 399,
+              "min": 2100000,
+              "median": 5600000.0,
+              "p95": 7909999.999999996,
+              "p99": 9900000.0,
+              "max": 13100000,
+              "mean": 5868671.679197995
+            }
+          },
+          "3": {
+            "training_records": 400,
+            "interval_ns": {
+              "count": 399,
+              "min": 2100000,
+              "median": 5600000.0,
+              "p95": 7719999.9999999935,
+              "p99": 9901999.999999998,
+              "max": 13100000,
+              "mean": 5868421.052631579
+            }
+          }
+        },
+        "excluded_training_ids": [],
+        "unseen_test_ids": [],
+        "observed": {
+          "records": 1064,
+          "streams": {
+            "1": {
+              "records": 266,
+              "hz": 169.71212739893835,
+              "interval_ms": {
+                "count": 265,
+                "min": 2.1,
+                "median": 5.6,
+                "p95": 8.179999999999998,
+                "p99": 9.15200000000001,
+                "max": 10.1,
+                "mean": 5.906037735849056
+              }
+            },
+            "3": {
+              "records": 266,
+              "hz": 169.71212739893835,
+              "interval_ms": {
+                "count": 265,
+                "min": 2.1,
+                "median": 5.6,
+                "p95": 8.2,
+                "p99": 9.088000000000012,
+                "max": 10.1,
+                "mean": 5.913207547169812
+              }
+            },
+            "0": {
+              "records": 532,
+              "hz": 339.4242547978767,
+              "interval_ms": {
+                "count": 531,
+                "min": 0.0,
+                "median": 2.3,
+                "p95": 7.2,
+                "p99": 8.44000000000001,
+                "max": 13.3,
+                "mean": 2.9474576271186437
+              }
+            }
+          },
+          "histogram": [
+            56,
+            48,
+            52,
+            52,
+            52,
+            52,
+            52,
+            56,
+            52,
+            56,
+            52,
+            60,
+            52,
+            52,
+            56,
+            52,
+            48,
+            52,
+            56,
+            56
+          ]
+        },
+        "models": {
+          "periodic_median": {
+            "metrics": {
+              "records": 916,
+              "streams": {
+                "0": {
+                  "records": 356,
+                  "hz": 227.13352388730095,
+                  "interval_ms": {
+                    "count": 355,
+                    "min": 4.4,
+                    "median": 4.4,
+                    "p95": 4.4,
+                    "p99": 4.4,
+                    "max": 4.4,
+                    "mean": 4.4
+                  }
+                },
+                "3": {
+                  "records": 280,
+                  "hz": 178.6443446304614,
+                  "interval_ms": {
+                    "count": 279,
+                    "min": 5.6,
+                    "median": 5.6,
+                    "p95": 5.6,
+                    "p99": 5.6,
+                    "max": 5.6,
+                    "mean": 5.6
+                  }
+                },
+                "1": {
+                  "records": 280,
+                  "hz": 178.6443446304614,
+                  "interval_ms": {
+                    "count": 279,
+                    "min": 5.6,
+                    "median": 5.6,
+                    "p95": 5.6,
+                    "p99": 5.6,
+                    "max": 5.6,
+                    "mean": 5.6
+                  }
+                }
+              },
+              "histogram": [
+                46,
+                46,
+                46,
+                45,
+                46,
+                46,
+                46,
+                46,
+                45,
+                46,
+                46,
+                46,
+                46,
+                46,
+                45,
+                46,
+                46,
+                46,
+                46,
+                45
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 0,
+                "actual_count": 532,
+                "predicted_count": 356,
+                "count_error": -176,
+                "count_error_pct": -33.08270676691729,
+                "median_error_ms": 2.1000000000000005,
+                "p95_error_ms": -2.8,
+                "p99_error_ms": -4.04000000000001
+              },
+              {
+                "can_id": 1,
+                "actual_count": 266,
+                "predicted_count": 280,
+                "count_error": 14,
+                "count_error_pct": 5.2631578947368425,
+                "median_error_ms": 0.0,
+                "p95_error_ms": -2.5799999999999983,
+                "p99_error_ms": -3.5520000000000103
+              },
+              {
+                "can_id": 3,
+                "actual_count": 266,
+                "predicted_count": 280,
+                "count_error": 14,
+                "count_error_pct": 5.2631578947368425,
+                "median_error_ms": 0.0,
+                "p95_error_ms": -2.5999999999999996,
+                "p99_error_ms": -3.488000000000012
+              }
+            ],
+            "count_absolute_error": 204,
+            "histogram_mae_frames": 7.4
+          },
+          "empirical_intervals": {
+            "metrics": {
+              "records": 1108,
+              "streams": {
+                "3": {
+                  "records": 263,
+                  "hz": 167.79808084932625,
+                  "interval_ms": {
+                    "count": 262,
+                    "min": 2.1,
+                    "median": 5.6,
+                    "p95": 8.29,
+                    "p99": 9.7,
+                    "max": 10.0,
+                    "mean": 5.964885496183206
+                  }
+                },
+                "0": {
+                  "records": 580,
+                  "hz": 370.04899959167005,
+                  "interval_ms": {
+                    "count": 579,
+                    "min": 0.0,
+                    "median": 0.2,
+                    "p95": 6.5,
+                    "p99": 8.644000000000005,
+                    "max": 12.8,
+                    "mean": 2.6967184801381694
+                  }
+                },
+                "1": {
+                  "records": 265,
+                  "hz": 169.07411188240098,
+                  "interval_ms": {
+                    "count": 264,
+                    "min": 4.9,
+                    "median": 5.7,
+                    "p95": 7.5,
+                    "p99": 9.270000000000005,
+                    "max": 13.1,
+                    "mean": 5.920075757575758
+                  }
+                }
+              },
+              "histogram": [
+                45,
+                53,
+                63,
+                50,
+                66,
+                60,
+                54,
+                57,
+                50,
+                43,
+                49,
+                52,
+                59,
+                59,
+                55,
+                65,
+                56,
+                61,
+                57,
+                54
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 0,
+                "actual_count": 532,
+                "predicted_count": 580,
+                "count_error": 48,
+                "count_error_pct": 9.022556390977444,
+                "median_error_ms": -2.0999999999999996,
+                "p95_error_ms": -0.7000000000000002,
+                "p99_error_ms": 0.2039999999999953
+              },
+              {
+                "can_id": 1,
+                "actual_count": 266,
+                "predicted_count": 265,
+                "count_error": -1,
+                "count_error_pct": -0.37593984962406013,
+                "median_error_ms": 0.10000000000000053,
+                "p95_error_ms": -0.6799999999999979,
+                "p99_error_ms": 0.117999999999995
+              },
+              {
+                "can_id": 3,
+                "actual_count": 266,
+                "predicted_count": 263,
+                "count_error": -3,
+                "count_error_pct": -1.1278195488721805,
+                "median_error_ms": 0.0,
+                "p95_error_ms": 0.08999999999999986,
+                "p99_error_ms": 0.6119999999999877
+              }
+            ],
+            "count_absolute_error": 52,
+            "histogram_mae_frames": 6.4
+          }
+        },
+        "physical_validation": false,
+        "limitations": [
+          "前段建模、紧接其后的留出段检验；没有使用检验段拟合",
+          "经验模型仅独立重采样间隔，未保留跨ID相关性/工况转换；单种子结果不保证改善",
+          "接收时间仅作观测流到达场景，不是真实控制器释放时刻",
+          "采样CSV仅检验采样后的流量；不输出真实排队/单向延迟精度"
+        ]
+      },
+      "repeated_checks": {
+        "revision": "record-constrained-v2-1",
+        "checks": [
+          {
+            "train_fraction": 0.5,
+            "seed": 1,
+            "train_end_s": 1.9592,
+            "test_end_s": 3.918400001,
+            "training_hash": "4c6bdd5bb424b939f6a682af3e1707f6a96b49a5cd11af0ef50f9d05082043ac",
+            "periodic_count_error": 163,
+            "empirical_count_error": 14,
+            "count_error_change": -149,
+            "periodic_histogram_mae": 4.55,
+            "empirical_histogram_mae": 5.8
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 17,
+            "train_end_s": 1.9592,
+            "test_end_s": 3.918400001,
+            "training_hash": "4c6bdd5bb424b939f6a682af3e1707f6a96b49a5cd11af0ef50f9d05082043ac",
+            "periodic_count_error": 163,
+            "empirical_count_error": 44,
+            "count_error_change": -119,
+            "periodic_histogram_mae": 4.75,
+            "empirical_histogram_mae": 5.8
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 20261110,
+            "train_end_s": 1.9592,
+            "test_end_s": 3.918400001,
+            "training_hash": "4c6bdd5bb424b939f6a682af3e1707f6a96b49a5cd11af0ef50f9d05082043ac",
+            "periodic_count_error": 162,
+            "empirical_count_error": 75,
+            "count_error_change": -87,
+            "periodic_histogram_mae": 4.7,
+            "empirical_histogram_mae": 4.75
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 1,
+            "train_end_s": 2.351040001,
+            "test_end_s": 3.918400001,
+            "training_hash": "ba10a5e202df0a439e7fd656e0dbf888f839c4c85d65d7b294f218b774ad8ca4",
+            "periodic_count_error": 203,
+            "empirical_count_error": 12,
+            "count_error_change": -191,
+            "periodic_histogram_mae": 7.35,
+            "empirical_histogram_mae": 5.4
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 17,
+            "train_end_s": 2.351040001,
+            "test_end_s": 3.918400001,
+            "training_hash": "ba10a5e202df0a439e7fd656e0dbf888f839c4c85d65d7b294f218b774ad8ca4",
+            "periodic_count_error": 204,
+            "empirical_count_error": 7,
+            "count_error_change": -197,
+            "periodic_histogram_mae": 7.4,
+            "empirical_histogram_mae": 4.55
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 20261110,
+            "train_end_s": 2.351040001,
+            "test_end_s": 3.918400001,
+            "training_hash": "ba10a5e202df0a439e7fd656e0dbf888f839c4c85d65d7b294f218b774ad8ca4",
+            "periodic_count_error": 204,
+            "empirical_count_error": 52,
+            "count_error_change": -152,
+            "periodic_histogram_mae": 7.4,
+            "empirical_histogram_mae": 6.4
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 1,
+            "train_end_s": 2.742880001,
+            "test_end_s": 3.918400001,
+            "training_hash": "014866b94117a1bbf643a740c49fbfd0031296ad82e140cd6d81eb029972893d",
+            "periodic_count_error": 152,
+            "empirical_count_error": 19,
+            "count_error_change": -133,
+            "periodic_histogram_mae": 5.8,
+            "empirical_histogram_mae": 4.25
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 17,
+            "train_end_s": 2.742880001,
+            "test_end_s": 3.918400001,
+            "training_hash": "014866b94117a1bbf643a740c49fbfd0031296ad82e140cd6d81eb029972893d",
+            "periodic_count_error": 152,
+            "empirical_count_error": 38,
+            "count_error_change": -114,
+            "periodic_histogram_mae": 5.9,
+            "empirical_histogram_mae": 5.2
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 20261110,
+            "train_end_s": 2.742880001,
+            "test_end_s": 3.918400001,
+            "training_hash": "014866b94117a1bbf643a740c49fbfd0031296ad82e140cd6d81eb029972893d",
+            "periodic_count_error": 153,
+            "empirical_count_error": 20,
+            "count_error_change": -133,
+            "periodic_histogram_mae": 5.85,
+            "empirical_histogram_mae": 3.9
+          }
+        ],
+        "physical_validation": false,
+        "improved": 9,
+        "tied": 0,
+        "degraded": 0,
+        "scope": "预先固定3个时间划分及3个种子的敏感性复测；窗口可能重叠，不是独立试验或置信区间"
+      },
+      "scenarios": {
+        "content": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 1.56736,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "content",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 1108,
+            "completed": 1108,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 2,
+            "wire_service_percent": 7.773453450387914,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 1108,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.008004,
+              "p99": 0.108004,
+              "max": 0.242374,
+              "mean": 0.00415368953068592
+            },
+            "response_ms": {
+              "count": 1108,
+              "min": 0.099,
+              "median": 0.113504,
+              "p95": 0.12064999999999985,
+              "p99": 0.209004,
+              "max": 0.361374,
+              "mean": 0.1141157833935018
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        },
+        "structural_upper": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 1.56736,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "structural_upper",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 1108,
+            "completed": 1108,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 2,
+            "wire_service_percent": 8.803338097182523,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 1108,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.06024569999999995,
+              "p99": 0.1374437200000005,
+              "max": 0.282374,
+              "mean": 0.0116606678700361
+            },
+            "response_ms": {
+              "count": 1108,
+              "min": 0.115,
+              "median": 0.135,
+              "p95": 0.187374,
+              "p99": 0.25244372000000054,
+              "max": 0.417374,
+              "mean": 0.13619135379061373
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        }
+      },
+      "independent_reference": {
+        "verdict": "NOT_ELIGIBLE",
+        "difference_pp": null,
+        "reason": "No independent measurement supplied; template remains unfilled"
+      }
+    },
+    {
+      "dataset_id": "653c23317e5fdf712edc9288",
+      "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+      "channel": "ASC:1",
+      "records": 1876,
+      "content_budget": {
+        "revision": "record-constrained-v2-1",
+        "model_revision": "classical-content-crc15-1",
+        "window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+          "channel": "ASC:1",
+          "start_s": 0,
+          "end_s": 238.721600001,
+          "start_ns": 0,
+          "end_ns": 238721600001,
+          "duration_s": 238.721600001,
+          "interval": "[start,end)",
+          "records": 1876,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "status": "NORMAL_FRAME_DIGITAL_MODEL",
+        "totals": {
+          "service_bits": 208071,
+          "structural_lower_bits": 188204,
+          "structural_upper_bits": 228220,
+          "stuff_bits": 19867
+        },
+        "unmodeled_records": 0,
+        "assumed_format_records": 0,
+        "bitrate": 1000000,
+        "recorded_service_percent": 0.08716052506313983,
+        "measured_bus_utilization": null,
+        "physical_validation": false,
+        "assumptions": [
+          "正常经典CAN数据帧；CRC15与动态填充按ID及数据计算",
+          "IFS计入一次；按记录时间归属窗口，不自动解释为SOF/EOF占用",
+          "不含错误、重传、过载帧和硬件处理；速率与全量采集需要另证"
+        ]
+      },
+      "held_out": {
+        "revision": "record-constrained-v2-1",
+        "status": "HELD_OUT_RECORDED_TRAFFIC_ONLY",
+        "seed": 20261110,
+        "train_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+          "channel": "ASC:1",
+          "start_s": 0,
+          "end_s": 143.232960001,
+          "start_ns": 0,
+          "end_ns": 143232960001,
+          "duration_s": 143.232960001,
+          "interval": "[start,end)",
+          "records": 1110,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "test_window": {
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+          "channel": "ASC:1",
+          "start_s": 143.232960001,
+          "end_s": 153.232960001,
+          "start_ns": 143232960001,
+          "end_ns": 153232960001,
+          "duration_s": 10.0,
+          "interval": "[start,end)",
+          "records": 80,
+          "unsupported_source_events": 0,
+          "coverage": "RECORDED_FRAMES_ONLY"
+        },
+        "training_hash": "09eb643cbbff642a3559d7f6bfbae05b5c23fcdbcd4243f8f339f3726de25f55",
+        "fitted_parameters": {
+          "512": {
+            "training_records": 1110,
+            "interval_ns": {
+              "count": 1109,
+              "min": 0,
+              "median": 28100000.0,
+              "p95": 448000000.0,
+              "p99": 489932000.0000002,
+              "max": 498000000,
+              "mean": 128803967.5383228
+            }
+          }
+        },
+        "excluded_training_ids": [],
+        "unseen_test_ids": [],
+        "observed": {
+          "records": 80,
+          "streams": {
+            "512": {
+              "records": 80,
+              "hz": 8.0,
+              "interval_ms": {
+                "count": 79,
+                "min": 1.7,
+                "median": 14.5,
+                "p95": 469.32,
+                "p99": 478.248,
+                "max": 480.9,
+                "mean": 120.77848101265823
+              }
+            }
+          },
+          "histogram": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "models": {
+          "periodic_median": {
+            "metrics": {
+              "records": 356,
+              "streams": {
+                "512": {
+                  "records": 356,
+                  "hz": 35.6,
+                  "interval_ms": {
+                    "count": 355,
+                    "min": 28.1,
+                    "median": 28.1,
+                    "p95": 28.1,
+                    "p99": 28.1,
+                    "max": 28.1,
+                    "mean": 28.1
+                  }
+                }
+              },
+              "histogram": [
+                18,
+                18,
+                18,
+                17,
+                18,
+                18,
+                18,
+                18,
+                17,
+                18,
+                18,
+                18,
+                18,
+                17,
+                18,
+                18,
+                18,
+                17,
+                18,
+                18
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 512,
+                "actual_count": 80,
+                "predicted_count": 356,
+                "count_error": 276,
+                "count_error_pct": 345.0,
+                "median_error_ms": 13.600000000000001,
+                "p95_error_ms": -441.21999999999997,
+                "p99_error_ms": -450.14799999999997
+              }
+            ],
+            "count_absolute_error": 276,
+            "histogram_mae_frames": 13.8
+          },
+          "empirical_intervals": {
+            "metrics": {
+              "records": 81,
+              "streams": {
+                "512": {
+                  "records": 81,
+                  "hz": 8.1,
+                  "interval_ms": {
+                    "count": 80,
+                    "min": 0.7,
+                    "median": 15.4,
+                    "p95": 444.34999999999997,
+                    "p99": 474.90099999999984,
+                    "max": 497.1,
+                    "mean": 121.46
+                  }
+                }
+              },
+              "histogram": [
+                9,
+                4,
+                2,
+                2,
+                1,
+                2,
+                2,
+                3,
+                4,
+                6,
+                3,
+                1,
+                4,
+                7,
+                4,
+                2,
+                1,
+                8,
+                15,
+                1
+              ]
+            },
+            "comparison": [
+              {
+                "can_id": 512,
+                "actual_count": 80,
+                "predicted_count": 81,
+                "count_error": 1,
+                "count_error_pct": 1.25,
+                "median_error_ms": 0.9000000000000004,
+                "p95_error_ms": -24.970000000000027,
+                "p99_error_ms": -3.3470000000001505
+              }
+            ],
+            "count_absolute_error": 1,
+            "histogram_mae_frames": 2.45
+          }
+        },
+        "physical_validation": false,
+        "limitations": [
+          "前段建模、紧接其后的留出段检验；没有使用检验段拟合",
+          "经验模型仅独立重采样间隔，未保留跨ID相关性/工况转换；单种子结果不保证改善",
+          "接收时间仅作观测流到达场景，不是真实控制器释放时刻",
+          "采样CSV仅检验采样后的流量；不输出真实排队/单向延迟精度"
+        ]
+      },
+      "repeated_checks": {
+        "revision": "record-constrained-v2-1",
+        "checks": [
+          {
+            "train_fraction": 0.5,
+            "seed": 1,
+            "train_end_s": 119.3608,
+            "test_end_s": 129.3608,
+            "training_hash": "87e23e89af626709bf7f903235ad03917f831da9af22520d1b24de21c5712983",
+            "periodic_count_error": 133,
+            "empirical_count_error": 3,
+            "count_error_change": -130,
+            "periodic_histogram_mae": 6.65,
+            "empirical_histogram_mae": 1.95
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 17,
+            "train_end_s": 119.3608,
+            "test_end_s": 129.3608,
+            "training_hash": "87e23e89af626709bf7f903235ad03917f831da9af22520d1b24de21c5712983",
+            "periodic_count_error": 133,
+            "empirical_count_error": 10,
+            "count_error_change": -123,
+            "periodic_histogram_mae": 6.65,
+            "empirical_histogram_mae": 2.1
+          },
+          {
+            "train_fraction": 0.5,
+            "seed": 20261110,
+            "train_end_s": 119.3608,
+            "test_end_s": 129.3608,
+            "training_hash": "87e23e89af626709bf7f903235ad03917f831da9af22520d1b24de21c5712983",
+            "periodic_count_error": 133,
+            "empirical_count_error": 7,
+            "count_error_change": -126,
+            "periodic_histogram_mae": 6.65,
+            "empirical_histogram_mae": 2.25
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 1,
+            "train_end_s": 143.232960001,
+            "test_end_s": 153.232960001,
+            "training_hash": "09eb643cbbff642a3559d7f6bfbae05b5c23fcdbcd4243f8f339f3726de25f55",
+            "periodic_count_error": 276,
+            "empirical_count_error": 5,
+            "count_error_change": -271,
+            "periodic_histogram_mae": 13.8,
+            "empirical_histogram_mae": 1.85
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 17,
+            "train_end_s": 143.232960001,
+            "test_end_s": 153.232960001,
+            "training_hash": "09eb643cbbff642a3559d7f6bfbae05b5c23fcdbcd4243f8f339f3726de25f55",
+            "periodic_count_error": 276,
+            "empirical_count_error": 3,
+            "count_error_change": -273,
+            "periodic_histogram_mae": 13.8,
+            "empirical_histogram_mae": 1.85
+          },
+          {
+            "train_fraction": 0.6,
+            "seed": 20261110,
+            "train_end_s": 143.232960001,
+            "test_end_s": 153.232960001,
+            "training_hash": "09eb643cbbff642a3559d7f6bfbae05b5c23fcdbcd4243f8f339f3726de25f55",
+            "periodic_count_error": 276,
+            "empirical_count_error": 1,
+            "count_error_change": -275,
+            "periodic_histogram_mae": 13.8,
+            "empirical_histogram_mae": 2.45
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 1,
+            "train_end_s": 167.105120001,
+            "test_end_s": 177.105120001,
+            "training_hash": "1e20b79c3ad1295d5e557570da0a23c2e01ca2a89290a4618579632e7fe786fe",
+            "periodic_count_error": 371,
+            "empirical_count_error": 18,
+            "count_error_change": -353,
+            "periodic_histogram_mae": 18.55,
+            "empirical_histogram_mae": 2.5
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 17,
+            "train_end_s": 167.105120001,
+            "test_end_s": 177.105120001,
+            "training_hash": "1e20b79c3ad1295d5e557570da0a23c2e01ca2a89290a4618579632e7fe786fe",
+            "periodic_count_error": 370,
+            "empirical_count_error": 2,
+            "count_error_change": -368,
+            "periodic_histogram_mae": 18.5,
+            "empirical_histogram_mae": 1.5
+          },
+          {
+            "train_fraction": 0.7,
+            "seed": 20261110,
+            "train_end_s": 167.105120001,
+            "test_end_s": 177.105120001,
+            "training_hash": "1e20b79c3ad1295d5e557570da0a23c2e01ca2a89290a4618579632e7fe786fe",
+            "periodic_count_error": 371,
+            "empirical_count_error": 11,
+            "count_error_change": -360,
+            "periodic_histogram_mae": 18.55,
+            "empirical_histogram_mae": 1.85
+          }
+        ],
+        "physical_validation": false,
+        "improved": 9,
+        "tied": 0,
+        "degraded": 0,
+        "scope": "预先固定3个时间划分及3个种子的敏感性复测；窗口可能重叠，不是独立试验或置信区间"
+      },
+      "scenarios": {
+        "content": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 10.0,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "content",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 81,
+            "completed": 81,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 1,
+            "wire_service_percent": 0.08809,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 81,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0,
+              "mean": 0.0
+            },
+            "response_ms": {
+              "count": 81,
+              "min": 0.083,
+              "median": 0.105,
+              "p95": 0.126,
+              "p99": 0.126,
+              "max": 0.126,
+              "mean": 0.10875308641975308
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        },
+        "structural_upper": {
+          "status": "ASSUMED_SINGLE_QUEUE_SCENARIO",
+          "duration_s": 10.0,
+          "bitrate": 1000000,
+          "options": {
+            "capacity": 64,
+            "policy": "priority",
+            "extra_service_us": 0,
+            "length_model": "structural_upper",
+            "assume_standard_classic": false
+          },
+          "metrics": {
+            "arrivals": 81,
+            "completed": 81,
+            "queue_full": 0,
+            "pending": 0,
+            "queue_high_water": 1,
+            "wire_service_percent": 0.09695,
+            "extra_service_percent": 0.0,
+            "queue_wait_ms": {
+              "count": 81,
+              "min": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0,
+              "mean": 0.0
+            },
+            "response_ms": {
+              "count": 81,
+              "min": 0.095,
+              "median": 0.115,
+              "p95": 0.135,
+              "p99": 0.135,
+              "max": 0.135,
+              "mean": 0.11969135802469136
+            }
+          },
+          "physical_validation": false,
+          "assumptions": [
+            "单个聚合等待队列，非抢占发送，容量不含正在发送帧",
+            "同刻到达先入队后仲裁；溢出丢弃新到帧；仿真末端不清空积压",
+            "额外服务时间是用户假设的服务器占用，不是已测MCU时延",
+            "未建模真实节点/邮箱/电气错误/重传；响应时间不是实测单向延迟"
+          ]
+        }
+      },
+      "independent_reference": {
+        "verdict": "NOT_ELIGIBLE",
+        "difference_pp": null,
+        "reason": "No independent measurement supplied; template remains unfilled"
+      }
+    }
+  ],
+  "elapsed_s": 10.476484200000414,
+  "physical_hardware_tests": "NOT_RUN",
+  "physical_tx_count": 0,
+  "bitrate_basis": "1Mbit/s scenario assumption only; not inferred from data",
+  "independent_references": 0
+}

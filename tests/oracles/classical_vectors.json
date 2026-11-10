@@ -1,0 +1,3542 @@
+[
+  {
+    "can_id": 1225,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 713,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 50
+  },
+  {
+    "can_id": 1930,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 1528,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 51
+  },
+  {
+    "can_id": 1307,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 737,
+    "extended": false,
+    "data_hex": "00",
+    "service_bits": 58
+  },
+  {
+    "can_id": 1340,
+    "extended": false,
+    "data_hex": "ff",
+    "service_bits": 57
+  },
+  {
+    "can_id": 936,
+    "extended": false,
+    "data_hex": "55",
+    "service_bits": 56
+  },
+  {
+    "can_id": 1343,
+    "extended": false,
+    "data_hex": "aa",
+    "service_bits": 57
+  },
+  {
+    "can_id": 1648,
+    "extended": false,
+    "data_hex": "00",
+    "service_bits": 58
+  },
+  {
+    "can_id": 575,
+    "extended": false,
+    "data_hex": "0000",
+    "service_bits": 68
+  },
+  {
+    "can_id": 1441,
+    "extended": false,
+    "data_hex": "ffff",
+    "service_bits": 68
+  },
+  {
+    "can_id": 1834,
+    "extended": false,
+    "data_hex": "5555",
+    "service_bits": 64
+  },
+  {
+    "can_id": 1641,
+    "extended": false,
+    "data_hex": "aaaa",
+    "service_bits": 64
+  },
+  {
+    "can_id": 912,
+    "extended": false,
+    "data_hex": "0001",
+    "service_bits": 68
+  },
+  {
+    "can_id": 715,
+    "extended": false,
+    "data_hex": "000000",
+    "service_bits": 77
+  },
+  {
+    "can_id": 2035,
+    "extended": false,
+    "data_hex": "ffffff",
+    "service_bits": 78
+  },
+  {
+    "can_id": 842,
+    "extended": false,
+    "data_hex": "555555",
+    "service_bits": 72
+  },
+  {
+    "can_id": 629,
+    "extended": false,
+    "data_hex": "aaaaaa",
+    "service_bits": 73
+  },
+  {
+    "can_id": 664,
+    "extended": false,
+    "data_hex": "000102",
+    "service_bits": 76
+  },
+  {
+    "can_id": 845,
+    "extended": false,
+    "data_hex": "00000000",
+    "service_bits": 85
+  },
+  {
+    "can_id": 1083,
+    "extended": false,
+    "data_hex": "ffffffff",
+    "service_bits": 85
+  },
+  {
+    "can_id": 271,
+    "extended": false,
+    "data_hex": "55555555",
+    "service_bits": 80
+  },
+  {
+    "can_id": 296,
+    "extended": false,
+    "data_hex": "aaaaaaaa",
+    "service_bits": 80
+  },
+  {
+    "can_id": 1255,
+    "extended": false,
+    "data_hex": "00010203",
+    "service_bits": 85
+  },
+  {
+    "can_id": 1974,
+    "extended": false,
+    "data_hex": "0000000000",
+    "service_bits": 97
+  },
+  {
+    "can_id": 209,
+    "extended": false,
+    "data_hex": "ffffffffff",
+    "service_bits": 95
+  },
+  {
+    "can_id": 334,
+    "extended": false,
+    "data_hex": "5555555555",
+    "service_bits": 88
+  },
+  {
+    "can_id": 758,
+    "extended": false,
+    "data_hex": "aaaaaaaaaa",
+    "service_bits": 89
+  },
+  {
+    "can_id": 1587,
+    "extended": false,
+    "data_hex": "0001020304",
+    "service_bits": 93
+  },
+  {
+    "can_id": 984,
+    "extended": false,
+    "data_hex": "000000000000",
+    "service_bits": 105
+  },
+  {
+    "can_id": 1951,
+    "extended": false,
+    "data_hex": "ffffffffffff",
+    "service_bits": 107
+  },
+  {
+    "can_id": 742,
+    "extended": false,
+    "data_hex": "555555555555",
+    "service_bits": 96
+  },
+  {
+    "can_id": 362,
+    "extended": false,
+    "data_hex": "aaaaaaaaaaaa",
+    "service_bits": 97
+  },
+  {
+    "can_id": 887,
+    "extended": false,
+    "data_hex": "000102030405",
+    "service_bits": 102
+  },
+  {
+    "can_id": 1918,
+    "extended": false,
+    "data_hex": "00000000000000",
+    "service_bits": 116
+  },
+  {
+    "can_id": 1777,
+    "extended": false,
+    "data_hex": "ffffffffffffff",
+    "service_bits": 116
+  },
+  {
+    "can_id": 343,
+    "extended": false,
+    "data_hex": "55555555555555",
+    "service_bits": 103
+  },
+  {
+    "can_id": 542,
+    "extended": false,
+    "data_hex": "aaaaaaaaaaaaaa",
+    "service_bits": 105
+  },
+  {
+    "can_id": 123,
+    "extended": false,
+    "data_hex": "00010203040506",
+    "service_bits": 113
+  },
+  {
+    "can_id": 335,
+    "extended": false,
+    "data_hex": "0000000000000000",
+    "service_bits": 125
+  },
+  {
+    "can_id": 1112,
+    "extended": false,
+    "data_hex": "ffffffffffffffff",
+    "service_bits": 126
+  },
+  {
+    "can_id": 1449,
+    "extended": false,
+    "data_hex": "5555555555555555",
+    "service_bits": 112
+  },
+  {
+    "can_id": 595,
+    "extended": false,
+    "data_hex": "aaaaaaaaaaaaaaaa",
+    "service_bits": 112
+  },
+  {
+    "can_id": 895,
+    "extended": false,
+    "data_hex": "0001020304050607",
+    "service_bits": 121
+  },
+  {
+    "can_id": 532831370,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 326260417,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 146602959,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 71
+  },
+  {
+    "can_id": 76692383,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 231251659,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 52571336,
+    "extended": true,
+    "data_hex": "00",
+    "service_bits": 78
+  },
+  {
+    "can_id": 306365923,
+    "extended": true,
+    "data_hex": "ff",
+    "service_bits": 78
+  },
+  {
+    "can_id": 21960463,
+    "extended": true,
+    "data_hex": "55",
+    "service_bits": 78
+  },
+  {
+    "can_id": 337472594,
+    "extended": true,
+    "data_hex": "aa",
+    "service_bits": 78
+  },
+  {
+    "can_id": 29677072,
+    "extended": true,
+    "data_hex": "00",
+    "service_bits": 80
+  },
+  {
+    "can_id": 483367184,
+    "extended": true,
+    "data_hex": "0000",
+    "service_bits": 88
+  },
+  {
+    "can_id": 211029737,
+    "extended": true,
+    "data_hex": "ffff",
+    "service_bits": 89
+  },
+  {
+    "can_id": 267332460,
+    "extended": true,
+    "data_hex": "5555",
+    "service_bits": 87
+  },
+  {
+    "can_id": 495110637,
+    "extended": true,
+    "data_hex": "aaaa",
+    "service_bits": 85
+  },
+  {
+    "can_id": 413311963,
+    "extended": true,
+    "data_hex": "0001",
+    "service_bits": 87
+  },
+  {
+    "can_id": 183303677,
+    "extended": true,
+    "data_hex": "000000",
+    "service_bits": 99
+  },
+  {
+    "can_id": 500248543,
+    "extended": true,
+    "data_hex": "ffffff",
+    "service_bits": 99
+  },
+  {
+    "can_id": 206270687,
+    "extended": true,
+    "data_hex": "555555",
+    "service_bits": 93
+  },
+  {
+    "can_id": 473129866,
+    "extended": true,
+    "data_hex": "aaaaaa",
+    "service_bits": 92
+  },
+  {
+    "can_id": 16620606,
+    "extended": true,
+    "data_hex": "000102",
+    "service_bits": 99
+  },
+  {
+    "can_id": 297345044,
+    "extended": true,
+    "data_hex": "00000000",
+    "service_bits": 108
+  },
+  {
+    "can_id": 3955833,
+    "extended": true,
+    "data_hex": "ffffffff",
+    "service_bits": 107
+  },
+  {
+    "can_id": 309446598,
+    "extended": true,
+    "data_hex": "55555555",
+    "service_bits": 101
+  },
+  {
+    "can_id": 345707977,
+    "extended": true,
+    "data_hex": "aaaaaaaa",
+    "service_bits": 99
+  },
+  {
+    "can_id": 443148764,
+    "extended": true,
+    "data_hex": "00010203",
+    "service_bits": 105
+  },
+  {
+    "can_id": 199053868,
+    "extended": true,
+    "data_hex": "0000000000",
+    "service_bits": 118
+  },
+  {
+    "can_id": 376850447,
+    "extended": true,
+    "data_hex": "ffffffffff",
+    "service_bits": 116
+  },
+  {
+    "can_id": 62586115,
+    "extended": true,
+    "data_hex": "5555555555",
+    "service_bits": 109
+  },
+  {
+    "can_id": 45228404,
+    "extended": true,
+    "data_hex": "aaaaaaaaaa",
+    "service_bits": 108
+  },
+  {
+    "can_id": 11011121,
+    "extended": true,
+    "data_hex": "0001020304",
+    "service_bits": 116
+  },
+  {
+    "can_id": 496299487,
+    "extended": true,
+    "data_hex": "000000000000",
+    "service_bits": 127
+  },
+  {
+    "can_id": 59454065,
+    "extended": true,
+    "data_hex": "ffffffffffff",
+    "service_bits": 125
+  },
+  {
+    "can_id": 150390882,
+    "extended": true,
+    "data_hex": "555555555555",
+    "service_bits": 117
+  },
+  {
+    "can_id": 91756740,
+    "extended": true,
+    "data_hex": "aaaaaaaaaaaa",
+    "service_bits": 117
+  },
+  {
+    "can_id": 444149368,
+    "extended": true,
+    "data_hex": "000102030405",
+    "service_bits": 123
+  },
+  {
+    "can_id": 67784808,
+    "extended": true,
+    "data_hex": "00000000000000",
+    "service_bits": 138
+  },
+  {
+    "can_id": 20337218,
+    "extended": true,
+    "data_hex": "ffffffffffffff",
+    "service_bits": 137
+  },
+  {
+    "can_id": 253081561,
+    "extended": true,
+    "data_hex": "55555555555555",
+    "service_bits": 124
+  },
+  {
+    "can_id": 166819918,
+    "extended": true,
+    "data_hex": "aaaaaaaaaaaaaa",
+    "service_bits": 127
+  },
+  {
+    "can_id": 435764711,
+    "extended": true,
+    "data_hex": "00010203040506",
+    "service_bits": 132
+  },
+  {
+    "can_id": 36108511,
+    "extended": true,
+    "data_hex": "0000000000000000",
+    "service_bits": 146
+  },
+  {
+    "can_id": 504332176,
+    "extended": true,
+    "data_hex": "ffffffffffffffff",
+    "service_bits": 149
+  },
+  {
+    "can_id": 250100841,
+    "extended": true,
+    "data_hex": "5555555555555555",
+    "service_bits": 132
+  },
+  {
+    "can_id": 194714746,
+    "extended": true,
+    "data_hex": "aaaaaaaaaaaaaaaa",
+    "service_bits": 131
+  },
+  {
+    "can_id": 244519752,
+    "extended": true,
+    "data_hex": "0001020304050607",
+    "service_bits": 142
+  },
+  {
+    "can_id": 76843324,
+    "extended": true,
+    "data_hex": "0b0715729414",
+    "service_bits": 119
+  },
+  {
+    "can_id": 1643,
+    "extended": false,
+    "data_hex": "ca",
+    "service_bits": 57
+  },
+  {
+    "can_id": 1317,
+    "extended": false,
+    "data_hex": "0fc219",
+    "service_bits": 74
+  },
+  {
+    "can_id": 782,
+    "extended": false,
+    "data_hex": "bb376d6c5dd2",
+    "service_bits": 97
+  },
+  {
+    "can_id": 765,
+    "extended": false,
+    "data_hex": "d41bf5",
+    "service_bits": 76
+  },
+  {
+    "can_id": 2047,
+    "extended": false,
+    "data_hex": "9027ef91389d4de6",
+    "service_bits": 116
+  },
+  {
+    "can_id": 1770,
+    "extended": false,
+    "data_hex": "5cd6",
+    "service_bits": 64
+  },
+  {
+    "can_id": 1556,
+    "extended": false,
+    "data_hex": "1980",
+    "service_bits": 65
+  },
+  {
+    "can_id": 142,
+    "extended": false,
+    "data_hex": "260889",
+    "service_bits": 73
+  },
+  {
+    "can_id": 379985531,
+    "extended": true,
+    "data_hex": "50",
+    "service_bits": 76
+  },
+  {
+    "can_id": 452171801,
+    "extended": true,
+    "data_hex": "3fe594a7e821",
+    "service_bits": 120
+  },
+  {
+    "can_id": 99806991,
+    "extended": true,
+    "data_hex": "11ef963b",
+    "service_bits": 102
+  },
+  {
+    "can_id": 269157614,
+    "extended": true,
+    "data_hex": "ff0e08",
+    "service_bits": 98
+  },
+  {
+    "can_id": 517,
+    "extended": false,
+    "data_hex": "e11d0086",
+    "service_bits": 81
+  },
+  {
+    "can_id": 332773500,
+    "extended": true,
+    "data_hex": "e5c14e3d14",
+    "service_bits": 111
+  },
+  {
+    "can_id": 491055367,
+    "extended": true,
+    "data_hex": "aa761b7c96c119e8",
+    "service_bits": 134
+  },
+  {
+    "can_id": 1278,
+    "extended": false,
+    "data_hex": "a73dace04d8d",
+    "service_bits": 98
+  },
+  {
+    "can_id": 24531881,
+    "extended": true,
+    "data_hex": "00",
+    "service_bits": 78
+  },
+  {
+    "can_id": 266208349,
+    "extended": true,
+    "data_hex": "d523e05ed3e9",
+    "service_bits": 122
+  },
+  {
+    "can_id": 1623,
+    "extended": false,
+    "data_hex": "c1425d232c04",
+    "service_bits": 97
+  },
+  {
+    "can_id": 210193245,
+    "extended": true,
+    "data_hex": "761132",
+    "service_bits": 94
+  },
+  {
+    "can_id": 117168544,
+    "extended": true,
+    "data_hex": "7a41",
+    "service_bits": 88
+  },
+  {
+    "can_id": 1772,
+    "extended": false,
+    "data_hex": "99ccb7ab34e0",
+    "service_bits": 98
+  },
+  {
+    "can_id": 981,
+    "extended": false,
+    "data_hex": "84",
+    "service_bits": 57
+  },
+  {
+    "can_id": 1606,
+    "extended": false,
+    "data_hex": "e9bfe6a484d6",
+    "service_bits": 98
+  },
+  {
+    "can_id": 129323620,
+    "extended": true,
+    "data_hex": "7f2e8287",
+    "service_bits": 102
+  },
+  {
+    "can_id": 62540564,
+    "extended": true,
+    "data_hex": "7c",
+    "service_bits": 77
+  },
+  {
+    "can_id": 240944422,
+    "extended": true,
+    "data_hex": "519815d8",
+    "service_bits": 103
+  },
+  {
+    "can_id": 655,
+    "extended": false,
+    "data_hex": "1361cd",
+    "service_bits": 72
+  },
+  {
+    "can_id": 84,
+    "extended": false,
+    "data_hex": "2676ee16151cac5c",
+    "service_bits": 115
+  },
+  {
+    "can_id": 32146422,
+    "extended": true,
+    "data_hex": "99116d",
+    "service_bits": 96
+  },
+  {
+    "can_id": 344505161,
+    "extended": true,
+    "data_hex": "b5d9ae781d97",
+    "service_bits": 117
+  },
+  {
+    "can_id": 2009,
+    "extended": false,
+    "data_hex": "fc16faa31f",
+    "service_bits": 92
+  },
+  {
+    "can_id": 442743293,
+    "extended": true,
+    "data_hex": "8188",
+    "service_bits": 87
+  },
+  {
+    "can_id": 634,
+    "extended": false,
+    "data_hex": "0958",
+    "service_bits": 65
+  },
+  {
+    "can_id": 230,
+    "extended": false,
+    "data_hex": "24013118ff",
+    "service_bits": 90
+  },
+  {
+    "can_id": 1767,
+    "extended": false,
+    "data_hex": "9f6c895f7c4067b4",
+    "service_bits": 116
+  },
+  {
+    "can_id": 672,
+    "extended": false,
+    "data_hex": "cd",
+    "service_bits": 57
+  },
+  {
+    "can_id": 1153,
+    "extended": false,
+    "data_hex": "a05812b15a",
+    "service_bits": 90
+  },
+  {
+    "can_id": 9973493,
+    "extended": true,
+    "data_hex": "6033200968939a21",
+    "service_bits": 135
+  },
+  {
+    "can_id": 1601,
+    "extended": false,
+    "data_hex": "53d8",
+    "service_bits": 66
+  },
+  {
+    "can_id": 1617,
+    "extended": false,
+    "data_hex": "6adf89f0ff2c0da4",
+    "service_bits": 116
+  },
+  {
+    "can_id": 184251122,
+    "extended": true,
+    "data_hex": "d52bd623a6b6e7",
+    "service_bits": 126
+  },
+  {
+    "can_id": 444933915,
+    "extended": true,
+    "data_hex": "4ea3b172ba",
+    "service_bits": 107
+  },
+  {
+    "can_id": 414765699,
+    "extended": true,
+    "data_hex": "1733d5",
+    "service_bits": 93
+  },
+  {
+    "can_id": 524023388,
+    "extended": true,
+    "data_hex": "1545b5e9",
+    "service_bits": 104
+  },
+  {
+    "can_id": 6,
+    "extended": false,
+    "data_hex": "a37d95",
+    "service_bits": 75
+  },
+  {
+    "can_id": 730,
+    "extended": false,
+    "data_hex": "ededaab54abc27",
+    "service_bits": 105
+  },
+  {
+    "can_id": 1669,
+    "extended": false,
+    "data_hex": "23e2",
+    "service_bits": 66
+  },
+  {
+    "can_id": 72,
+    "extended": false,
+    "data_hex": "a3f03cf51e7721",
+    "service_bits": 108
+  },
+  {
+    "can_id": 365478591,
+    "extended": true,
+    "data_hex": "fb73c6f2",
+    "service_bits": 101
+  },
+  {
+    "can_id": 1352,
+    "extended": false,
+    "data_hex": "d215cef7",
+    "service_bits": 80
+  },
+  {
+    "can_id": 101834904,
+    "extended": true,
+    "data_hex": "a8db",
+    "service_bits": 86
+  },
+  {
+    "can_id": 2023,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 50
+  },
+  {
+    "can_id": 342136626,
+    "extended": true,
+    "data_hex": "9cf4a6",
+    "service_bits": 93
+  },
+  {
+    "can_id": 533783080,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 1316,
+    "extended": false,
+    "data_hex": "80505d5f5f6f",
+    "service_bits": 101
+  },
+  {
+    "can_id": 265,
+    "extended": false,
+    "data_hex": "4359",
+    "service_bits": 64
+  },
+  {
+    "can_id": 521003667,
+    "extended": true,
+    "data_hex": "2218707f75",
+    "service_bits": 112
+  },
+  {
+    "can_id": 293,
+    "extended": false,
+    "data_hex": "dd4f",
+    "service_bits": 65
+  },
+  {
+    "can_id": 176828236,
+    "extended": true,
+    "data_hex": "cb",
+    "service_bits": 77
+  },
+  {
+    "can_id": 259,
+    "extended": false,
+    "data_hex": "9a",
+    "service_bits": 57
+  },
+  {
+    "can_id": 1303,
+    "extended": false,
+    "data_hex": "27e9",
+    "service_bits": 66
+  },
+  {
+    "can_id": 1992,
+    "extended": false,
+    "data_hex": "b2b5b158a33d",
+    "service_bits": 97
+  },
+  {
+    "can_id": 942,
+    "extended": false,
+    "data_hex": "fbb5e876",
+    "service_bits": 82
+  },
+  {
+    "can_id": 1772,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 50
+  },
+  {
+    "can_id": 1490,
+    "extended": false,
+    "data_hex": "0f7c86d6ac",
+    "service_bits": 89
+  },
+  {
+    "can_id": 1076,
+    "extended": false,
+    "data_hex": "97aa",
+    "service_bits": 65
+  },
+  {
+    "can_id": 325,
+    "extended": false,
+    "data_hex": "d7d6243c64",
+    "service_bits": 88
+  },
+  {
+    "can_id": 512944421,
+    "extended": true,
+    "data_hex": "c1fd2807",
+    "service_bits": 104
+  },
+  {
+    "can_id": 1794,
+    "extended": false,
+    "data_hex": "808922",
+    "service_bits": 74
+  },
+  {
+    "can_id": 398879842,
+    "extended": true,
+    "data_hex": "5436c1",
+    "service_bits": 94
+  },
+  {
+    "can_id": 506,
+    "extended": false,
+    "data_hex": "eba3b1f490330f",
+    "service_bits": 110
+  },
+  {
+    "can_id": 72174508,
+    "extended": true,
+    "data_hex": "b08bda6f01a854",
+    "service_bits": 126
+  },
+  {
+    "can_id": 658,
+    "extended": false,
+    "data_hex": "d258b4",
+    "service_bits": 72
+  },
+  {
+    "can_id": 69,
+    "extended": false,
+    "data_hex": "d2",
+    "service_bits": 57
+  },
+  {
+    "can_id": 471401628,
+    "extended": true,
+    "data_hex": "b22881c84a84b4",
+    "service_bits": 128
+  },
+  {
+    "can_id": 160,
+    "extended": false,
+    "data_hex": "88ca1712a814f1",
+    "service_bits": 106
+  },
+  {
+    "can_id": 480490671,
+    "extended": true,
+    "data_hex": "f5cd812787",
+    "service_bits": 112
+  },
+  {
+    "can_id": 2010,
+    "extended": false,
+    "data_hex": "35",
+    "service_bits": 58
+  },
+  {
+    "can_id": 1990,
+    "extended": false,
+    "data_hex": "b309c461873ff1",
+    "service_bits": 108
+  },
+  {
+    "can_id": 373860902,
+    "extended": true,
+    "data_hex": "7b43229957043030",
+    "service_bits": 133
+  },
+  {
+    "can_id": 171991961,
+    "extended": true,
+    "data_hex": "f10172a450",
+    "service_bits": 109
+  },
+  {
+    "can_id": 602,
+    "extended": false,
+    "data_hex": "a84bd4bff72d2b",
+    "service_bits": 108
+  },
+  {
+    "can_id": 87249388,
+    "extended": true,
+    "data_hex": "14",
+    "service_bits": 76
+  },
+  {
+    "can_id": 92814946,
+    "extended": true,
+    "data_hex": "c291cc07b0",
+    "service_bits": 110
+  },
+  {
+    "can_id": 81265902,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 212045530,
+    "extended": true,
+    "data_hex": "d8",
+    "service_bits": 77
+  },
+  {
+    "can_id": 253386209,
+    "extended": true,
+    "data_hex": "ac86b3e0",
+    "service_bits": 101
+  },
+  {
+    "can_id": 203952320,
+    "extended": true,
+    "data_hex": "79b57be8",
+    "service_bits": 103
+  },
+  {
+    "can_id": 286886807,
+    "extended": true,
+    "data_hex": "cad37f4d",
+    "service_bits": 101
+  },
+  {
+    "can_id": 524,
+    "extended": false,
+    "data_hex": "387ea0",
+    "service_bits": 75
+  },
+  {
+    "can_id": 2011,
+    "extended": false,
+    "data_hex": "bafa00c5",
+    "service_bits": 82
+  },
+  {
+    "can_id": 151499092,
+    "extended": true,
+    "data_hex": "974899f16e354b",
+    "service_bits": 128
+  },
+  {
+    "can_id": 61833743,
+    "extended": true,
+    "data_hex": "9e7bf1",
+    "service_bits": 98
+  },
+  {
+    "can_id": 1412,
+    "extended": false,
+    "data_hex": "3ae791d31580ee",
+    "service_bits": 105
+  },
+  {
+    "can_id": 1083,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 1583,
+    "extended": false,
+    "data_hex": "f8892798e47b9ade",
+    "service_bits": 112
+  },
+  {
+    "can_id": 108735341,
+    "extended": true,
+    "data_hex": "c2c7422d",
+    "service_bits": 99
+  },
+  {
+    "can_id": 6797046,
+    "extended": true,
+    "data_hex": "d7e3a47337e11f",
+    "service_bits": 130
+  },
+  {
+    "can_id": 986,
+    "extended": false,
+    "data_hex": "4c56e0bdd9",
+    "service_bits": 90
+  },
+  {
+    "can_id": 477846015,
+    "extended": true,
+    "data_hex": "c595bf43695d0918",
+    "service_bits": 134
+  },
+  {
+    "can_id": 272977666,
+    "extended": true,
+    "data_hex": "0ca8f34aca8cf067",
+    "service_bits": 136
+  },
+  {
+    "can_id": 399,
+    "extended": false,
+    "data_hex": "9d118466",
+    "service_bits": 80
+  },
+  {
+    "can_id": 823,
+    "extended": false,
+    "data_hex": "e8d8",
+    "service_bits": 64
+  },
+  {
+    "can_id": 186441473,
+    "extended": true,
+    "data_hex": "08943bfb1f",
+    "service_bits": 112
+  },
+  {
+    "can_id": 279260747,
+    "extended": true,
+    "data_hex": "bce7c3",
+    "service_bits": 94
+  },
+  {
+    "can_id": 570,
+    "extended": false,
+    "data_hex": "ee9f",
+    "service_bits": 65
+  },
+  {
+    "can_id": 156946793,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 68
+  },
+  {
+    "can_id": 879,
+    "extended": false,
+    "data_hex": "281684066b545c",
+    "service_bits": 105
+  },
+  {
+    "can_id": 195,
+    "extended": false,
+    "data_hex": "5e8f1227a4",
+    "service_bits": 87
+  },
+  {
+    "can_id": 316797458,
+    "extended": true,
+    "data_hex": "8b86",
+    "service_bits": 86
+  },
+  {
+    "can_id": 1656,
+    "extended": false,
+    "data_hex": "95c5965234",
+    "service_bits": 88
+  },
+  {
+    "can_id": 953,
+    "extended": false,
+    "data_hex": "80c05399ad2811bd",
+    "service_bits": 115
+  },
+  {
+    "can_id": 512,
+    "extended": false,
+    "data_hex": "cacd094c4fc902",
+    "service_bits": 108
+  },
+  {
+    "can_id": 71451975,
+    "extended": true,
+    "data_hex": "44",
+    "service_bits": 78
+  },
+  {
+    "can_id": 95466611,
+    "extended": true,
+    "data_hex": "6e4c6a",
+    "service_bits": 93
+  },
+  {
+    "can_id": 258479602,
+    "extended": true,
+    "data_hex": "870728a664",
+    "service_bits": 111
+  },
+  {
+    "can_id": 216734864,
+    "extended": true,
+    "data_hex": "64b644e5",
+    "service_bits": 100
+  },
+  {
+    "can_id": 1912,
+    "extended": false,
+    "data_hex": "58fd04392b9b1d",
+    "service_bits": 106
+  },
+  {
+    "can_id": 5223743,
+    "extended": true,
+    "data_hex": "3d1d495d8ae3",
+    "service_bits": 119
+  },
+  {
+    "can_id": 520070329,
+    "extended": true,
+    "data_hex": "c16a",
+    "service_bits": 87
+  },
+  {
+    "can_id": 439,
+    "extended": false,
+    "data_hex": "4c84a5b0eeb02133",
+    "service_bits": 113
+  },
+  {
+    "can_id": 644,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 213502727,
+    "extended": true,
+    "data_hex": "90",
+    "service_bits": 78
+  },
+  {
+    "can_id": 1808,
+    "extended": false,
+    "data_hex": "72",
+    "service_bits": 57
+  },
+  {
+    "can_id": 112739963,
+    "extended": true,
+    "data_hex": "521260117420c8",
+    "service_bits": 125
+  },
+  {
+    "can_id": 143443130,
+    "extended": true,
+    "data_hex": "70dbf94e2dbc",
+    "service_bits": 117
+  },
+  {
+    "can_id": 1111,
+    "extended": false,
+    "data_hex": "e93a9a47cdaa",
+    "service_bits": 98
+  },
+  {
+    "can_id": 138997559,
+    "extended": true,
+    "data_hex": "1c2cfd98",
+    "service_bits": 101
+  },
+  {
+    "can_id": 65787016,
+    "extended": true,
+    "data_hex": "4ba8e0e3d6",
+    "service_bits": 111
+  },
+  {
+    "can_id": 1186,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 386552083,
+    "extended": true,
+    "data_hex": "5592e4",
+    "service_bits": 93
+  },
+  {
+    "can_id": 486,
+    "extended": false,
+    "data_hex": "0290dd50b3fbdf",
+    "service_bits": 107
+  },
+  {
+    "can_id": 1691,
+    "extended": false,
+    "data_hex": "770272",
+    "service_bits": 73
+  },
+  {
+    "can_id": 1562,
+    "extended": false,
+    "data_hex": "15e90d085d9665f0",
+    "service_bits": 114
+  },
+  {
+    "can_id": 226094515,
+    "extended": true,
+    "data_hex": "7c46d50239",
+    "service_bits": 110
+  },
+  {
+    "can_id": 10,
+    "extended": false,
+    "data_hex": "81ec",
+    "service_bits": 66
+  },
+  {
+    "can_id": 339211254,
+    "extended": true,
+    "data_hex": "ef565c",
+    "service_bits": 95
+  },
+  {
+    "can_id": 176,
+    "extended": false,
+    "data_hex": "1238654087",
+    "service_bits": 89
+  },
+  {
+    "can_id": 1591,
+    "extended": false,
+    "data_hex": "244a4d",
+    "service_bits": 72
+  },
+  {
+    "can_id": 470,
+    "extended": false,
+    "data_hex": "c03e1871",
+    "service_bits": 83
+  },
+  {
+    "can_id": 420984094,
+    "extended": true,
+    "data_hex": "1b1f6e",
+    "service_bits": 94
+  },
+  {
+    "can_id": 251,
+    "extended": false,
+    "data_hex": "f21b320c",
+    "service_bits": 81
+  },
+  {
+    "can_id": 169813704,
+    "extended": true,
+    "data_hex": "5c0675f6",
+    "service_bits": 103
+  },
+  {
+    "can_id": 145018421,
+    "extended": true,
+    "data_hex": "9324cbb6d39e82",
+    "service_bits": 124
+  },
+  {
+    "can_id": 159912622,
+    "extended": true,
+    "data_hex": "1b72e43135",
+    "service_bits": 109
+  },
+  {
+    "can_id": 1476,
+    "extended": false,
+    "data_hex": "7a",
+    "service_bits": 56
+  },
+  {
+    "can_id": 497,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 443745718,
+    "extended": true,
+    "data_hex": "2d056696e10fe1",
+    "service_bits": 128
+  },
+  {
+    "can_id": 1220,
+    "extended": false,
+    "data_hex": "306c",
+    "service_bits": 65
+  },
+  {
+    "can_id": 402769428,
+    "extended": true,
+    "data_hex": "53af0b",
+    "service_bits": 93
+  },
+  {
+    "can_id": 425555383,
+    "extended": true,
+    "data_hex": "c10e",
+    "service_bits": 86
+  },
+  {
+    "can_id": 431070018,
+    "extended": true,
+    "data_hex": "9bfb00a458",
+    "service_bits": 111
+  },
+  {
+    "can_id": 220453380,
+    "extended": true,
+    "data_hex": "44efddc6",
+    "service_bits": 103
+  },
+  {
+    "can_id": 536474231,
+    "extended": true,
+    "data_hex": "d07b8dadbc",
+    "service_bits": 112
+  },
+  {
+    "can_id": 313331582,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 605,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 446118584,
+    "extended": true,
+    "data_hex": "557fc8cd7c",
+    "service_bits": 112
+  },
+  {
+    "can_id": 238545571,
+    "extended": true,
+    "data_hex": "592fe4ca31ff19a3",
+    "service_bits": 134
+  },
+  {
+    "can_id": 490323582,
+    "extended": true,
+    "data_hex": "43fb",
+    "service_bits": 87
+  },
+  {
+    "can_id": 325127005,
+    "extended": true,
+    "data_hex": "5d80681a",
+    "service_bits": 101
+  },
+  {
+    "can_id": 2031,
+    "extended": false,
+    "data_hex": "0fd71257a1537b",
+    "service_bits": 106
+  },
+  {
+    "can_id": 92680092,
+    "extended": true,
+    "data_hex": "cf0cd6d6",
+    "service_bits": 101
+  },
+  {
+    "can_id": 322703198,
+    "extended": true,
+    "data_hex": "81ffed",
+    "service_bits": 97
+  },
+  {
+    "can_id": 10,
+    "extended": false,
+    "data_hex": "85b4acc5c6",
+    "service_bits": 89
+  },
+  {
+    "can_id": 261503937,
+    "extended": true,
+    "data_hex": "53d359e7",
+    "service_bits": 102
+  },
+  {
+    "can_id": 163077076,
+    "extended": true,
+    "data_hex": "3d2f4881bb",
+    "service_bits": 109
+  },
+  {
+    "can_id": 235027572,
+    "extended": true,
+    "data_hex": "351f2d9e17fc",
+    "service_bits": 119
+  },
+  {
+    "can_id": 197664461,
+    "extended": true,
+    "data_hex": "fa621063",
+    "service_bits": 104
+  },
+  {
+    "can_id": 439757129,
+    "extended": true,
+    "data_hex": "f49b528a4b00d945",
+    "service_bits": 133
+  },
+  {
+    "can_id": 816,
+    "extended": false,
+    "data_hex": "ac",
+    "service_bits": 58
+  },
+  {
+    "can_id": 343911096,
+    "extended": true,
+    "data_hex": "73",
+    "service_bits": 78
+  },
+  {
+    "can_id": 249098010,
+    "extended": true,
+    "data_hex": "97ec630801ad138a",
+    "service_bits": 134
+  },
+  {
+    "can_id": 130083335,
+    "extended": true,
+    "data_hex": "9bdb6b780b31",
+    "service_bits": 120
+  },
+  {
+    "can_id": 133,
+    "extended": false,
+    "data_hex": "3a40ed785e38103e",
+    "service_bits": 116
+  },
+  {
+    "can_id": 1509,
+    "extended": false,
+    "data_hex": "9e62580b9fcd",
+    "service_bits": 97
+  },
+  {
+    "can_id": 308981644,
+    "extended": true,
+    "data_hex": "102a952b29e408",
+    "service_bits": 127
+  },
+  {
+    "can_id": 500968580,
+    "extended": true,
+    "data_hex": "409485b2140671",
+    "service_bits": 129
+  },
+  {
+    "can_id": 429794258,
+    "extended": true,
+    "data_hex": "7050",
+    "service_bits": 86
+  },
+  {
+    "can_id": 189,
+    "extended": false,
+    "data_hex": "a7041ca3bd51d1a5",
+    "service_bits": 113
+  },
+  {
+    "can_id": 842,
+    "extended": false,
+    "data_hex": "2a45",
+    "service_bits": 65
+  },
+  {
+    "can_id": 495592301,
+    "extended": true,
+    "data_hex": "1049",
+    "service_bits": 85
+  },
+  {
+    "can_id": 209238063,
+    "extended": true,
+    "data_hex": "fbde",
+    "service_bits": 87
+  },
+  {
+    "can_id": 71,
+    "extended": false,
+    "data_hex": "8e9e53",
+    "service_bits": 74
+  },
+  {
+    "can_id": 467762195,
+    "extended": true,
+    "data_hex": "956ab7",
+    "service_bits": 96
+  },
+  {
+    "can_id": 963,
+    "extended": false,
+    "data_hex": "13",
+    "service_bits": 57
+  },
+  {
+    "can_id": 325085994,
+    "extended": true,
+    "data_hex": "71375e55e91e5af4",
+    "service_bits": 132
+  },
+  {
+    "can_id": 275132884,
+    "extended": true,
+    "data_hex": "e0eada521c3bcd",
+    "service_bits": 127
+  },
+  {
+    "can_id": 533992588,
+    "extended": true,
+    "data_hex": "557c95",
+    "service_bits": 96
+  },
+  {
+    "can_id": 94034507,
+    "extended": true,
+    "data_hex": "f5",
+    "service_bits": 79
+  },
+  {
+    "can_id": 1318,
+    "extended": false,
+    "data_hex": "86f93643eb",
+    "service_bits": 90
+  },
+  {
+    "can_id": 81716224,
+    "extended": true,
+    "data_hex": "f6",
+    "service_bits": 82
+  },
+  {
+    "can_id": 92436287,
+    "extended": true,
+    "data_hex": "26e4c88d310ac4",
+    "service_bits": 126
+  },
+  {
+    "can_id": 149408877,
+    "extended": true,
+    "data_hex": "804905b09f212e",
+    "service_bits": 127
+  },
+  {
+    "can_id": 71896449,
+    "extended": true,
+    "data_hex": "c4ff18",
+    "service_bits": 96
+  },
+  {
+    "can_id": 295013374,
+    "extended": true,
+    "data_hex": "84bfa1",
+    "service_bits": 94
+  },
+  {
+    "can_id": 261865658,
+    "extended": true,
+    "data_hex": "5e",
+    "service_bits": 80
+  },
+  {
+    "can_id": 193496308,
+    "extended": true,
+    "data_hex": "352400385195b6",
+    "service_bits": 126
+  },
+  {
+    "can_id": 63914470,
+    "extended": true,
+    "data_hex": "fd",
+    "service_bits": 82
+  },
+  {
+    "can_id": 353648985,
+    "extended": true,
+    "data_hex": "f8",
+    "service_bits": 79
+  },
+  {
+    "can_id": 8083319,
+    "extended": true,
+    "data_hex": "967e66fdd292",
+    "service_bits": 118
+  },
+  {
+    "can_id": 1038,
+    "extended": false,
+    "data_hex": "f04a0aa721",
+    "service_bits": 92
+  },
+  {
+    "can_id": 313836980,
+    "extended": true,
+    "data_hex": "54d7",
+    "service_bits": 84
+  },
+  {
+    "can_id": 516156127,
+    "extended": true,
+    "data_hex": "2a5b379b749ed7e2",
+    "service_bits": 136
+  },
+  {
+    "can_id": 1687,
+    "extended": false,
+    "data_hex": "e4aaf1888d",
+    "service_bits": 87
+  },
+  {
+    "can_id": 1202,
+    "extended": false,
+    "data_hex": "5d",
+    "service_bits": 57
+  },
+  {
+    "can_id": 1342,
+    "extended": false,
+    "data_hex": "88",
+    "service_bits": 59
+  },
+  {
+    "can_id": 154572531,
+    "extended": true,
+    "data_hex": "f296f7",
+    "service_bits": 93
+  },
+  {
+    "can_id": 257,
+    "extended": false,
+    "data_hex": "9f37e5abe67a1ce4",
+    "service_bits": 116
+  },
+  {
+    "can_id": 572,
+    "extended": false,
+    "data_hex": "4b0c",
+    "service_bits": 64
+  },
+  {
+    "can_id": 929,
+    "extended": false,
+    "data_hex": "b0497a",
+    "service_bits": 73
+  },
+  {
+    "can_id": 370535742,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 168128511,
+    "extended": true,
+    "data_hex": "542d50",
+    "service_bits": 97
+  },
+  {
+    "can_id": 480344618,
+    "extended": true,
+    "data_hex": "df8a473aadd1",
+    "service_bits": 118
+  },
+  {
+    "can_id": 1995,
+    "extended": false,
+    "data_hex": "c4fa6f432f193d41",
+    "service_bits": 115
+  },
+  {
+    "can_id": 143013749,
+    "extended": true,
+    "data_hex": "4b92a3986e998d",
+    "service_bits": 125
+  },
+  {
+    "can_id": 270892373,
+    "extended": true,
+    "data_hex": "d484673393f8892e",
+    "service_bits": 135
+  },
+  {
+    "can_id": 480,
+    "extended": false,
+    "data_hex": "38233fc6f0",
+    "service_bits": 91
+  },
+  {
+    "can_id": 903,
+    "extended": false,
+    "data_hex": "3469f17670",
+    "service_bits": 89
+  },
+  {
+    "can_id": 314,
+    "extended": false,
+    "data_hex": "44a22c",
+    "service_bits": 73
+  },
+  {
+    "can_id": 80,
+    "extended": false,
+    "data_hex": "95",
+    "service_bits": 58
+  },
+  {
+    "can_id": 408928964,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 94,
+    "extended": false,
+    "data_hex": "634db63428",
+    "service_bits": 89
+  },
+  {
+    "can_id": 168380719,
+    "extended": true,
+    "data_hex": "5997c706d0a5",
+    "service_bits": 118
+  },
+  {
+    "can_id": 774,
+    "extended": false,
+    "data_hex": "c02d",
+    "service_bits": 66
+  },
+  {
+    "can_id": 690,
+    "extended": false,
+    "data_hex": "a8",
+    "service_bits": 58
+  },
+  {
+    "can_id": 1033,
+    "extended": false,
+    "data_hex": "7dd07a",
+    "service_bits": 76
+  },
+  {
+    "can_id": 1119,
+    "extended": false,
+    "data_hex": "96",
+    "service_bits": 57
+  },
+  {
+    "can_id": 112048035,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 68
+  },
+  {
+    "can_id": 394,
+    "extended": false,
+    "data_hex": "918a",
+    "service_bits": 64
+  },
+  {
+    "can_id": 525769644,
+    "extended": true,
+    "data_hex": "20",
+    "service_bits": 78
+  },
+  {
+    "can_id": 352683227,
+    "extended": true,
+    "data_hex": "362c434be4",
+    "service_bits": 110
+  },
+  {
+    "can_id": 1431,
+    "extended": false,
+    "data_hex": "649b128a",
+    "service_bits": 79
+  },
+  {
+    "can_id": 100160688,
+    "extended": true,
+    "data_hex": "32cda70886b13a4f",
+    "service_bits": 135
+  },
+  {
+    "can_id": 413366750,
+    "extended": true,
+    "data_hex": "99222d77",
+    "service_bits": 101
+  },
+  {
+    "can_id": 429875993,
+    "extended": true,
+    "data_hex": "f11b70aaf99bb5",
+    "service_bits": 126
+  },
+  {
+    "can_id": 375,
+    "extended": false,
+    "data_hex": "cf7b33",
+    "service_bits": 73
+  },
+  {
+    "can_id": 334570104,
+    "extended": true,
+    "data_hex": "60f4741a61dff1",
+    "service_bits": 129
+  },
+  {
+    "can_id": 211541253,
+    "extended": true,
+    "data_hex": "e61bc9b9b87a",
+    "service_bits": 117
+  },
+  {
+    "can_id": 61,
+    "extended": false,
+    "data_hex": "575e",
+    "service_bits": 65
+  },
+  {
+    "can_id": 1587,
+    "extended": false,
+    "data_hex": "83d295f9b8faf4",
+    "service_bits": 109
+  },
+  {
+    "can_id": 107898088,
+    "extended": true,
+    "data_hex": "4ded6e71f5bb826f",
+    "service_bits": 137
+  },
+  {
+    "can_id": 1208,
+    "extended": false,
+    "data_hex": "ae60f4687222",
+    "service_bits": 99
+  },
+  {
+    "can_id": 328374148,
+    "extended": true,
+    "data_hex": "1b6c2298",
+    "service_bits": 101
+  },
+  {
+    "can_id": 376628521,
+    "extended": true,
+    "data_hex": "fe3947c6",
+    "service_bits": 101
+  },
+  {
+    "can_id": 640,
+    "extended": false,
+    "data_hex": "6f",
+    "service_bits": 58
+  },
+  {
+    "can_id": 1229,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 91844219,
+    "extended": true,
+    "data_hex": "5b7829ea556d",
+    "service_bits": 116
+  },
+  {
+    "can_id": 1226,
+    "extended": false,
+    "data_hex": "65a675c885",
+    "service_bits": 88
+  },
+  {
+    "can_id": 210880057,
+    "extended": true,
+    "data_hex": "0ee9d67c",
+    "service_bits": 103
+  },
+  {
+    "can_id": 820,
+    "extended": false,
+    "data_hex": "c747a9",
+    "service_bits": 72
+  },
+  {
+    "can_id": 5179042,
+    "extended": true,
+    "data_hex": "286d",
+    "service_bits": 88
+  },
+  {
+    "can_id": 198852610,
+    "extended": true,
+    "data_hex": "7f9c",
+    "service_bits": 87
+  },
+  {
+    "can_id": 364128324,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 68
+  },
+  {
+    "can_id": 57368633,
+    "extended": true,
+    "data_hex": "906a2776",
+    "service_bits": 101
+  },
+  {
+    "can_id": 492,
+    "extended": false,
+    "data_hex": "15919ffa",
+    "service_bits": 83
+  },
+  {
+    "can_id": 304745339,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 522,
+    "extended": false,
+    "data_hex": "2acd370f",
+    "service_bits": 82
+  },
+  {
+    "can_id": 1080,
+    "extended": false,
+    "data_hex": "ec",
+    "service_bits": 57
+  },
+  {
+    "can_id": 239517143,
+    "extended": true,
+    "data_hex": "a4f28f6ae958d7a7",
+    "service_bits": 132
+  },
+  {
+    "can_id": 1997,
+    "extended": false,
+    "data_hex": "6a4a3e2a6ed2",
+    "service_bits": 97
+  },
+  {
+    "can_id": 389936555,
+    "extended": true,
+    "data_hex": "c61fce",
+    "service_bits": 97
+  },
+  {
+    "can_id": 416605361,
+    "extended": true,
+    "data_hex": "d8",
+    "service_bits": 76
+  },
+  {
+    "can_id": 723,
+    "extended": false,
+    "data_hex": "f8915e055b7020f8",
+    "service_bits": 116
+  },
+  {
+    "can_id": 64668784,
+    "extended": true,
+    "data_hex": "877dd6b47a4e904f",
+    "service_bits": 134
+  },
+  {
+    "can_id": 146061739,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 39809044,
+    "extended": true,
+    "data_hex": "0d72a2",
+    "service_bits": 94
+  },
+  {
+    "can_id": 887,
+    "extended": false,
+    "data_hex": "8322a330",
+    "service_bits": 82
+  },
+  {
+    "can_id": 353008905,
+    "extended": true,
+    "data_hex": "4098da",
+    "service_bits": 94
+  },
+  {
+    "can_id": 345664018,
+    "extended": true,
+    "data_hex": "a2a3f0529690ee",
+    "service_bits": 127
+  },
+  {
+    "can_id": 2028,
+    "extended": false,
+    "data_hex": "3c91f784419b66c6",
+    "service_bits": 117
+  },
+  {
+    "can_id": 120478652,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 71
+  },
+  {
+    "can_id": 104734816,
+    "extended": true,
+    "data_hex": "41d93da9c80401",
+    "service_bits": 129
+  },
+  {
+    "can_id": 796,
+    "extended": false,
+    "data_hex": "b54b2f",
+    "service_bits": 74
+  },
+  {
+    "can_id": 233,
+    "extended": false,
+    "data_hex": "b00e54b59209",
+    "service_bits": 97
+  },
+  {
+    "can_id": 649,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 236740309,
+    "extended": true,
+    "data_hex": "c1ae5d1db31a90",
+    "service_bits": 126
+  },
+  {
+    "can_id": 22230971,
+    "extended": true,
+    "data_hex": "d42c",
+    "service_bits": 86
+  },
+  {
+    "can_id": 227060944,
+    "extended": true,
+    "data_hex": "17dbc8e721f71260",
+    "service_bits": 136
+  },
+  {
+    "can_id": 270310107,
+    "extended": true,
+    "data_hex": "a739225a",
+    "service_bits": 101
+  },
+  {
+    "can_id": 52390544,
+    "extended": true,
+    "data_hex": "8dfbfb",
+    "service_bits": 95
+  },
+  {
+    "can_id": 13,
+    "extended": false,
+    "data_hex": "e8094ed44f",
+    "service_bits": 90
+  },
+  {
+    "can_id": 437745380,
+    "extended": true,
+    "data_hex": "98f8fc3f8adf",
+    "service_bits": 121
+  },
+  {
+    "can_id": 1940,
+    "extended": false,
+    "data_hex": "5e7e0a0fa9ec5321",
+    "service_bits": 117
+  },
+  {
+    "can_id": 1518,
+    "extended": false,
+    "data_hex": "e4683f3dba",
+    "service_bits": 90
+  },
+  {
+    "can_id": 1915,
+    "extended": false,
+    "data_hex": "6d1165",
+    "service_bits": 73
+  },
+  {
+    "can_id": 498423767,
+    "extended": true,
+    "data_hex": "cfdde8b5de523f",
+    "service_bits": 128
+  },
+  {
+    "can_id": 522,
+    "extended": false,
+    "data_hex": "a99f",
+    "service_bits": 66
+  },
+  {
+    "can_id": 1659,
+    "extended": false,
+    "data_hex": "85e04d0a",
+    "service_bits": 80
+  },
+  {
+    "can_id": 331006422,
+    "extended": true,
+    "data_hex": "3458748d078f8ffa",
+    "service_bits": 138
+  },
+  {
+    "can_id": 343520740,
+    "extended": true,
+    "data_hex": "9b0d03f2",
+    "service_bits": 103
+  },
+  {
+    "can_id": 791,
+    "extended": false,
+    "data_hex": "ffad1a05",
+    "service_bits": 81
+  },
+  {
+    "can_id": 1619,
+    "extended": false,
+    "data_hex": "f778bca3",
+    "service_bits": 81
+  },
+  {
+    "can_id": 105767882,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 68
+  },
+  {
+    "can_id": 597,
+    "extended": false,
+    "data_hex": "97640f3242d27037",
+    "service_bits": 113
+  },
+  {
+    "can_id": 1759,
+    "extended": false,
+    "data_hex": "4aa0455876b8ec6a",
+    "service_bits": 114
+  },
+  {
+    "can_id": 1503,
+    "extended": false,
+    "data_hex": "c0c8",
+    "service_bits": 66
+  },
+  {
+    "can_id": 1589,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 331003419,
+    "extended": true,
+    "data_hex": "06b7c21f5f",
+    "service_bits": 112
+  },
+  {
+    "can_id": 377729712,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 71
+  },
+  {
+    "can_id": 187096375,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 68
+  },
+  {
+    "can_id": 1650,
+    "extended": false,
+    "data_hex": "88848a99f6",
+    "service_bits": 89
+  },
+  {
+    "can_id": 132950130,
+    "extended": true,
+    "data_hex": "a6d96d",
+    "service_bits": 93
+  },
+  {
+    "can_id": 1485,
+    "extended": false,
+    "data_hex": "08907d",
+    "service_bits": 74
+  },
+  {
+    "can_id": 982,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 334980643,
+    "extended": true,
+    "data_hex": "64923fcb",
+    "service_bits": 102
+  },
+  {
+    "can_id": 444,
+    "extended": false,
+    "data_hex": "39b43ed79644",
+    "service_bits": 97
+  },
+  {
+    "can_id": 51663366,
+    "extended": true,
+    "data_hex": "74",
+    "service_bits": 78
+  },
+  {
+    "can_id": 1803,
+    "extended": false,
+    "data_hex": "9a65",
+    "service_bits": 64
+  },
+  {
+    "can_id": 118652212,
+    "extended": true,
+    "data_hex": "c1a3",
+    "service_bits": 86
+  },
+  {
+    "can_id": 317002013,
+    "extended": true,
+    "data_hex": "591b937a",
+    "service_bits": 100
+  },
+  {
+    "can_id": 1622,
+    "extended": false,
+    "data_hex": "f1fa12d22d31204b",
+    "service_bits": 113
+  },
+  {
+    "can_id": 344238032,
+    "extended": true,
+    "data_hex": "919b",
+    "service_bits": 86
+  },
+  {
+    "can_id": 230743211,
+    "extended": true,
+    "data_hex": "b9151aea099e22",
+    "service_bits": 124
+  },
+  {
+    "can_id": 247905871,
+    "extended": true,
+    "data_hex": "9e2ca4cf6e6c47",
+    "service_bits": 124
+  },
+  {
+    "can_id": 2039,
+    "extended": false,
+    "data_hex": "71cb",
+    "service_bits": 66
+  },
+  {
+    "can_id": 43173943,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 71
+  },
+  {
+    "can_id": 927,
+    "extended": false,
+    "data_hex": "0bdfbe4ca4e8d074",
+    "service_bits": 117
+  },
+  {
+    "can_id": 1046,
+    "extended": false,
+    "data_hex": "13270082b450f5",
+    "service_bits": 107
+  },
+  {
+    "can_id": 220986021,
+    "extended": true,
+    "data_hex": "82872e3f8e869d",
+    "service_bits": 126
+  },
+  {
+    "can_id": 535,
+    "extended": false,
+    "data_hex": "afd33485f93a6911",
+    "service_bits": 113
+  },
+  {
+    "can_id": 1316,
+    "extended": false,
+    "data_hex": "4117edf631aa01bd",
+    "service_bits": 116
+  },
+  {
+    "can_id": 538,
+    "extended": false,
+    "data_hex": "c490a036",
+    "service_bits": 81
+  },
+  {
+    "can_id": 429743252,
+    "extended": true,
+    "data_hex": "21f08f611acb1d",
+    "service_bits": 127
+  },
+  {
+    "can_id": 184131349,
+    "extended": true,
+    "data_hex": "b9bf08",
+    "service_bits": 96
+  },
+  {
+    "can_id": 1218,
+    "extended": false,
+    "data_hex": "eaca480afcd0a6b2",
+    "service_bits": 113
+  },
+  {
+    "can_id": 439278626,
+    "extended": true,
+    "data_hex": "c80d86523ef6cc",
+    "service_bits": 128
+  },
+  {
+    "can_id": 498408250,
+    "extended": true,
+    "data_hex": "9e4f702709ca",
+    "service_bits": 117
+  },
+  {
+    "can_id": 5,
+    "extended": false,
+    "data_hex": "a4dec8039d65",
+    "service_bits": 97
+  },
+  {
+    "can_id": 787,
+    "extended": false,
+    "data_hex": "7bb5a0d00804e34b",
+    "service_bits": 115
+  },
+  {
+    "can_id": 280035088,
+    "extended": true,
+    "data_hex": "f7886f094d",
+    "service_bits": 110
+  },
+  {
+    "can_id": 532,
+    "extended": false,
+    "data_hex": "b8ee8db7f84d4ce9",
+    "service_bits": 113
+  },
+  {
+    "can_id": 1718,
+    "extended": false,
+    "data_hex": "0e69b1",
+    "service_bits": 72
+  },
+  {
+    "can_id": 1372,
+    "extended": false,
+    "data_hex": "bc",
+    "service_bits": 56
+  },
+  {
+    "can_id": 143799595,
+    "extended": true,
+    "data_hex": "1b5c",
+    "service_bits": 85
+  },
+  {
+    "can_id": 1070,
+    "extended": false,
+    "data_hex": "088e22",
+    "service_bits": 74
+  },
+  {
+    "can_id": 750,
+    "extended": false,
+    "data_hex": "42",
+    "service_bits": 56
+  },
+  {
+    "can_id": 247,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 1348,
+    "extended": false,
+    "data_hex": "0afd75",
+    "service_bits": 73
+  },
+  {
+    "can_id": 330828694,
+    "extended": true,
+    "data_hex": "a5b39a316c12",
+    "service_bits": 118
+  },
+  {
+    "can_id": 561,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 4628132,
+    "extended": true,
+    "data_hex": "69e2be",
+    "service_bits": 94
+  },
+  {
+    "can_id": 229796248,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 949,
+    "extended": false,
+    "data_hex": "8f654f16",
+    "service_bits": 79
+  },
+  {
+    "can_id": 502974484,
+    "extended": true,
+    "data_hex": "571c5b",
+    "service_bits": 94
+  },
+  {
+    "can_id": 252177202,
+    "extended": true,
+    "data_hex": "f6",
+    "service_bits": 79
+  },
+  {
+    "can_id": 1800,
+    "extended": false,
+    "data_hex": "b7",
+    "service_bits": 56
+  },
+  {
+    "can_id": 257324347,
+    "extended": true,
+    "data_hex": "83d4b947",
+    "service_bits": 102
+  },
+  {
+    "can_id": 437367421,
+    "extended": true,
+    "data_hex": "2823d801b9d9c630",
+    "service_bits": 137
+  },
+  {
+    "can_id": 250236424,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 1081,
+    "extended": false,
+    "data_hex": "437fb4de27",
+    "service_bits": 90
+  },
+  {
+    "can_id": 90,
+    "extended": false,
+    "data_hex": "5c1ef056e20b22",
+    "service_bits": 109
+  },
+  {
+    "can_id": 335330484,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 361466514,
+    "extended": true,
+    "data_hex": "0c654af39119",
+    "service_bits": 119
+  },
+  {
+    "can_id": 147015741,
+    "extended": true,
+    "data_hex": "c76c6b7a3de1",
+    "service_bits": 118
+  },
+  {
+    "can_id": 215777263,
+    "extended": true,
+    "data_hex": "5c91",
+    "service_bits": 87
+  },
+  {
+    "can_id": 216580314,
+    "extended": true,
+    "data_hex": "ae48",
+    "service_bits": 85
+  },
+  {
+    "can_id": 896,
+    "extended": false,
+    "data_hex": "802939f52c5d49",
+    "service_bits": 107
+  },
+  {
+    "can_id": 214576200,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 1231,
+    "extended": false,
+    "data_hex": "2bc09168e4ca5615",
+    "service_bits": 113
+  },
+  {
+    "can_id": 508185703,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 68
+  },
+  {
+    "can_id": 266,
+    "extended": false,
+    "data_hex": "60",
+    "service_bits": 57
+  },
+  {
+    "can_id": 228284608,
+    "extended": true,
+    "data_hex": "c4c7e8",
+    "service_bits": 95
+  },
+  {
+    "can_id": 669,
+    "extended": false,
+    "data_hex": "1b72ab9c",
+    "service_bits": 81
+  },
+  {
+    "can_id": 1260,
+    "extended": false,
+    "data_hex": "c1",
+    "service_bits": 58
+  },
+  {
+    "can_id": 230405505,
+    "extended": true,
+    "data_hex": "74c1ea",
+    "service_bits": 96
+  },
+  {
+    "can_id": 414643364,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 410874394,
+    "extended": true,
+    "data_hex": "a8b5966b",
+    "service_bits": 101
+  },
+  {
+    "can_id": 488815782,
+    "extended": true,
+    "data_hex": "5e",
+    "service_bits": 76
+  },
+  {
+    "can_id": 52657345,
+    "extended": true,
+    "data_hex": "c52aabd6a1ac",
+    "service_bits": 117
+  },
+  {
+    "can_id": 146,
+    "extended": false,
+    "data_hex": "47",
+    "service_bits": 57
+  },
+  {
+    "can_id": 356367870,
+    "extended": true,
+    "data_hex": "d46333b42ff9",
+    "service_bits": 119
+  },
+  {
+    "can_id": 163,
+    "extended": false,
+    "data_hex": "32dfdf39",
+    "service_bits": 82
+  },
+  {
+    "can_id": 316386283,
+    "extended": true,
+    "data_hex": "7e",
+    "service_bits": 79
+  },
+  {
+    "can_id": 565,
+    "extended": false,
+    "data_hex": "6ab4e6d3a66ad38f",
+    "service_bits": 111
+  },
+  {
+    "can_id": 533823870,
+    "extended": true,
+    "data_hex": "6fa45d",
+    "service_bits": 97
+  },
+  {
+    "can_id": 1016,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 51
+  },
+  {
+    "can_id": 1269,
+    "extended": false,
+    "data_hex": "935d3e66a81132",
+    "service_bits": 106
+  },
+  {
+    "can_id": 225,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 148732251,
+    "extended": true,
+    "data_hex": "5d2c",
+    "service_bits": 85
+  },
+  {
+    "can_id": 1473,
+    "extended": false,
+    "data_hex": "d88623",
+    "service_bits": 75
+  },
+  {
+    "can_id": 905,
+    "extended": false,
+    "data_hex": "12737b",
+    "service_bits": 72
+  },
+  {
+    "can_id": 616,
+    "extended": false,
+    "data_hex": "2edbd68e7ecd948f",
+    "service_bits": 114
+  },
+  {
+    "can_id": 11253487,
+    "extended": true,
+    "data_hex": "4823b7",
+    "service_bits": 95
+  },
+  {
+    "can_id": 196434890,
+    "extended": true,
+    "data_hex": "c772",
+    "service_bits": 85
+  },
+  {
+    "can_id": 289046074,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 423899820,
+    "extended": true,
+    "data_hex": "1f27bb5ba37a6b",
+    "service_bits": 126
+  },
+  {
+    "can_id": 434015814,
+    "extended": true,
+    "data_hex": "6ec5",
+    "service_bits": 85
+  },
+  {
+    "can_id": 2015,
+    "extended": false,
+    "data_hex": "aa919d96",
+    "service_bits": 82
+  },
+  {
+    "can_id": 473886714,
+    "extended": true,
+    "data_hex": "734798ab00c8ddda",
+    "service_bits": 135
+  },
+  {
+    "can_id": 166119784,
+    "extended": true,
+    "data_hex": "48",
+    "service_bits": 77
+  },
+  {
+    "can_id": 59232347,
+    "extended": true,
+    "data_hex": "dc549ffaaa0b",
+    "service_bits": 121
+  },
+  {
+    "can_id": 248790331,
+    "extended": true,
+    "data_hex": "b678dbeb0bed3b29",
+    "service_bits": 134
+  },
+  {
+    "can_id": 182273466,
+    "extended": true,
+    "data_hex": "c445378e00",
+    "service_bits": 111
+  },
+  {
+    "can_id": 193678101,
+    "extended": true,
+    "data_hex": "b351afa4eb5c",
+    "service_bits": 117
+  },
+  {
+    "can_id": 481,
+    "extended": false,
+    "data_hex": "57",
+    "service_bits": 56
+  },
+  {
+    "can_id": 249093695,
+    "extended": true,
+    "data_hex": "54a202",
+    "service_bits": 95
+  },
+  {
+    "can_id": 272786525,
+    "extended": true,
+    "data_hex": "d18101fbb748",
+    "service_bits": 120
+  },
+  {
+    "can_id": 86006943,
+    "extended": true,
+    "data_hex": "724e",
+    "service_bits": 85
+  },
+  {
+    "can_id": 534,
+    "extended": false,
+    "data_hex": "509c0996ceda75",
+    "service_bits": 105
+  },
+  {
+    "can_id": 9552823,
+    "extended": true,
+    "data_hex": "db",
+    "service_bits": 77
+  },
+  {
+    "can_id": 367684296,
+    "extended": true,
+    "data_hex": "7d",
+    "service_bits": 77
+  },
+  {
+    "can_id": 515455680,
+    "extended": true,
+    "data_hex": "7645",
+    "service_bits": 85
+  },
+  {
+    "can_id": 1711,
+    "extended": false,
+    "data_hex": "fa3cb2af991f",
+    "service_bits": 98
+  },
+  {
+    "can_id": 1091,
+    "extended": false,
+    "data_hex": "26c03051",
+    "service_bits": 81
+  },
+  {
+    "can_id": 45565592,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 71
+  },
+  {
+    "can_id": 1670,
+    "extended": false,
+    "data_hex": "9c58179c25d40a",
+    "service_bits": 108
+  },
+  {
+    "can_id": 1267,
+    "extended": false,
+    "data_hex": "e2fe57bd83b195",
+    "service_bits": 107
+  },
+  {
+    "can_id": 502,
+    "extended": false,
+    "data_hex": "ef9969aa",
+    "service_bits": 83
+  },
+  {
+    "can_id": 108,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 1356,
+    "extended": false,
+    "data_hex": "9ddff873",
+    "service_bits": 83
+  },
+  {
+    "can_id": 736,
+    "extended": false,
+    "data_hex": "dace6c1d7a",
+    "service_bits": 90
+  },
+  {
+    "can_id": 535258399,
+    "extended": true,
+    "data_hex": "14e79f830f3b06",
+    "service_bits": 130
+  },
+  {
+    "can_id": 194147431,
+    "extended": true,
+    "data_hex": "1e3b234235c9c9c8",
+    "service_bits": 133
+  },
+  {
+    "can_id": 90,
+    "extended": false,
+    "data_hex": "02e9af04be47",
+    "service_bits": 102
+  },
+  {
+    "can_id": 486664914,
+    "extended": true,
+    "data_hex": "648f461e",
+    "service_bits": 103
+  },
+  {
+    "can_id": 1497,
+    "extended": false,
+    "data_hex": "c329456e6ee2",
+    "service_bits": 95
+  },
+  {
+    "can_id": 1097,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 189910208,
+    "extended": true,
+    "data_hex": "8de96cd563cb99c9",
+    "service_bits": 133
+  },
+  {
+    "can_id": 118,
+    "extended": false,
+    "data_hex": "7a59db5b",
+    "service_bits": 81
+  },
+  {
+    "can_id": 1870,
+    "extended": false,
+    "data_hex": "35a693b9",
+    "service_bits": 80
+  },
+  {
+    "can_id": 343041415,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 69
+  },
+  {
+    "can_id": 503846576,
+    "extended": true,
+    "data_hex": "b6",
+    "service_bits": 80
+  },
+  {
+    "can_id": 468008311,
+    "extended": true,
+    "data_hex": "c689ef0a5165",
+    "service_bits": 116
+  },
+  {
+    "can_id": 590,
+    "extended": false,
+    "data_hex": "f577fd3d",
+    "service_bits": 81
+  },
+  {
+    "can_id": 8907691,
+    "extended": true,
+    "data_hex": "bc8c",
+    "service_bits": 86
+  },
+  {
+    "can_id": 1786,
+    "extended": false,
+    "data_hex": "81e81d",
+    "service_bits": 75
+  },
+  {
+    "can_id": 249290014,
+    "extended": true,
+    "data_hex": "bb8bfcce",
+    "service_bits": 103
+  },
+  {
+    "can_id": 1807,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 230499312,
+    "extended": true,
+    "data_hex": "174a5f8509d842ca",
+    "service_bits": 136
+  },
+  {
+    "can_id": 783,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 305345558,
+    "extended": true,
+    "data_hex": "b1a7fb46fb",
+    "service_bits": 112
+  },
+  {
+    "can_id": 80209373,
+    "extended": true,
+    "data_hex": "df15739cec27",
+    "service_bits": 117
+  },
+  {
+    "can_id": 1341,
+    "extended": false,
+    "data_hex": "65e09c800b371271",
+    "service_bits": 114
+  },
+  {
+    "can_id": 525051596,
+    "extended": true,
+    "data_hex": "4030f940fc",
+    "service_bits": 114
+  },
+  {
+    "can_id": 1496,
+    "extended": false,
+    "data_hex": "d7de",
+    "service_bits": 65
+  },
+  {
+    "can_id": 1734,
+    "extended": false,
+    "data_hex": "99f946",
+    "service_bits": 73
+  },
+  {
+    "can_id": 1054,
+    "extended": false,
+    "data_hex": "af62fb1c",
+    "service_bits": 83
+  },
+  {
+    "can_id": 73,
+    "extended": false,
+    "data_hex": "ada520fa23b5",
+    "service_bits": 98
+  },
+  {
+    "can_id": 312482947,
+    "extended": true,
+    "data_hex": "bd669910b1",
+    "service_bits": 109
+  },
+  {
+    "can_id": 1465,
+    "extended": false,
+    "data_hex": "2a",
+    "service_bits": 57
+  },
+  {
+    "can_id": 93797621,
+    "extended": true,
+    "data_hex": "42d8ab09",
+    "service_bits": 100
+  },
+  {
+    "can_id": 571,
+    "extended": false,
+    "data_hex": "bd24",
+    "service_bits": 66
+  },
+  {
+    "can_id": 316,
+    "extended": false,
+    "data_hex": "387a96850763ad",
+    "service_bits": 105
+  },
+  {
+    "can_id": 1415,
+    "extended": false,
+    "data_hex": "efac272c",
+    "service_bits": 80
+  },
+  {
+    "can_id": 632,
+    "extended": false,
+    "data_hex": "16",
+    "service_bits": 56
+  },
+  {
+    "can_id": 703,
+    "extended": false,
+    "data_hex": "ab76d0",
+    "service_bits": 74
+  },
+  {
+    "can_id": 385,
+    "extended": false,
+    "data_hex": "ff52a38ddd",
+    "service_bits": 89
+  },
+  {
+    "can_id": 96172318,
+    "extended": true,
+    "data_hex": "1a756231",
+    "service_bits": 101
+  },
+  {
+    "can_id": 1787,
+    "extended": false,
+    "data_hex": "637d7471f5edb6",
+    "service_bits": 108
+  },
+  {
+    "can_id": 1068,
+    "extended": false,
+    "data_hex": "026f68",
+    "service_bits": 73
+  },
+  {
+    "can_id": 460202701,
+    "extended": true,
+    "data_hex": "d00afaee9294788b",
+    "service_bits": 135
+  },
+  {
+    "can_id": 176040468,
+    "extended": true,
+    "data_hex": "90fc9d",
+    "service_bits": 94
+  },
+  {
+    "can_id": 156704823,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 71
+  },
+  {
+    "can_id": 27832338,
+    "extended": true,
+    "data_hex": "fb",
+    "service_bits": 79
+  },
+  {
+    "can_id": 1123,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 48
+  },
+  {
+    "can_id": 455487535,
+    "extended": true,
+    "data_hex": "bb938a7d94b017a1",
+    "service_bits": 135
+  },
+  {
+    "can_id": 384837688,
+    "extended": true,
+    "data_hex": "b1f18f490cf441",
+    "service_bits": 127
+  },
+  {
+    "can_id": 525274413,
+    "extended": true,
+    "data_hex": "1552",
+    "service_bits": 86
+  },
+  {
+    "can_id": 465260584,
+    "extended": true,
+    "data_hex": "47",
+    "service_bits": 77
+  },
+  {
+    "can_id": 1815,
+    "extended": false,
+    "data_hex": "814cc3",
+    "service_bits": 73
+  },
+  {
+    "can_id": 18175679,
+    "extended": true,
+    "data_hex": "315daef73a3250",
+    "service_bits": 128
+  },
+  {
+    "can_id": 210078600,
+    "extended": true,
+    "data_hex": "59c3ab",
+    "service_bits": 93
+  },
+  {
+    "can_id": 221937121,
+    "extended": true,
+    "data_hex": "f8a2cfa6e49e01bc",
+    "service_bits": 135
+  },
+  {
+    "can_id": 863,
+    "extended": false,
+    "data_hex": "6e4501033eace96a",
+    "service_bits": 117
+  },
+  {
+    "can_id": 455229458,
+    "extended": true,
+    "data_hex": "f122cfa656ca8f",
+    "service_bits": 128
+  },
+  {
+    "can_id": 17967982,
+    "extended": true,
+    "data_hex": "90ff577c371502",
+    "service_bits": 132
+  },
+  {
+    "can_id": 310583707,
+    "extended": true,
+    "data_hex": "",
+    "service_bits": 70
+  },
+  {
+    "can_id": 425801952,
+    "extended": true,
+    "data_hex": "4d1a578fead5",
+    "service_bits": 117
+  },
+  {
+    "can_id": 209251600,
+    "extended": true,
+    "data_hex": "0e",
+    "service_bits": 77
+  },
+  {
+    "can_id": 1709,
+    "extended": false,
+    "data_hex": "4468",
+    "service_bits": 64
+  },
+  {
+    "can_id": 1537,
+    "extended": false,
+    "data_hex": "d961b2c1cb6a8b44",
+    "service_bits": 113
+  },
+  {
+    "can_id": 299352981,
+    "extended": true,
+    "data_hex": "79",
+    "service_bits": 77
+  },
+  {
+    "can_id": 822,
+    "extended": false,
+    "data_hex": "46f3",
+    "service_bits": 65
+  },
+  {
+    "can_id": 387420471,
+    "extended": true,
+    "data_hex": "95982ff0b8",
+    "service_bits": 111
+  },
+  {
+    "can_id": 1705,
+    "extended": false,
+    "data_hex": "39",
+    "service_bits": 57
+  },
+  {
+    "can_id": 76,
+    "extended": false,
+    "data_hex": "d2cd2d",
+    "service_bits": 73
+  },
+  {
+    "can_id": 496990354,
+    "extended": true,
+    "data_hex": "a7f0",
+    "service_bits": 87
+  },
+  {
+    "can_id": 187,
+    "extended": false,
+    "data_hex": "26b2a41107",
+    "service_bits": 90
+  },
+  {
+    "can_id": 348449354,
+    "extended": true,
+    "data_hex": "60",
+    "service_bits": 77
+  },
+  {
+    "can_id": 1965,
+    "extended": false,
+    "data_hex": "b0",
+    "service_bits": 57
+  },
+  {
+    "can_id": 574,
+    "extended": false,
+    "data_hex": "ba",
+    "service_bits": 57
+  },
+  {
+    "can_id": 952,
+    "extended": false,
+    "data_hex": "174a9c6c11f6f9f3",
+    "service_bits": 118
+  },
+  {
+    "can_id": 293,
+    "extended": false,
+    "data_hex": "3ded41ac0c21",
+    "service_bits": 97
+  },
+  {
+    "can_id": 1876,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 49
+  },
+  {
+    "can_id": 1474,
+    "extended": false,
+    "data_hex": "9b",
+    "service_bits": 57
+  },
+  {
+    "can_id": 17,
+    "extended": false,
+    "data_hex": "b2d26e",
+    "service_bits": 73
+  },
+  {
+    "can_id": 240911676,
+    "extended": true,
+    "data_hex": "c273d746",
+    "service_bits": 102
+  },
+  {
+    "can_id": 499618653,
+    "extended": true,
+    "data_hex": "d6ac7019eb70",
+    "service_bits": 118
+  },
+  {
+    "can_id": 2003,
+    "extended": false,
+    "data_hex": "",
+    "service_bits": 50
+  },
+  {
+    "can_id": 540,
+    "extended": false,
+    "data_hex": "5425a986d2d2d0",
+    "service_bits": 105
+  },
+  {
+    "can_id": 1163,
+    "extended": false,
+    "data_hex": "6d89e72a0082fc2b",
+    "service_bits": 115
+  },
+  {
+    "can_id": 281597823,
+    "extended": true,
+    "data_hex": "d1f075be",
+    "service_bits": 105
+  },
+  {
+    "can_id": 125,
+    "extended": false,
+    "data_hex": "75cce3a52dd0ac2c",
+    "service_bits": 114
+  },
+  {
+    "can_id": 285357398,
+    "extended": true,
+    "data_hex": "6cb3a57c",
+    "service_bits": 102
+  },
+  {
+    "can_id": 300213395,
+    "extended": true,
+    "data_hex": "7695",
+    "service_bits": 85
+  },
+  {
+    "can_id": 385544252,
+    "extended": true,
+    "data_hex": "4f7cdb26d2a9",
+    "service_bits": 121
+  },
+  {
+    "can_id": 767,
+    "extended": false,
+    "data_hex": "fe103251a1",
+    "service_bits": 91
+  },
+  {
+    "can_id": 590,
+    "extended": false,
+    "data_hex": "1177",
+    "service_bits": 64
+  }
+]

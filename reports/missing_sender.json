@@ -1,0 +1,10 @@
+{
+  "status": "INVALID_CONFIG",
+  "errors": [
+    {
+      "path": "streams.0.sender",
+      "message": "Value error, 引用的发送节点不存在"
+    }
+  ],
+  "physical_tx_count": 0
+}

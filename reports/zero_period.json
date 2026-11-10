@@ -1,0 +1,10 @@
+{
+  "status": "INVALID_CONFIG",
+  "errors": [
+    {
+      "path": "streams.0.traffic.period_us",
+      "message": "Input should be greater than 0"
+    }
+  ],
+  "physical_tx_count": 0
+}

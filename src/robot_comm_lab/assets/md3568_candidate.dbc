@@ -1,0 +1,37 @@
+VERSION "DATASET_CANDIDATE_20261110; read-only; not vendor approved"
+
+NS_ :
+BS_:
+BU_: MCU Logger
+
+BO_ 515 Pose: 8 MCU
+ SG_ pitch_rad : 7|16@0- (0.001,0) [-32.768|32.767] "rad" Logger
+ SG_ pitch_rate_rad_s : 23|16@0- (0.001,0) [-32.768|32.767] "rad/s" Logger
+ SG_ mcu_time_ms : 39|16@0+ (1,0) [0|65535] "ms" Logger
+ SG_ mcu_seq : 55|8@0+ (1,0) [0|255] "" Logger
+ SG_ flags : 63|8@0+ (1,0) [0|255] "" Logger
+
+BO_ 516 Chassis: 8 MCU
+ SG_ linear_vel_m_s : 7|16@0- (0.001,0) [-32.768|32.767] "m/s" Logger
+ SG_ angular_vel_rad_s : 23|16@0- (0.001,0) [-32.768|32.767] "rad/s" Logger
+ SG_ flags : 39|8@0+ (1,0) [0|255] "" Logger
+ SG_ mcu_seq : 47|8@0+ (1,0) [0|255] "" Logger
+ SG_ robot_mode : 55|8@0+ (1,0) [0|255] "" Logger
+ SG_ protocol_version : 63|8@0+ (1,0) [0|255] "" Logger
+
+BO_ 518 HeightWheels: 8 MCU
+ SG_ height_m : 7|16@0+ (0.001,0) [0|65.535] "m" Logger
+ SG_ left_wheel_rpm : 23|16@0- (0.1,0) [-3276.8|3276.7] "rpm" Logger
+ SG_ right_wheel_rpm : 39|16@0- (0.1,0) [-3276.8|3276.7] "rpm" Logger
+ SG_ flags : 55|8@0+ (1,0) [0|255] "" Logger
+ SG_ mcu_seq : 63|8@0+ (1,0) [0|255] "" Logger
+
+BO_ 519 Battery: 8 MCU
+ SG_ battery_voltage_v : 7|16@0+ (0.01,0) [0|655.35] "V" Logger
+ SG_ battery_current_a : 23|16@0- (0.01,0) [-327.68|327.67] "A" Logger
+ SG_ battery_soc_pct : 39|8@0+ (1,0) [0|255] "%" Logger
+ SG_ flags : 47|8@0+ (1,0) [0|255] "" Logger
+ SG_ mcu_seq : 55|8@0+ (1,0) [0|255] "" Logger
+ SG_ protocol_version : 63|8@0+ (1,0) [0|255] "" Logger
+
+CM_ "Inferred from user-supplied records; meanings confirmed by user; scaling/flags await firmware review. Never use for hardware commands.";

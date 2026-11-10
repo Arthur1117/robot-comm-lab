@@ -1,0 +1,31 @@
+{
+  "software_version": "0.2.0",
+  "python": "3.11.15",
+  "os": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "stream_count": 100,
+  "samples_ms": [
+    10.5755,
+    6.4721,
+    6.491,
+    6.2872,
+    6.045,
+    6.1867,
+    6.2037,
+    6.024,
+    7.543,
+    6.8076
+  ],
+  "max_ms": 10.5755,
+  "min_ms": 6.024,
+  "target_ms": 1000,
+  "core_target_met_in_these_samples": true,
+  "scope": "100-stream input validation + plan (including result metadata and hash); 10 sequential samples",
+  "excluded": [
+    "interpreter/dependency startup",
+    "YAML parsing",
+    "Streamlit rendering",
+    "browser rendering"
+  ],
+  "config_hash": "262957643e9e2901168c9977b1420963d005701dc4a8b5e701714055868d4056"
+}

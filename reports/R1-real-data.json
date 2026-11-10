@@ -1,0 +1,785 @@
+{
+  "status": "PASS_RECORDED_DATA_ACCEPTANCE",
+  "hardware_tests": "NOT_RUN",
+  "physical_tx_count": 0,
+  "captures": [
+    {
+      "example": "telemetry",
+      "database": "data/sessions/12c9370e17371e0bc02e902b.sqlite",
+      "import_and_analysis_seconds": 1.92637640000612,
+      "sqlite_bytes": 268611584,
+      "summary": {
+        "meta": {
+          "revision": "capture-r1-2",
+          "dataset_id": "12c9370e17371e0bc02e902b",
+          "profile": "md3568_dataset_candidate_20261110",
+          "profile_hash": "6e67f4f0460779a606afd33a75ed593525b0bac5effbbd2f61eef1c6590df63a",
+          "record_count": 143358,
+          "duplicate_records": 0,
+          "duplicate_sources": [],
+          "physical_tx_count": 0,
+          "mode": "FILE_ONLY"
+        },
+        "sources": [
+          {
+            "sid": "426e5961435b745037d497b8",
+            "name": "md3568_01_device_all_20261106T013258Z_20261106T034058Z_9ec01.csv",
+            "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\data\\source_captures\\426e5961435b_md3568_01_device_all_20261106T013258Z_20261106T034058Z_9ec01.csv",
+            "sha256": "426e5961435b745037d497b898839f3b7d4cd0747c2d02a58609153bd5ae15ab",
+            "bytes": 53270835,
+            "kind": "csv",
+            "metadata": {
+              "columns": [
+                "id",
+                "received_at",
+                "robot_id",
+                "source",
+                "can_id",
+                "gateway_boot_id",
+                "gateway_seq",
+                "decode_status",
+                "protocol_version",
+                "pitch_rad",
+                "pitch_rate_rad_s",
+                "mcu_time_ms",
+                "mcu_seq",
+                "imu_valid",
+                "linear_vel_m_s",
+                "angular_vel_rad_s",
+                "balance_enabled",
+                "follow_enabled",
+                "wheel_valid",
+                "forward_state_name",
+                "robot_mode",
+                "height_m",
+                "left_wheel_rpm",
+                "right_wheel_rpm",
+                "height_valid",
+                "left_wheel_valid",
+                "right_wheel_valid",
+                "battery_voltage_v",
+                "battery_current_a",
+                "battery_soc_pct",
+                "voltage_valid",
+                "current_valid",
+                "soc_valid",
+                "flags",
+                "dlc",
+                "data_hex",
+                "decoded_json",
+                "payload_json"
+              ],
+              "parsed_records": 63603
+            }
+          },
+          {
+            "sid": "d711bf123c213381925fce68",
+            "name": "md3568_01_device_all_20261106T013258Z_20261106T034058Z_9ec01.csv",
+            "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\data\\source_captures\\d711bf123c21_md3568_01_device_all_20261106T013258Z_20261106T034058Z_9ec01.csv",
+            "sha256": "d711bf123c213381925fce68a7b261836c690bce8040a0b3de9f1c28257670dc",
+            "bytes": 67043214,
+            "kind": "csv",
+            "metadata": {
+              "columns": [
+                "id",
+                "received_at",
+                "robot_id",
+                "source",
+                "can_id",
+                "gateway_boot_id",
+                "gateway_seq",
+                "decode_status",
+                "protocol_version",
+                "pitch_rad",
+                "pitch_rate_rad_s",
+                "mcu_time_ms",
+                "mcu_seq",
+                "imu_valid",
+                "linear_vel_m_s",
+                "angular_vel_rad_s",
+                "balance_enabled",
+                "follow_enabled",
+                "wheel_valid",
+                "forward_state_name",
+                "robot_mode",
+                "height_m",
+                "left_wheel_rpm",
+                "right_wheel_rpm",
+                "height_valid",
+                "left_wheel_valid",
+                "right_wheel_valid",
+                "battery_voltage_v",
+                "battery_current_a",
+                "battery_soc_pct",
+                "voltage_valid",
+                "current_valid",
+                "soc_valid",
+                "flags",
+                "dlc",
+                "data_hex",
+                "decoded_json",
+                "payload_json"
+              ],
+              "parsed_records": 79755
+            }
+          }
+        ],
+        "groups": [
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "channel": "can1",
+            "records": 143358,
+            "first_ns": 27743762302,
+            "last_ns": 4408365408367
+          }
+        ],
+        "unsupported_events": 0,
+        "diagnostic_examples": [],
+        "status": "FILE_ANALYSIS_ONLY",
+        "streams": [
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "channel": "can1",
+            "can_id": 515,
+            "can_id_hex": "0x203",
+            "meaning": "机器人姿态",
+            "records": 41755,
+            "observed_hz": 9.53175219720412,
+            "interval_ms": {
+              "count": 41754,
+              "min": 99.27145,
+              "median": 101.32518999999999,
+              "p95": 110.1342345,
+              "p99": 110.38005584000001,
+              "max": 117.641207,
+              "mean": 104.91452937867031
+            },
+            "sampling_hz": {
+              "10.0": 41755
+            },
+            "dlc": {
+              "8": 41755
+            },
+            "decode_status": {
+              "DATASET_CANDIDATE": 41755
+            },
+            "directions": {
+              "recorded_device": 41755
+            },
+            "sequence_deltas_mod256": {
+              "10": 21249,
+              "11": 20500,
+              "12": 3,
+              "9": 2
+            },
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "channel": "can1",
+            "can_id": 516,
+            "can_id_hex": "0x204",
+            "meaning": "底盘",
+            "records": 39929,
+            "observed_hz": 9.11491638084453,
+            "interval_ms": {
+              "count": 39928,
+              "min": 99.133121,
+              "median": 101.4552065,
+              "p95": 120.4641144,
+              "p99": 121.37521357,
+              "max": 130.24551,
+              "mean": 109.7129591812763
+            },
+            "sampling_hz": {
+              "10.0": 39929
+            },
+            "dlc": {
+              "8": 39929
+            },
+            "decode_status": {
+              "DATASET_CANDIDATE": 39929
+            },
+            "directions": {
+              "recorded_device": 39929
+            },
+            "sequence_deltas_mod256": {
+              "5": 20545,
+              "6": 19383
+            },
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "channel": "can1",
+            "can_id": 518,
+            "can_id_hex": "0x206",
+            "meaning": "高度与轮速",
+            "records": 39771,
+            "observed_hz": 9.078848440546164,
+            "interval_ms": {
+              "count": 39770,
+              "min": 98.983848,
+              "median": 117.7136685,
+              "p95": 120.1403297,
+              "p99": 120.69103908,
+              "max": 128.602429,
+              "mean": 110.14687718373145
+            },
+            "sampling_hz": {
+              "10.0": 39771
+            },
+            "dlc": {
+              "8": 39771
+            },
+            "decode_status": {
+              "DATASET_CANDIDATE": 39771
+            },
+            "directions": {
+              "recorded_device": 39771
+            },
+            "sequence_deltas_mod256": {
+              "6": 20169,
+              "5": 19601
+            },
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "channel": "can1",
+            "can_id": 519,
+            "can_id_hex": "0x207",
+            "meaning": "电池",
+            "records": 21903,
+            "observed_hz": 4.999975293386705,
+            "interval_ms": {
+              "count": 21902,
+              "min": 181.783802,
+              "median": 200.010125,
+              "p95": 201.31814455,
+              "p99": 202.62599736,
+              "max": 218.160863,
+              "mean": 200.00716342452742
+            },
+            "sampling_hz": {
+              "10.0": 21903
+            },
+            "dlc": {
+              "8": 21903
+            },
+            "decode_status": {
+              "DATASET_CANDIDATE": 21903
+            },
+            "directions": {
+              "recorded_device": 21903
+            },
+            "sequence_deltas_mod256": {
+              "1": 21902
+            },
+            "gaps_over_1s": 0,
+            "observed_only": true
+          }
+        ],
+        "domains": [
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "first_ns": 27743762302,
+            "last_ns": 4408365408367,
+            "span_s": 4380.621646065,
+            "gateway_seq_min": 0,
+            "gateway_seq_max": 143357,
+            "gateway_seq_duplicate_records": 0,
+            "gateway_seq_integer_gaps": 0,
+            "completeness_scope": "recorded_gateway_sequence_only"
+          }
+        ],
+        "invalid_flags": {
+          "wheel_valid": 838,
+          "left_wheel_valid": 321,
+          "right_wheel_valid": 474,
+          "height_valid": 1312,
+          "voltage_valid": 320
+        },
+        "comparison_mismatches": {},
+        "wall_clock_events": [
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "before_seq": 747,
+            "after_seq": 748,
+            "offset_change_s": 140.296176459,
+            "source_id": "d711bf123c213381925fce68",
+            "line": 41539
+          },
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "before_seq": 2896,
+            "after_seq": 2897,
+            "offset_change_s": -0.722514917,
+            "source_id": "426e5961435b745037d497b8",
+            "line": 1125
+          },
+          {
+            "domain": "gateway:[\"md3568_01\",\"32956bcd-727e-452e-97bd-3f7f39a6dbc7\"]",
+            "before_seq": 3947,
+            "after_seq": 3948,
+            "offset_change_s": 0.796071125,
+            "source_id": "426e5961435b745037d497b8",
+            "line": 40614
+          }
+        ],
+        "wall_clock_difference_ms": {
+          "count": 143358,
+          "min": -62.78,
+          "median": 46.592,
+          "p95": 136.19564999999992,
+          "p99": 918.9433499999997,
+          "max": 140590.169,
+          "mean": 799.5844518268949
+        },
+        "negative_wall_differences": 10619,
+        "one_way_latency": null,
+        "physical_tx_count": 0,
+        "limitations": [
+          "记录序号连续不证明采样前总线无丢帧",
+          "日历时间差不是单向通信时延",
+          "协议为数据集候选，未审核厂商固件",
+          "不同域不自动对齐；采样记录不代表全量流量"
+        ]
+      }
+    },
+    {
+      "example": "raw_can",
+      "database": "data/sessions/653c23317e5fdf712edc9288.sqlite",
+      "import_and_analysis_seconds": 0.09688250000181142,
+      "sqlite_bytes": 5525504,
+      "summary": {
+        "meta": {
+          "revision": "capture-r1-2",
+          "dataset_id": "653c23317e5fdf712edc9288",
+          "profile": "md3568_dataset_candidate_20261110",
+          "profile_hash": "6e67f4f0460779a606afd33a75ed593525b0bac5effbbd2f61eef1c6590df63a",
+          "record_count": 13061,
+          "duplicate_records": 0,
+          "duplicate_sources": [],
+          "physical_tx_count": 0,
+          "mode": "FILE_ONLY"
+        },
+        "sources": [
+          {
+            "sid": "380f1d00ca149111305f890b",
+            "name": "can_20261022030614(1).asc",
+            "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\data\\source_captures\\380f1d00ca14_can_20261022030614(1).asc",
+            "sha256": "380f1d00ca149111305f890b8e6a68273efa2891c87884f59934ed619e34dded",
+            "bytes": 52599,
+            "kind": "asc",
+            "metadata": {
+              "headers": [
+                "date Thu Oct 22 03:03:48 AM 2026",
+                "base hex timestamps absolute",
+                "// version 7.0.0",
+                "End Triggerblock"
+              ],
+              "supported_format": "classic ASC data frames; other events reported separately",
+              "observed_timestamp_grid_ns": 100000,
+              "parsed_records": 1185
+            }
+          },
+          {
+            "sid": "6cf5bd7489b0a623dc7dc3d9",
+            "name": "can_20261010165603.asc",
+            "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\data\\source_captures\\6cf5bd7489b0_can_20261010165603.asc",
+            "sha256": "6cf5bd7489b0a623dc7dc3d9dc6a66396ed0eae59a41dbbb95d1725353db8d54",
+            "bytes": 459438,
+            "kind": "asc",
+            "metadata": {
+              "headers": [
+                "date Sat Oct 10 04:55:55 PM 2026",
+                "base hex timestamps absolute",
+                "// version 7.0.0",
+                "End Triggerblock"
+              ],
+              "supported_format": "classic ASC data frames; other events reported separately",
+              "observed_timestamp_grid_ns": 100000,
+              "parsed_records": 10000
+            }
+          },
+          {
+            "sid": "8132df6f91adf9f9ca27d0cf",
+            "name": "can_20261022030319.asc",
+            "path": "D:\\Office in desktop\\通信软件构造\\robot-comm-lab\\data\\source_captures\\8132df6f91ad_can_20261022030319.asc",
+            "sha256": "8132df6f91adf9f9ca27d0cf7c8e437f5456b277d88d60a75d5ae05f6d08a18e",
+            "bytes": 83688,
+            "kind": "asc",
+            "metadata": {
+              "headers": [
+                "date Thu Oct 22 02:59:19 AM 2026",
+                "base hex timestamps absolute",
+                "// version 7.0.0",
+                "End Triggerblock"
+              ],
+              "supported_format": "classic ASC data frames; other events reported separately",
+              "observed_timestamp_grid_ns": 100000,
+              "parsed_records": 1876
+            }
+          }
+        ],
+        "groups": [
+          {
+            "domain": "asc:380f1d00ca149111305f890b:block0",
+            "channel": "ASC:1",
+            "records": 1185,
+            "first_ns": 0,
+            "last_ns": 151817500000
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:1",
+            "records": 7335,
+            "first_ns": 600000,
+            "last_ns": 3920200000
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:2",
+            "records": 2665,
+            "first_ns": 0,
+            "last_ns": 3918400000
+          },
+          {
+            "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+            "channel": "ASC:1",
+            "records": 1876,
+            "first_ns": 0,
+            "last_ns": 238721600000
+          }
+        ],
+        "unsupported_events": 0,
+        "diagnostic_examples": [],
+        "status": "FILE_ANALYSIS_ONLY",
+        "streams": [
+          {
+            "domain": "asc:380f1d00ca149111305f890b:block0",
+            "channel": "ASC:1",
+            "can_id": 512,
+            "can_id_hex": "0x200",
+            "meaning": "未绑定协议",
+            "records": 1185,
+            "observed_hz": 7.8054242758575265,
+            "interval_ms": {
+              "count": 1184,
+              "min": 0.0,
+              "median": 33.0,
+              "p95": 447.9,
+              "p99": 489.002,
+              "max": 497.0,
+              "mean": 128.22423986486487
+            },
+            "sampling_hz": {
+              "None": 1185
+            },
+            "dlc": {
+              "8": 596,
+              "6": 388,
+              "4": 201
+            },
+            "decode_status": {
+              "RAW_ASC": 1185
+            },
+            "directions": {
+              "Rx": 894,
+              "Tx": 291
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:1",
+            "can_id": 50,
+            "can_id_hex": "0x32",
+            "meaning": "未绑定协议",
+            "records": 666,
+            "observed_hz": 169.91529747933464,
+            "interval_ms": {
+              "count": 665,
+              "min": 3.6,
+              "median": 5.7,
+              "p95": 7.4,
+              "p99": 8.572000000000003,
+              "max": 14.1,
+              "mean": 5.883007518796992
+            },
+            "sampling_hz": {
+              "None": 666
+            },
+            "dlc": {
+              "8": 666
+            },
+            "decode_status": {
+              "RAW_ASC": 666
+            },
+            "directions": {
+              "Rx": 666
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:1",
+            "can_id": 151,
+            "can_id_hex": "0x97",
+            "meaning": "未绑定协议",
+            "records": 3335,
+            "observed_hz": 850.8521277681397,
+            "interval_ms": {
+              "count": 3334,
+              "min": 0.8,
+              "median": 1.0,
+              "p95": 2.2,
+              "p99": 2.9,
+              "max": 10.1,
+              "mean": 1.1756448710257947
+            },
+            "sampling_hz": {
+              "None": 3335
+            },
+            "dlc": {
+              "8": 3335
+            },
+            "decode_status": {
+              "RAW_ASC": 3335
+            },
+            "directions": {
+              "Rx": 3335
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:1",
+            "can_id": 152,
+            "can_id_hex": "0x98",
+            "meaning": "未绑定协议",
+            "records": 3334,
+            "observed_hz": 850.5969996938463,
+            "interval_ms": {
+              "count": 3333,
+              "min": 0.7,
+              "median": 1.0,
+              "p95": 2.2,
+              "p99": 2.9,
+              "max": 10.1,
+              "mean": 1.1756975697569756
+            },
+            "sampling_hz": {
+              "None": 3334
+            },
+            "dlc": {
+              "8": 3334
+            },
+            "decode_status": {
+              "RAW_ASC": 3334
+            },
+            "directions": {
+              "Rx": 3334
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:2",
+            "can_id": 0,
+            "can_id_hex": "0x0",
+            "meaning": "未绑定协议",
+            "records": 1333,
+            "observed_hz": 340.1898734177215,
+            "interval_ms": {
+              "count": 1332,
+              "min": 0.0,
+              "median": 3.65,
+              "p95": 6.845000000000004,
+              "p99": 8.369000000000005,
+              "max": 13.3,
+              "mean": 2.9417417417417417
+            },
+            "sampling_hz": {
+              "None": 1333
+            },
+            "dlc": {
+              "6": 1333
+            },
+            "decode_status": {
+              "RAW_ASC": 1333
+            },
+            "directions": {
+              "Rx": 1333
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:2",
+            "can_id": 1,
+            "can_id_hex": "0x1",
+            "meaning": "未绑定协议",
+            "records": 666,
+            "observed_hz": 169.96733360555328,
+            "interval_ms": {
+              "count": 665,
+              "min": 2.1,
+              "median": 5.6,
+              "p95": 8.0,
+              "p99": 9.772000000000002,
+              "max": 13.1,
+              "mean": 5.882105263157895
+            },
+            "sampling_hz": {
+              "None": 666
+            },
+            "dlc": {
+              "8": 666
+            },
+            "decode_status": {
+              "RAW_ASC": 666
+            },
+            "directions": {
+              "Rx": 666
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "channel": "ASC:2",
+            "can_id": 3,
+            "can_id_hex": "0x3",
+            "meaning": "未绑定协议",
+            "records": 666,
+            "observed_hz": 169.96733360555328,
+            "interval_ms": {
+              "count": 665,
+              "min": 2.1,
+              "median": 5.6,
+              "p95": 7.9,
+              "p99": 9.772000000000002,
+              "max": 13.1,
+              "mean": 5.884962406015037
+            },
+            "sampling_hz": {
+              "None": 666
+            },
+            "dlc": {
+              "8": 666
+            },
+            "decode_status": {
+              "RAW_ASC": 666
+            },
+            "directions": {
+              "Rx": 666
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          },
+          {
+            "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+            "channel": "ASC:1",
+            "can_id": 512,
+            "can_id_hex": "0x200",
+            "meaning": "未绑定协议",
+            "records": 1876,
+            "observed_hz": 7.858526417383262,
+            "interval_ms": {
+              "count": 1875,
+              "min": 0.0,
+              "median": 31.5,
+              "p95": 436.40999999999997,
+              "p99": 483.078,
+              "max": 498.0,
+              "mean": 127.31818666666668
+            },
+            "sampling_hz": {
+              "None": 1876
+            },
+            "dlc": {
+              "8": 941,
+              "4": 317,
+              "6": 618
+            },
+            "decode_status": {
+              "RAW_ASC": 1876
+            },
+            "directions": {
+              "Rx": 1414,
+              "Tx": 462
+            },
+            "sequence_deltas_mod256": {},
+            "gaps_over_1s": 0,
+            "observed_only": true
+          }
+        ],
+        "domains": [
+          {
+            "domain": "asc:380f1d00ca149111305f890b:block0",
+            "first_ns": 0,
+            "last_ns": 151817500000,
+            "span_s": 151.8175,
+            "gateway_seq_min": null,
+            "gateway_seq_max": null,
+            "gateway_seq_duplicate_records": 0,
+            "gateway_seq_integer_gaps": null,
+            "completeness_scope": "file_records_only"
+          },
+          {
+            "domain": "asc:6cf5bd7489b0a623dc7dc3d9:block0",
+            "first_ns": 0,
+            "last_ns": 3920200000,
+            "span_s": 3.9202,
+            "gateway_seq_min": null,
+            "gateway_seq_max": null,
+            "gateway_seq_duplicate_records": 0,
+            "gateway_seq_integer_gaps": null,
+            "completeness_scope": "file_records_only"
+          },
+          {
+            "domain": "asc:8132df6f91adf9f9ca27d0cf:block0",
+            "first_ns": 0,
+            "last_ns": 238721600000,
+            "span_s": 238.7216,
+            "gateway_seq_min": null,
+            "gateway_seq_max": null,
+            "gateway_seq_duplicate_records": 0,
+            "gateway_seq_integer_gaps": null,
+            "completeness_scope": "file_records_only"
+          }
+        ],
+        "invalid_flags": {},
+        "comparison_mismatches": {},
+        "wall_clock_events": [],
+        "wall_clock_difference_ms": null,
+        "negative_wall_differences": 0,
+        "one_way_latency": null,
+        "physical_tx_count": 0,
+        "limitations": [
+          "记录序号连续不证明采样前总线无丢帧",
+          "日历时间差不是单向通信时延",
+          "协议为数据集候选，未审核厂商固件",
+          "不同域不自动对齐；采样记录不代表全量流量"
+        ]
+      }
+    }
+  ]
+}
